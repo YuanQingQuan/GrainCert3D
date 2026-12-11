@@ -1,0 +1,76 @@
+{
+  "plane_exactness": {
+    "low_tilt": {
+      "max_wrong_frac": 0.015625,
+      "mean_wrong_frac": 0.00405241935483871
+    },
+    "mid_tilt": {
+      "max_wrong_frac": 0.010625,
+      "mean_wrong_frac": 0.0015927419354838713
+    },
+    "inplane": {
+      "max_wrong_frac": 0.009375,
+      "mean_wrong_frac": 0.001814516129032258
+    }
+  },
+  "sphere_curvature_scaling": {
+    "R12": [
+      {
+        "delta": 2,
+        "wrong_frac": 0.0012755102040816326
+      },
+      {
+        "delta": 4,
+        "wrong_frac": 0.00042517006802721087
+      },
+      {
+        "delta": 8,
+        "wrong_frac": 0.008928571428571428
+      },
+      {
+        "delta": 16,
+        "wrong_frac": 0.045068027210884355
+      }
+    ],
+    "R24": [
+      {
+        "delta": 2,
+        "wrong_frac": 0.0012755102040816326
+      },
+      {
+        "delta": 4,
+        "wrong_frac": 0.00042517006802721087
+      },
+      {
+        "delta": 8,
+        "wrong_frac": 0.00965743440233236
+      },
+      {
+        "delta": 16,
+        "wrong_frac": 0.04370748299319727
+      }
+    ],
+    "R48": [
+      {
+        "delta": 2,
+        "wrong_frac": 0.0
+      },
+      {
+        "delta": 4,
+        "wrong_frac": 0.0
+      },
+      {
+        "delta": 8,
+        "wrong_frac": 0.0
+      },
+      {
+        "delta": 16,
+        "wrong_frac": 0.0
+      }
+    ]
+  },
+  "triple_line_wedge": {
+    "mean_wrong_frac": 0.0,
+    "max_wrong_frac": 0.0
+  }
+}

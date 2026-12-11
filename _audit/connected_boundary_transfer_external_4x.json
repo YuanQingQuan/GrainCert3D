@@ -1,0 +1,39 @@
+{
+  "primary": [
+    "PureIron",
+    "E309L",
+    "SmallIN100",
+    "NIST_IN718",
+    "AA6014_IA_interior",
+    "Zircaloy4Nb_beta"
+  ],
+  "auxiliary": [
+    "AA6014_NoIA"
+  ],
+  "method": "two_sided",
+  "dependencies": {
+    "scripts/exp7_4x_connected_boundary_transfer.py": "d0c5b4bd80658482bc0e1c12eccfca428cc5809d2ea0b24a40f3a5be9d2d919f",
+    "scripts/exp5_three_plane_connected_relaxation.py": "cc26cb2426e59578e5633d5d4f82779a994e4b5e55cc4144d74903a9179c888a",
+    "scripts/exp7_frozen_4x_grain_geometry.py": "becfe7ecd869b00c80ff69d1a72e915b25aa561dcb250daf928f4a6cd3eb9d9a",
+    "scripts/exp4_linked_sections.py": "62d983b82b69a671b526ad7b234e631c2e5c00ac54248481d790a3fc7fec0139",
+    "scripts/exp4_section_flow.py": "53bc2d688f015cae4170aade5a0855b48785192f3749837c2137b1a1758350d1",
+    "src/section_flow.py": "993e2b965657937716144c9a74c643917d384d8af077ec7cc453d74872fcd27f",
+    "src/linked_sections.py": "6d9474404f21c360925ef8240632155df97d9f91c792da51545a0b23ca93e093",
+    "scripts/exp7_4x_connected_boundary_transfer_external.py": "e56db30b21ed0e130563c4a77775d0bfa52e3aff5b6f9cadb8742aa0486954e1"
+  },
+  "archives": {
+    "results/exp4/linked_sections_PureIron_4x.json": "49ab679b2f3d5e121ea7bceb23a22c450d28d0880da63a871acee5f9888378d1",
+    "results/exp4/linked_sections_E309L_4x.json": "d7b949d3516157376156e7ec6e52dd667788fdb7f104c653e883c0554b92eed3",
+    "results/exp4/linked_sections_SmallIN100_4x.json": "57cc92d2343d0f034d1c9bf9a17042ed38915ab850873c665ba0e91f573f308a",
+    "results/exp4/linked_sections_NIST_IN718_4x.json": "3fff61ab6891f9ca6a59388bcf90532719fb66ac522c3b1de01bc51211588bc5",
+    "results/exp4/linked_sections_AA6014_IA_interior_4x.json": "594ef6fbff5cd112f1f9908c641b7cfb76f82cf05e07d9c36460631cd3bde645",
+    "results/exp4/linked_sections_Zircaloy4Nb_beta_visible_survey_189_4x.json": "fe8b0c7c6f172acbce23cb273d76498262f8bbc563c7bc2dedffc218fb950326",
+    "results/exp4/linked_sections_AA6014_NoIA_4x.json": "f750f32a4b7a18bdb43e8ec4c3f9e5b95a85a8e89024e9c0046725fab9cd606f",
+    "_audit/zircaloy_beta_visible_survey_189.json": "eb53fe4f371be2a7e4b2b5cc0b05daa4bc57ac065048d0ec86b824e302d40deb"
+  },
+  "shape_units": "lattice_voxel",
+  "comparisons": [
+    "bounded_flow",
+    "linked_centroid"
+  ]
+}

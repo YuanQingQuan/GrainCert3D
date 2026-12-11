@@ -1,0 +1,9 @@
+{
+  "law": "angle_deg = c * Pz(delta) * mean_gb_disorientation_deg",
+  "c_frozen": 0.402143701777285,
+  "dev_loso_r2": 0.7373266985352864,
+  "dev_loso_mae": 1.144959656755075,
+  "n_dev_rows": 65,
+  "note": "refit on contamination-free rerun scan; arithmetic re-evaluation of test rows",
+  "incident": "first scan corrupted by concurrent-instance file race; quarantined + rerun"
+}

@@ -1,0 +1,270 @@
+{
+ "rows": {
+  "AA6014_IA_interior_w0_0_0": {
+   "material": "AA6014_IA_interior",
+   "n": 190570,
+   "strict": 5443,
+   "tol": 289,
+   "strict_inv": 1,
+   "tol_inv": 0,
+   "mis_pred": 5442
+  },
+  "AA6014_IA_interior_w0_0_128": {
+   "material": "AA6014_IA_interior",
+   "n": 190153,
+   "strict": 5307,
+   "tol": 94,
+   "strict_inv": 1,
+   "tol_inv": 0,
+   "mis_pred": 5306
+  },
+  "AA6014_IA_interior_w0_0_192": {
+   "material": "AA6014_IA_interior",
+   "n": 190554,
+   "strict": 5869,
+   "tol": 206,
+   "strict_inv": 4,
+   "tol_inv": 0,
+   "mis_pred": 5865
+  },
+  "AA6014_IA_interior_w0_0_256": {
+   "material": "AA6014_IA_interior",
+   "n": 190574,
+   "strict": 4263,
+   "tol": 142,
+   "strict_inv": 30,
+   "tol_inv": 14,
+   "mis_pred": 4261
+  },
+  "AA6014_IA_interior_w0_0_320": {
+   "material": "AA6014_IA_interior",
+   "n": 190564,
+   "strict": 5376,
+   "tol": 1355,
+   "strict_inv": 1207,
+   "tol_inv": 1126,
+   "mis_pred": 5376
+  },
+  "AA6014_IA_interior_w0_0_64": {
+   "material": "AA6014_IA_interior",
+   "n": 189645,
+   "strict": 6291,
+   "tol": 497,
+   "strict_inv": 43,
+   "tol_inv": 1,
+   "mis_pred": 6278
+  },
+  "AA6014_NoIA_w0_0_0": {
+   "material": "AA6014_NoIA",
+   "n": 179664,
+   "strict": 6231,
+   "tol": 703,
+   "strict_inv": 92,
+   "tol_inv": 13,
+   "mis_pred": 6222
+  },
+  "AA6014_NoIA_w0_0_128": {
+   "material": "AA6014_NoIA",
+   "n": 156460,
+   "strict": 5868,
+   "tol": 1913,
+   "strict_inv": 66,
+   "tol_inv": 14,
+   "mis_pred": 5859
+  },
+  "AA6014_NoIA_w0_0_64": {
+   "material": "AA6014_NoIA",
+   "n": 170493,
+   "strict": 5766,
+   "tol": 519,
+   "strict_inv": 160,
+   "tol_inv": 18,
+   "mis_pred": 5744
+  },
+  "Al1050_w0_0_0": {
+   "material": "Al1050",
+   "n": 192492,
+   "strict": 9307,
+   "tol": 1234,
+   "strict_inv": 1156,
+   "tol_inv": 980,
+   "mis_pred": 9307
+  },
+  "BeladiFerrite_w0_0_0": {
+   "material": "BeladiFerrite",
+   "n": 192512,
+   "strict": 20364,
+   "tol": 6342,
+   "strict_inv": 3778,
+   "tol_inv": 2824,
+   "mis_pred": 20356
+  },
+  "BeladiFerrite_w0_0_128": {
+   "material": "BeladiFerrite",
+   "n": 192512,
+   "strict": 15366,
+   "tol": 2617,
+   "strict_inv": 889,
+   "tol_inv": 288,
+   "mis_pred": 15197
+  },
+  "BeladiFerrite_w0_0_64": {
+   "material": "BeladiFerrite",
+   "n": 192512,
+   "strict": 16129,
+   "tol": 2266,
+   "strict_inv": 454,
+   "tol_inv": 182,
+   "mis_pred": 16054
+  },
+  "BeladiFerrite_w0_128_0": {
+   "material": "BeladiFerrite",
+   "n": 192512,
+   "strict": 28663,
+   "tol": 5379,
+   "strict_inv": 728,
+   "tol_inv": 376,
+   "mis_pred": 28587
+  },
+  "BeladiFerrite_w0_128_128": {
+   "material": "BeladiFerrite",
+   "n": 192512,
+   "strict": 24933,
+   "tol": 3147,
+   "strict_inv": 374,
+   "tol_inv": 172,
+   "mis_pred": 24871
+  },
+  "BeladiFerrite_w0_128_64": {
+   "material": "BeladiFerrite",
+   "n": 192512,
+   "strict": 28282,
+   "tol": 4243,
+   "strict_inv": 1303,
+   "tol_inv": 856,
+   "mis_pred": 28210
+  },
+  "BeladiFerrite_w0_192_0": {
+   "material": "BeladiFerrite",
+   "n": 192512,
+   "strict": 28870,
+   "tol": 4837,
+   "strict_inv": 414,
+   "tol_inv": 135,
+   "mis_pred": 28816
+  },
+  "BeladiFerrite_w0_192_128": {
+   "material": "BeladiFerrite",
+   "n": 192512,
+   "strict": 31159,
+   "tol": 5035,
+   "strict_inv": 326,
+   "tol_inv": 47,
+   "mis_pred": 31045
+  },
+  "BeladiFerrite_w0_192_64": {
+   "material": "BeladiFerrite",
+   "n": 192512,
+   "strict": 31732,
+   "tol": 5219,
+   "strict_inv": 697,
+   "tol_inv": 290,
+   "mis_pred": 31622
+  },
+  "BeladiFerrite_w0_64_0": {
+   "material": "BeladiFerrite",
+   "n": 192512,
+   "strict": 25567,
+   "tol": 5915,
+   "strict_inv": 2088,
+   "tol_inv": 1207,
+   "mis_pred": 25521
+  },
+  "BeladiFerrite_w0_64_128": {
+   "material": "BeladiFerrite",
+   "n": 192512,
+   "strict": 26985,
+   "tol": 5884,
+   "strict_inv": 1207,
+   "tol_inv": 549,
+   "mis_pred": 26914
+  },
+  "BeladiFerrite_w0_64_64": {
+   "material": "BeladiFerrite",
+   "n": 192512,
+   "strict": 21416,
+   "tol": 3385,
+   "strict_inv": 760,
+   "tol_inv": 241,
+   "mis_pred": 21391
+  },
+  "SmallIN100_w0_0_0": {
+   "material": "SmallIN100",
+   "n": 192478,
+   "strict": 37642,
+   "tol": 12441,
+   "strict_inv": 72,
+   "tol_inv": 3,
+   "mis_pred": 37586
+  },
+  "Ti64BisQue_w0_0_0": {
+   "material": "Ti64BisQue",
+   "n": 192512,
+   "strict": 46171,
+   "tol": 24166,
+   "strict_inv": 2522,
+   "tol_inv": 1840,
+   "mis_pred": 46142
+  }
+ },
+ "totals": {
+  "AA6014_IA_interior": {
+   "n": 1142060,
+   "strict": 32549,
+   "tol": 2583,
+   "strict_inv": 1286,
+   "tol_inv": 1141,
+   "mis_pred": 32528
+  },
+  "AA6014_NoIA": {
+   "n": 506617,
+   "strict": 17865,
+   "tol": 3135,
+   "strict_inv": 318,
+   "tol_inv": 45,
+   "mis_pred": 17825
+  },
+  "Al1050": {
+   "n": 192492,
+   "strict": 9307,
+   "tol": 1234,
+   "strict_inv": 1156,
+   "tol_inv": 980,
+   "mis_pred": 9307
+  },
+  "BeladiFerrite": {
+   "n": 2310144,
+   "strict": 299466,
+   "tol": 54269,
+   "strict_inv": 13018,
+   "tol_inv": 7167,
+   "mis_pred": 298584
+  },
+  "SmallIN100": {
+   "n": 192478,
+   "strict": 37642,
+   "tol": 12441,
+   "strict_inv": 72,
+   "tol_inv": 3,
+   "mis_pred": 37586
+  },
+  "Ti64BisQue": {
+   "n": 192512,
+   "strict": 46171,
+   "tol": 24166,
+   "strict_inv": 2522,
+   "tol_inv": 1840,
+   "mis_pred": 46142
+  }
+ }
+}

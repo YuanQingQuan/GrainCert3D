@@ -1,0 +1,147 @@
+{
+  "loso": {
+    "E309L": {
+      "auroc": 0.9401335200472318,
+      "brier": 0.031516206860695374,
+      "logloss": 0.10740032518145556,
+      "base_rate": 0.9556159377098083,
+      "precision_at_10pct": 1.0,
+      "error_capture_bottom10pct": 0.3211783766746521,
+      "n_rows": 354046
+    },
+    "NIST_IN718": {
+      "auroc": 0.8203317017079723,
+      "brier": 0.11346889440140462,
+      "logloss": 0.3748818018016149,
+      "base_rate": 0.836534857749939,
+      "precision_at_10pct": 0.9916952848434448,
+      "error_capture_bottom10pct": 0.4887831211090088,
+      "n_rows": 1540096
+    },
+    "PureIron": {
+      "auroc": 0.89575387373794,
+      "brier": 0.05959691939238998,
+      "logloss": 0.20260553230703499,
+      "base_rate": 0.9229912161827087,
+      "precision_at_10pct": 1.0,
+      "error_capture_bottom10pct": 0.38243353366851807,
+      "n_rows": 503462
+    }
+  },
+  "dev_certificate": {
+    "alpha": 0.1,
+    "qhat": 0.44646875541556597,
+    "coverage_mean": 0.9210599353712788,
+    "coverage_min": 0.8868226396276596,
+    "singleton_frac_mean": 0.9029899284355368,
+    "per_window": {
+      "PureIron_w0_64_0": {
+        "coverage": 0.9263640320557135,
+        "singleton_frac": 0.9596999257495455,
+        "mean_set_size": 1.0604501113756817,
+        "certified_precision": 0.9232718832537417,
+        "shell_error_rate": 0.477287166454892
+      },
+      "PureIron_w0_64_64": {
+        "coverage": 0.9308157131669735,
+        "singleton_frac": 0.9524202594873749,
+        "mean_set_size": 1.0713696107689377,
+        "certified_precision": 0.9273594968777084,
+        "shell_error_rate": 0.47575622775800713
+      },
+      "PureIron_w0_128_64": {
+        "coverage": 0.9642076261011336,
+        "singleton_frac": 0.9808715544152775,
+        "mean_set_size": 1.0286926683770838,
+        "certified_precision": 0.9635096218890729,
+        "shell_error_rate": 0.41129831516352827
+      },
+      "E309L_w0_0_0": {
+        "coverage": 0.9660928291622592,
+        "singleton_frac": 0.9735089330342094,
+        "mean_set_size": 1.0397366004486859,
+        "certified_precision": 0.9651701492537313,
+        "shell_error_rate": 0.5153576129881527
+      },
+      "E309L_w0_0_64": {
+        "coverage": 0.9687177176517133,
+        "singleton_frac": 0.9813174495021649,
+        "mean_set_size": 1.0280238257467527,
+        "certified_precision": 0.9681221582637132,
+        "shell_error_rate": 0.5405882352941176
+      },
+      "NIST_IN718_w0_0_0": {
+        "coverage": 0.890884724069149,
+        "singleton_frac": 0.8490172041223404,
+        "mean_set_size": 1.2264741938164894,
+        "certified_precision": 0.8714804889688338,
+        "shell_error_rate": 0.48407073556732955
+      },
+      "NIST_IN718_w0_0_64": {
+        "coverage": 0.9026294464760638,
+        "singleton_frac": 0.8672913896276596,
+        "mean_set_size": 1.1990629155585106,
+        "certified_precision": 0.8877302891641312,
+        "shell_error_rate": 0.45831376232973225
+      },
+      "NIST_IN718_w0_64_0": {
+        "coverage": 0.9122704039228723,
+        "singleton_frac": 0.882074883643617,
+        "mean_set_size": 1.1768876745345747,
+        "certified_precision": 0.9005417819916377,
+        "shell_error_rate": 0.45705224209320766
+      },
+      "NIST_IN718_w0_64_64": {
+        "coverage": 0.9099692486702128,
+        "singleton_frac": 0.8753480302526596,
+        "mean_set_size": 1.1869779546210106,
+        "certified_precision": 0.8971486217844109,
+        "shell_error_rate": 0.43709630370462976
+      },
+      "NIST_IN718_w64_0_0": {
+        "coverage": 0.9028060588430851,
+        "singleton_frac": 0.8636448636968085,
+        "mean_set_size": 1.2045327044547873,
+        "certified_precision": 0.8874607547124418,
+        "shell_error_rate": 0.48175238095238093
+      },
+      "NIST_IN718_w64_0_64": {
+        "coverage": 0.8966142370345744,
+        "singleton_frac": 0.8409553690159575,
+        "mean_set_size": 1.2385669464760638,
+        "certified_precision": 0.8770615340902072,
+        "shell_error_rate": 0.48905872362662484
+      },
+      "NIST_IN718_w64_64_0": {
+        "coverage": 0.8868226396276596,
+        "singleton_frac": 0.8314702460106383,
+        "mean_set_size": 1.2527946309840425,
+        "certified_precision": 0.8638828497888398,
+        "shell_error_rate": 0.5044075946245838
+      },
+      "NIST_IN718_w64_64_64": {
+        "coverage": 0.9155844830452128,
+        "singleton_frac": 0.8812489611037234,
+        "mean_set_size": 1.178126558344415,
+        "certified_precision": 0.9042092295359296,
+        "shell_error_rate": 0.4592100083110975
+      }
+    }
+  },
+  "temperature": 0.9900104373375852,
+  "feature_importance_gain": {
+    "cost1": 3140776.993808031,
+    "margin12": 453386.76268446445,
+    "rel_margin": 79115.8130171895,
+    "rawdist1": 141098.22754859924,
+    "depth_t": 40417.83145093918,
+    "edge_dist": 21433.67584681511,
+    "gap": 5775.581967532635,
+    "n_candidates": 115.07261848449707,
+    "support": 0.0,
+    "miso12": 424048.91551727057,
+    "persistent1": 36220.4148055315,
+    "flow_mag": 147006.50657492876
+  },
+  "train_rows": 2397604
+}

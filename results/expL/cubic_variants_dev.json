@@ -1,0 +1,314 @@
+{
+ "PureIron_w0_64_0": {
+  "material": "PureIron",
+  "cub5": {
+   "n": 156228,
+   "strict": 14503,
+   "tol": 5107,
+   "novel": 1789,
+   "tracks": 131
+  },
+  "cub2": {
+   "n": 156228,
+   "strict": 14504,
+   "tol": 5108,
+   "novel": 1789,
+   "tracks": 142
+  },
+  "cub1": {
+   "n": 156228,
+   "strict": 14496,
+   "tol": 5101,
+   "novel": 1762,
+   "tracks": 184
+  }
+ },
+ "PureIron_w0_64_64": {
+  "material": "PureIron",
+  "cub5": {
+   "n": 188988,
+   "strict": 17350,
+   "tol": 5642,
+   "novel": 551,
+   "tracks": 318
+  },
+  "cub2": {
+   "n": 188988,
+   "strict": 17354,
+   "tol": 5649,
+   "novel": 556,
+   "tracks": 324
+  },
+  "cub1": {
+   "n": 188988,
+   "strict": 17339,
+   "tol": 5643,
+   "novel": 562,
+   "tracks": 370
+  }
+ },
+ "PureIron_w0_128_64": {
+  "material": "PureIron",
+  "cub5": {
+   "n": 158246,
+   "strict": 6913,
+   "tol": 1634,
+   "novel": 201,
+   "tracks": 64
+  },
+  "cub2": {
+   "n": 158246,
+   "strict": 6974,
+   "tol": 1640,
+   "novel": 201,
+   "tracks": 78
+  },
+  "cub1": {
+   "n": 158246,
+   "strict": 6975,
+   "tol": 1655,
+   "novel": 206,
+   "tracks": 132
+  }
+ },
+ "E309L_w0_0_0": {
+  "material": "E309L",
+  "cub5": {
+   "n": 172058,
+   "strict": 8200,
+   "tol": 881,
+   "novel": 272,
+   "tracks": 79
+  },
+  "cub2": {
+   "n": 172058,
+   "strict": 8125,
+   "tol": 888,
+   "novel": 249,
+   "tracks": 235
+  },
+  "cub1": {
+   "n": 172058,
+   "strict": 8102,
+   "tol": 863,
+   "novel": 257,
+   "tracks": 605
+  }
+ },
+ "E309L_w0_0_64": {
+  "material": "E309L",
+  "cub5": {
+   "n": 181988,
+   "strict": 7535,
+   "tol": 419,
+   "novel": 146,
+   "tracks": 56
+  },
+  "cub2": {
+   "n": 181988,
+   "strict": 7589,
+   "tol": 421,
+   "novel": 132,
+   "tracks": 90
+  },
+  "cub1": {
+   "n": 181988,
+   "strict": 7637,
+   "tol": 436,
+   "novel": 140,
+   "tracks": 300
+  }
+ },
+ "NIST_IN718_w0_0_0": {
+  "material": "NIST_IN718",
+  "cub5": {
+   "n": 192512,
+   "strict": 35080,
+   "tol": 3561,
+   "novel": 7249,
+   "tracks": 1518
+  },
+  "cub2": {
+   "n": 192512,
+   "strict": 33621,
+   "tol": 686,
+   "novel": 4005,
+   "tracks": 3680
+  },
+  "cub1": {
+   "n": 192512,
+   "strict": 36200,
+   "tol": 1274,
+   "novel": 6815,
+   "tracks": 16310
+  }
+ },
+ "NIST_IN718_w0_0_64": {
+  "material": "NIST_IN718",
+  "cub5": {
+   "n": 192512,
+   "strict": 30454,
+   "tol": 1940,
+   "novel": 4117,
+   "tracks": 1558
+  },
+  "cub2": {
+   "n": 192512,
+   "strict": 30059,
+   "tol": 413,
+   "novel": 3025,
+   "tracks": 3842
+  },
+  "cub1": {
+   "n": 192512,
+   "strict": 32339,
+   "tol": 934,
+   "novel": 5326,
+   "tracks": 17692
+  }
+ },
+ "NIST_IN718_w0_64_0": {
+  "material": "NIST_IN718",
+  "cub5": {
+   "n": 192512,
+   "strict": 27263,
+   "tol": 410,
+   "novel": 2803,
+   "tracks": 1406
+  },
+  "cub2": {
+   "n": 192512,
+   "strict": 28664,
+   "tol": 341,
+   "novel": 2672,
+   "tracks": 3804
+  },
+  "cub1": {
+   "n": 192512,
+   "strict": 31131,
+   "tol": 734,
+   "novel": 4595,
+   "tracks": 18246
+  }
+ },
+ "NIST_IN718_w0_64_64": {
+  "material": "NIST_IN718",
+  "cub5": {
+   "n": 192512,
+   "strict": 27814,
+   "tol": 792,
+   "novel": 3707,
+   "tracks": 1527
+  },
+  "cub2": {
+   "n": 192512,
+   "strict": 28493,
+   "tol": 288,
+   "novel": 2895,
+   "tracks": 3481
+  },
+  "cub1": {
+   "n": 192512,
+   "strict": 30403,
+   "tol": 678,
+   "novel": 4640,
+   "tracks": 16506
+  }
+ },
+ "NIST_IN718_w64_0_0": {
+  "material": "NIST_IN718",
+  "cub5": {
+   "n": 192512,
+   "strict": 31372,
+   "tol": 611,
+   "novel": 4541,
+   "tracks": 1423
+  },
+  "cub2": {
+   "n": 192512,
+   "strict": 33247,
+   "tol": 815,
+   "novel": 4733,
+   "tracks": 4229
+  },
+  "cub1": {
+   "n": 192512,
+   "strict": 35794,
+   "tol": 1423,
+   "novel": 7850,
+   "tracks": 19436
+  }
+ },
+ "NIST_IN718_w64_0_64": {
+  "material": "NIST_IN718",
+  "cub5": {
+   "n": 192512,
+   "strict": 34882,
+   "tol": 1020,
+   "novel": 4756,
+   "tracks": 1591
+  },
+  "cub2": {
+   "n": 192512,
+   "strict": 36581,
+   "tol": 863,
+   "novel": 4717,
+   "tracks": 3916
+  },
+  "cub1": {
+   "n": 192512,
+   "strict": 40337,
+   "tol": 1480,
+   "novel": 8288,
+   "tracks": 18804
+  }
+ },
+ "NIST_IN718_w64_64_0": {
+  "material": "NIST_IN718",
+  "cub5": {
+   "n": 192512,
+   "strict": 38152,
+   "tol": 974,
+   "novel": 6067,
+   "tracks": 1745
+  },
+  "cub2": {
+   "n": 192512,
+   "strict": 39639,
+   "tol": 945,
+   "novel": 5928,
+   "tracks": 3919
+  },
+  "cub1": {
+   "n": 192512,
+   "strict": 42619,
+   "tol": 1800,
+   "novel": 9734,
+   "tracks": 18088
+  }
+ },
+ "NIST_IN718_w64_64_64": {
+  "material": "NIST_IN718",
+  "cub5": {
+   "n": 192512,
+   "strict": 26749,
+   "tol": 830,
+   "novel": 3661,
+   "tracks": 1272
+  },
+  "cub2": {
+   "n": 192512,
+   "strict": 27488,
+   "tol": 437,
+   "novel": 3152,
+   "tracks": 2764
+  },
+  "cub1": {
+   "n": 192512,
+   "strict": 30206,
+   "tol": 780,
+   "novel": 5465,
+   "tracks": 14337
+  }
+ }
+}

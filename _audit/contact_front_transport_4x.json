@@ -1,0 +1,33 @@
+{
+  "primary": [
+    "PureIron",
+    "E309L",
+    "SmallIN100",
+    "NIST_IN718",
+    "AA6014_IA_interior",
+    "Zircaloy4Nb_beta"
+  ],
+  "auxiliary": [
+    "AA6014_NoIA"
+  ],
+  "lattice_radius": 2.0,
+  "matching": "same oriented pair, reciprocal nearest, distance at most plane gap",
+  "stationary": "same correspondences, hold nearest endpoint",
+  "matched": "connectivity-accepted prefix at minimum edit count of two variants",
+  "metrics": [
+    "face_f1",
+    "instance_f1",
+    "contact_f1",
+    "hidden_deg",
+    "mean_c2_rmse_zyx"
+  ],
+  "dependencies": {
+    "exp7_4x_contact_front_transport.py": "a9e7883130f8c80e4e33e0efbc761955aacfdd9832739adb465ef331810001d6",
+    "connected_boundary_transfer_external_4x.json": "0895f665a9b40fca7944655ac1812f8870c563661de67b92145c8b602e8aeb8b",
+    "local_contact_transfer_4x.json": "05b62c9980c89bd99268ce9e90fdef65c07794cf6b3d079c50079228e233b38e",
+    "zircaloy_beta_visible_survey_189.json": "eb53fe4f371be2a7e4b2b5cc0b05daa4bc57ac065048d0ec86b824e302d40deb",
+    "exp5_three_plane_connected_relaxation.py": "cc26cb2426e59578e5633d5d4f82779a994e4b5e55cc4144d74903a9179c888a",
+    "exp4_linked_sections.py": "62d983b82b69a671b526ad7b234e631c2e5c00ac54248481d790a3fc7fec0139",
+    "section_flow.py": "993e2b965657937716144c9a74c643917d384d8af077ec7cc453d74872fcd27f"
+  }
+}

@@ -1,0 +1,1272 @@
+{
+  "doi": "10.5281/zenodo.19226606",
+  "source": "https://zenodo.org/api/records/19226606/files/ctf%20files%20NoIA%20alloy.zip/content",
+  "role": "external raw-derived specimen",
+  "sample": "AA6014 rolled aluminium without intermediate annealing",
+  "crystal_structure": "FCC",
+  "license": "CC BY 4.0",
+  "source_archive_bytes": 6946149134,
+  "source_grid_xy": [
+    980,
+    750
+  ],
+  "source_step_xy": [
+    0.7462,
+    0.7462
+  ],
+  "source_axes": "raw serial order, raster y, raster x",
+  "source_slice_indices": [
+    230,
+    293
+  ],
+  "registration": "integer translation from adjacent orientation strips",
+  "raw_prefetch_yx": [
+    [
+      16,
+      144
+    ],
+    [
+      256,
+      724
+    ]
+  ],
+  "registered_crop_yx": [
+    [
+      40,
+      104
+    ],
+    [
+      42,
+      426
+    ]
+  ],
+  "shifts_yx": [
+    [
+      6,
+      11
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      10,
+      8
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      11,
+      5
+    ],
+    [
+      10,
+      5
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      -1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      3,
+      -2
+    ],
+    [
+      4,
+      -2
+    ],
+    [
+      3,
+      -2
+    ],
+    [
+      2,
+      -1
+    ],
+    [
+      3,
+      -1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      3,
+      -1
+    ],
+    [
+      3,
+      -1
+    ],
+    [
+      4,
+      -1
+    ],
+    [
+      3,
+      -1
+    ],
+    [
+      3,
+      -2
+    ],
+    [
+      4,
+      -2
+    ],
+    [
+      3,
+      -2
+    ],
+    [
+      2,
+      -2
+    ],
+    [
+      1,
+      -3
+    ],
+    [
+      3,
+      -3
+    ],
+    [
+      3,
+      -3
+    ],
+    [
+      4,
+      -3
+    ],
+    [
+      3,
+      -3
+    ],
+    [
+      3,
+      -3
+    ],
+    [
+      3,
+      -3
+    ],
+    [
+      1,
+      -3
+    ],
+    [
+      2,
+      -3
+    ],
+    [
+      1,
+      -3
+    ],
+    [
+      3,
+      -4
+    ],
+    [
+      4,
+      -4
+    ],
+    [
+      2,
+      -4
+    ],
+    [
+      2,
+      -4
+    ]
+  ],
+  "registration_score_improvements": [
+    0.00042300014946609725,
+    0.0021059277750823174,
+    0.002778636955867075,
+    0.006975960969088242,
+    0.0064966288839937505,
+    0.0013420361047890546,
+    0.007355408971967932,
+    0.0033101235703206578,
+    0.0072596684716641855,
+    0.0012814006717969352,
+    0.0032584100565001923,
+    0.00722919772190725,
+    0.0005793410214037144,
+    0.002422192741277766,
+    0.0018608396233037137,
+    0.0,
+    0.0014339276988339636,
+    0.0,
+    0.0,
+    0.0005797788630333284,
+    0.004487223912685987,
+    0.0008859962586616485,
+    9.64729151665079e-05,
+    0.0017981404657545965,
+    0.002551417687207051,
+    0.010241556081149045,
+    0.000596334045885656,
+    0.0004295760660688744,
+    0.003569998870867736,
+    0.0013580349636101866,
+    0.0,
+    0.0021800997331366846,
+    0.002142343099252407,
+    0.0016863085942506583,
+    0.003148898830719387,
+    0.008349643749697067,
+    0.000779246478208837,
+    0.0013650180667685871,
+    0.002238835187265754,
+    0.0008385804342945016,
+    0.0022742718551080673,
+    0.002979054143808367,
+    0.0,
+    0.001063808967492138,
+    0.0014354911922873593,
+    0.0001782357657654117,
+    0.0022807567814575394,
+    0.0011156519234367486,
+    0.0024180418333365657,
+    0.0006752325029229355,
+    0.004601679850239018,
+    0.0,
+    0.001467729281464201,
+    0.002689548784708698,
+    0.0,
+    0.0,
+    0.004574374892161906,
+    0.0015324407135579483,
+    0.00224154018122012,
+    0.004610376688246822,
+    0.002518689858568927,
+    0.005233186494148003,
+    0.0
+  ],
+  "segmentation": "Project segmentation at 5 degrees and minimum size 16",
+  "indexed_fraction": 0.7682762145996094,
+  "processed_shape_zyx": [
+    64,
+    64,
+    384
+  ],
+  "processed_sha256": "f34681d6d286177eba755b621afd1dc80bd07d5924d5bd35207a81a3b55758aa",
+  "layers": [
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 230.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 1879824937,
+      "prefix_sha256": "4530c989ce594fa95d581b075cf63db5e00f31ed346b4ad1e421f4c109d49b9c"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 231.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 1578489342,
+      "prefix_sha256": "f733f5d9980fcf8c288ae4f72a53c4441ca2280f80a8f32dd10e67a09c046050"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 232.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 1340567724,
+      "prefix_sha256": "d0ddedd14b0a0d0d9367d1ec9ae3e9f5cdc1f48e1dceef8b345813a2d7acc201"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 233.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 324231484,
+      "prefix_sha256": "03b6f2e0f9e00f125cade85fe9e94bbc636df0fb2b9c5080f011a87303c21f40"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 234.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 3767869001,
+      "prefix_sha256": "08505c8a0e638058cb582dc9e4ec63a4d9a73bdfc1203dab071e151646980f76"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 235.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 3919357772,
+      "prefix_sha256": "2e0032dc061f6f6ea19a74669893a1f76ffc231b5cb4fba968a3eccad402bd52"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 236.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 943975220,
+      "prefix_sha256": "be3fe709a8bc49f2447bda7c92c0c6624fd44d8d32bbd673dc4808143db12ec3"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 237.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 3422011013,
+      "prefix_sha256": "74bc56bde1496830b37e4bcc9b4756b5558e0411154a27468812c157759599d1"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 238.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 165072297,
+      "prefix_sha256": "644c3f052f790a0e10ffbaf37c49bc05656338d1516076bb3399629f3c87cc06"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 239.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 3131781375,
+      "prefix_sha256": "8543f6f322124c4c54c45876fb633f8c20aaf2181f3dabebb92eea5713a75a04"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 240.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 3019030965,
+      "prefix_sha256": "6dcb16f0d6da7de852e222defb7427a85c72c7ffd47ef2cee039f5a29d9ca51f"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 241.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 1853772414,
+      "prefix_sha256": "62911f5511dabec5c5fddef8e8f84f4bd8c422d93ca9f3d19e0da0f9bef31e49"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 242.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 999735609,
+      "prefix_sha256": "12ebcd1d5a068e044d923f0d7941dd67557c1c857f838d489e83ad1d846b2fcb"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 243.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 4044684938,
+      "prefix_sha256": "91594e5d0476d4d6eaf70259ce4482719540c7008b9079d0fef94760c5af38aa"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 244.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 546379586,
+      "prefix_sha256": "6acf072784d2717ea92120d7799e246ff07ab74fbb972d56f2e3248fc838e72b"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 245.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 285252502,
+      "prefix_sha256": "edd0bbebfabe8f8942c50b6197baa8efd9be420def0dccb063a04b1dbc7cac4b"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 246.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 51324506,
+      "prefix_sha256": "fd4fe64f37fd9db250f7f6642bcd121991590685750afc138eb6fd178f196e32"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 247.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 849467598,
+      "prefix_sha256": "8da15de172197f608f5b6dd46265019f21fb8ed17c06fe9535aaa6e5aef46ee8"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 248.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 2967059968,
+      "prefix_sha256": "eb3aace54b79b5820c419ae90cd8ffecf3905bd1107854eb78c90289edd0be5a"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 249.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 602493661,
+      "prefix_sha256": "093a68552307b2523c4b7efac79853cc3d9eccaf0aa191e765f114809cf3c637"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 250.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 362008299,
+      "prefix_sha256": "9fd401e331bcdb45fb138fd30640ad4ffcb1541fc1ab1054ab7dc07e69be44c5"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 251.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 2181140373,
+      "prefix_sha256": "31905fbfcfcab36195744885699d4a2467db42875e25a63cb57af94d022c926f"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 252.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 1361160708,
+      "prefix_sha256": "cdb2e76c560bf874958643e89c9cfefd0eb349066de1df7023e8c05b2054240a"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 253.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 2318591654,
+      "prefix_sha256": "3f9381dbda75ae9c6c22beb849478730c482a52943fe6a6c2914d26b3b46aa16"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 254.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 1281585715,
+      "prefix_sha256": "c4267b057ba73b7145bf3c7ec8b64a14308dbaaac926370dd1a5b66911e3eb64"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 255.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 2261840050,
+      "prefix_sha256": "8c7e935e6687922f9ffdcd2c49d565470bc944b1dd9ca13a1235d27bdad5f5d6"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 256.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 3304828175,
+      "prefix_sha256": "94a3e19526998aad8070080b7adc716a6b0c5d65e7c4539c0d5a5f1b0f7c8be9"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 257.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 132863033,
+      "prefix_sha256": "684fd585513c8a0edce3123887460108aacb6d7017589cb30e347aeb6be15cd8"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 258.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 834229428,
+      "prefix_sha256": "3f7fab01b9e201c8f511690523ab0fc2e59eedd3f8198c9e17bf61df4a1d6565"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 259.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 1829931076,
+      "prefix_sha256": "624772ed55ca7d36ca4bb97005cc9cc6f4db62e13d82a2a26549d5945a342b36"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 260.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 3589384563,
+      "prefix_sha256": "a4b7d5b7c4d164bdf29f8e70564f1607c15cf9c81ec1d996cc092d35081a9dc0"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 261.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 748300628,
+      "prefix_sha256": "6b875edd1ba1e38ac8f30367eda0377bcb229fa0f5699824f3a4174124b262b7"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 262.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 532091394,
+      "prefix_sha256": "1778c9d22357b568b8f90fa5dee3d2634052830eacdb67b49c40919a49db8adf"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 263.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 962263708,
+      "prefix_sha256": "24ae1e15ba97e48351a43038bc96601aab5ca7846f6523f4d355c92871fa0cd5"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 264.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 2989700530,
+      "prefix_sha256": "8e94d8b1991bae478f639394fc0b17d28db1b953c348e372d408a06960cadfb1"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 265.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 1696402449,
+      "prefix_sha256": "bc445d08d40cdfec0e6b2176423671fee495a33ea6e901aa4d576adbc3a7f6ac"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 266.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 2716643685,
+      "prefix_sha256": "7029cc4bf4d9efb26c9528a8937dd21ca5c59abe65bdfb69c3872a737a6d435d"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 267.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 1853030164,
+      "prefix_sha256": "0096d504cec07cce6e770dc2ff01c742945326654f7f92160e22785303aeb0e8"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 268.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 429405116,
+      "prefix_sha256": "1053d738dc1edc7add3a6297675bb53e3fe444ac83ca1340178f5ee6d0ef8122"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 269.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 1243709457,
+      "prefix_sha256": "2ffdcc5f6abb1c2a3c87f01bbc5c4a607a3a247f47b5ca954037483920f9046f"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 270.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 1000017633,
+      "prefix_sha256": "a8e6abd011271f7824a43fef8dd9f7aae6eefd25b3b3cabec16249f70ccfbfed"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 271.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 3061216772,
+      "prefix_sha256": "f86e8783a9d1dfdc12aef9add86a623144722fe0894ae916708d0adfa548231d"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 272.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 3040000926,
+      "prefix_sha256": "aa47a6a035c2d41572ce688a087b8931d09f19f097d34c4a4c36381625cf9898"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 273.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 2448638552,
+      "prefix_sha256": "b73d085dd4142d599b6f6d56783dcfac35ab1f527a4c2ac84bb4ea30b02e208d"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 274.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 2820317695,
+      "prefix_sha256": "b6bff138b01b8b94700c09fd46ea39e11491288be8dea24fce1c9d83eaaab3ec"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 275.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 773641727,
+      "prefix_sha256": "44ab5c4292ca114ca154e6a81f6864ae437887a681dd84fc6872051a45d58b05"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 276.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 4132169271,
+      "prefix_sha256": "16fc6ab7798063d88e609fccce34a00f028605b9cb0e52a12ba957480eb9b797"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 277.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 1680902053,
+      "prefix_sha256": "dd98f3edba329c401a1744692c546a2545509a9d05c1827c3f1320421a8c2b9f"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 278.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 2094320585,
+      "prefix_sha256": "366cba3131c0c2f1ac5f7f0bc1feef31faa98fa63655d3452d8ed2ce1a26e5fd"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 279.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 448758733,
+      "prefix_sha256": "3647bdd8e2013d5cbf9a8487ed4fd0f9baee6c913af2d3b4c93b394fd67d8ce9"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 280.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 2963067303,
+      "prefix_sha256": "a84eecedf81076e2a96616cf7660487db8e582a20405ed33718a3391aefc4ef3"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 281.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 2452603946,
+      "prefix_sha256": "14a25a69e76898f0a12eeab5a680d3d9834a1290f0d3bd3aa081080badbd58fa"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 282.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 1379881511,
+      "prefix_sha256": "e4d6ef116e059edc48bcca7c17c59b8edb00e3ebf2267580e2b4f20e91f9309f"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 283.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 3450303961,
+      "prefix_sha256": "2f0b24cf0093c7c184d0fa50a04e12203aaca419b7ed0171803d47c0d9c1dda1"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 284.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 1226834791,
+      "prefix_sha256": "563e0bb92d16ad7eab098c8dff14883d0ed53fdf80833106f309fe16311eba9d"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 285.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 4238724000,
+      "prefix_sha256": "cd985290ef39b136cbd01c7f54cb32bf3155fe146c5fd361833f2a51e84fe91d"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 286.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 3683017031,
+      "prefix_sha256": "7aceec92176fce5fa57580590fb30d02f265a3412159e6cd9ff69a08c4a47e8b"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 287.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 3080245564,
+      "prefix_sha256": "af5a2c7b81c8384ae6db382ffc852f38f0f30b354aedb0f66216406504d4d986"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 288.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 4246676604,
+      "prefix_sha256": "056397771fa1b0aeb0555379144449efd2feee92531dee322ef2d91d90e29c0b"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 289.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 1723006442,
+      "prefix_sha256": "58349516bb150617f9117df392830a9b9b7a0db701483f8f062b1da4d446ef69"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 290.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 4150409892,
+      "prefix_sha256": "4aa5a3b561395158df6c862fe48c515428f7ddf6624b4c87bb4663ce763b0a9b"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 291.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 566388668,
+      "prefix_sha256": "cd697639b972fbedf4e920b01749443398d66600f058d93566c74d26fd564842"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 292.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 2754503012,
+      "prefix_sha256": "fa16bffbad2fe62391948634f10c78816f233c84813ac53fe15e238b54aae1a6"
+    },
+    {
+      "member": "ctf files NoIA/CIGGSmay_ 293.ctf",
+      "prefix_bytes": 2800000,
+      "source_grid_xy": [
+        980,
+        750
+      ],
+      "source_step_xy": [
+        0.7462,
+        0.7462
+      ],
+      "zip_crc32": 804249104,
+      "prefix_sha256": "1e6f2b7c2e15462d19acb04952a3dac6e97fd2d361de7095d6191c91cdf40869"
+    }
+  ]
+}

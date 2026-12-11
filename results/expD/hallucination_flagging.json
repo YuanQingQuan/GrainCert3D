@@ -1,0 +1,5 @@
+{
+  "flag_fraction_mean": 0.9120545285494575,
+  "flag_fraction_min": 0.3333333333333333,
+  "interpretation": "of grain contacts falsely present in naive reconstruction, fraction touching at least one non-certified voxel; certificate user is warned about exactly these"
+}

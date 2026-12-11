@@ -1,0 +1,38 @@
+{
+  "AA6014_IA_interior": {
+    "split_coverage": 0.9833860236313575,
+    "split_singleton": 0.9729666800240554,
+    "crc_coverage": 0.9784094311085134,
+    "crc_singleton": 0.9848296748291984
+  },
+  "AA6014_NoIA": {
+    "split_coverage": 0.9756308120253014,
+    "split_singleton": 0.9753287810001744,
+    "crc_coverage": 0.971120314492687,
+    "crc_singleton": 0.986502401784002
+  },
+  "Al1050": {
+    "split_coverage": 0.9685545373314216,
+    "split_singleton": 0.9643673503314424,
+    "crc_coverage": 0.9611672173389024,
+    "crc_singleton": 0.9810173929306153
+  },
+  "BeladiFerrite": {
+    "split_coverage": 0.9152096146387411,
+    "split_singleton": 0.9075031686336437,
+    "crc_coverage": 0.9014550608100621,
+    "crc_singleton": 0.9379129612699469
+  },
+  "SmallIN100": {
+    "split_coverage": 0.8703540144847722,
+    "split_singleton": 0.8732790240962603,
+    "crc_coverage": 0.8515674518646287,
+    "crc_singleton": 0.9123016656449049
+  },
+  "Ti64BisQue": {
+    "split_coverage": 0.934809258643617,
+    "split_singleton": 0.5905138380984043,
+    "crc_coverage": 0.9164104055851063,
+    "crc_singleton": 0.6712568567154256
+  }
+}

@@ -1,0 +1,32 @@
+hex5 endpoint=tol    blind: n_B 28941 | S010: risk 0.0655 cert 0.519 cond 0.126 ok 0.454 S005: risk 0.0310 cert 0.368 cond 0.084 ok 0.337
+hex5 endpoint=strict blind: n_B 28941 | S010: risk 0.0828 cert 0.177 cond 0.468 ok 0.094 S005: risk 0.0389 cert 0.091 cond 0.428 ok 0.052
+hex2 endpoint=tol    blind: n_B 33517 | S010: risk 0.0505 cert 0.493 cond 0.102 ok 0.443 S005: risk 0.0225 cert 0.342 cond 0.066 ok 0.320
+hex2 endpoint=strict blind: n_B 33517 | S010: risk 0.0754 cert 0.170 cond 0.443 ok 0.095 S005: risk 0.0345 cert 0.088 cond 0.392 ok 0.053
+check (hex5, tolerance endpoint, Ti64BisQue_w0_0_0) vs results/expJ/frozen_eval_tol.json: max abs diff 0.00e+00
+
+boundary-pair certificate on the HCP windows (single-specimen window-level envelope, calibration = 5 HCP windows)
+   variant/endpoint   arm    alpha | calib: viol/worst/cert/err|cert/ok           | blind Ti64: risk / cert / err|cert / ok
+   hex5/tol           S0     0.10  | 0/5 worst 0.0786 cert 0.492 cond 0.140 ok 0.423      | 0.0655 / 0.519 / 0.126 / 0.454
+   hex5/tol           S0     0.05  | 0/5 worst 0.0385 cert 0.338 cond 0.098 ok 0.305      | 0.0310 / 0.368 / 0.084 / 0.337
+   hex5/tol           S_any  0.10  | 0/5 worst 0.0796 cert 0.488 cond 0.143 ok 0.418      | 0.0671 / 0.515 / 0.130 / 0.448
+   hex5/tol           S_any  0.05  | 0/5 worst 0.0392 cert 0.341 cond 0.099 ok 0.307      | 0.0317 / 0.363 / 0.087 / 0.331
+   hex5/tol           S_both 0.10  | 0/5 worst 0.0017 cert 0.029 cond 0.035 ok 0.028      | 0.0011 / 0.026 / 0.044 / 0.025
+   hex5/tol           S_both 0.05  | 0/5 worst 0.0017 cert 0.029 cond 0.035 ok 0.028      | 0.0011 / 0.026 / 0.044 / 0.025
+   hex5/strict        S0     0.10  | 0/5 worst 0.0918 cert 0.174 cond 0.506 ok 0.086      | 0.0828 / 0.177 / 0.468 / 0.094
+   hex5/strict        S0     0.05  | 0/5 worst 0.0460 cert 0.093 cond 0.471 ok 0.049      | 0.0389 / 0.091 / 0.428 / 0.052
+   hex5/strict        S_any  0.10  | 0/5 worst 0.0922 cert 0.176 cond 0.503 ok 0.087      | 0.0837 / 0.177 / 0.474 / 0.093
+   hex5/strict        S_any  0.05  | 0/5 worst 0.0450 cert 0.093 cond 0.464 ok 0.050      | 0.0392 / 0.092 / 0.426 / 0.053
+   hex5/strict        S_both 0.10  | 0/5 worst 0.0129 cert 0.029 cond 0.389 ok 0.017      | 0.0101 / 0.026 / 0.389 / 0.016
+   hex5/strict        S_both 0.05  | 0/5 worst 0.0129 cert 0.029 cond 0.389 ok 0.017      | 0.0101 / 0.026 / 0.389 / 0.016
+   hex2/tol           S0     0.10  | 0/5 worst 0.0704 cert 0.477 cond 0.121 ok 0.420      | 0.0505 / 0.493 / 0.102 / 0.443
+   hex2/tol           S0     0.05  | 0/5 worst 0.0334 cert 0.326 cond 0.079 ok 0.301      | 0.0225 / 0.342 / 0.066 / 0.320
+   hex2/tol           S_any  0.10  | 0/5 worst 0.0709 cert 0.472 cond 0.126 ok 0.413      | 0.0516 / 0.487 / 0.106 / 0.435
+   hex2/tol           S_any  0.05  | 0/5 worst 0.0339 cert 0.327 cond 0.081 ok 0.301      | 0.0228 / 0.340 / 0.067 / 0.317
+   hex2/tol           S_both 0.10  | 0/5 worst 0.0007 cert 0.023 cond 0.021 ok 0.023      | 0.0003 / 0.016 / 0.019 / 0.015
+   hex2/tol           S_both 0.05  | 0/5 worst 0.0007 cert 0.023 cond 0.021 ok 0.023      | 0.0003 / 0.016 / 0.019 / 0.015
+   hex2/strict        S0     0.10  | 0/5 worst 0.0885 cert 0.172 cond 0.478 ok 0.090      | 0.0754 / 0.170 / 0.443 / 0.095
+   hex2/strict        S0     0.05  | 0/5 worst 0.0428 cert 0.089 cond 0.441 ok 0.050      | 0.0345 / 0.088 / 0.392 / 0.053
+   hex2/strict        S_any  0.10  | 0/5 worst 0.0878 cert 0.172 cond 0.472 ok 0.091      | 0.0771 / 0.174 / 0.442 / 0.097
+   hex2/strict        S_any  0.05  | 0/5 worst 0.0425 cert 0.090 cond 0.434 ok 0.051      | 0.0349 / 0.090 / 0.386 / 0.055
+   hex2/strict        S_both 0.10  | 0/5 worst 0.0093 cert 0.023 cond 0.372 ok 0.015      | 0.0050 / 0.016 / 0.319 / 0.011
+   hex2/strict        S_both 0.05  | 0/5 worst 0.0093 cert 0.023 cond 0.372 ok 0.015      | 0.0050 / 0.016 / 0.319 / 0.011

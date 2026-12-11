@@ -1,0 +1,188 @@
+{
+ "Ti64Cal_x237": {
+  "group": "cal",
+  "hex5": {
+   "n": 192512,
+   "strict": 24206,
+   "tol": 3537,
+   "novel": 3732,
+   "tracks": 624
+  },
+  "hex2": {
+   "n": 192512,
+   "strict": 21313,
+   "tol": 679,
+   "novel": 847,
+   "tracks": 827
+  },
+  "id5": {
+   "n": 192512,
+   "strict": 27387,
+   "tol": 2340,
+   "novel": 7209,
+   "tracks": 19313
+  },
+  "cubic5": {
+   "n": 192512,
+   "strict": 27476,
+   "tol": 2835,
+   "novel": 4273,
+   "tracks": 8657
+  }
+ },
+ "Ti64Cal_x37": {
+  "group": "cal",
+  "hex5": {
+   "n": 192512,
+   "strict": 33548,
+   "tol": 12132,
+   "novel": 12102,
+   "tracks": 695
+  },
+  "hex2": {
+   "n": 192512,
+   "strict": 22538,
+   "tol": 654,
+   "novel": 1009,
+   "tracks": 844
+  },
+  "id5": {
+   "n": 192512,
+   "strict": 29522,
+   "tol": 3172,
+   "novel": 7256,
+   "tracks": 17739
+  },
+  "cubic5": {
+   "n": 192512,
+   "strict": 30490,
+   "tol": 4824,
+   "novel": 4634,
+   "tracks": 8872
+  }
+ },
+ "Ti64Cal_y285": {
+  "group": "cal",
+  "hex5": {
+   "n": 192512,
+   "strict": 43278,
+   "tol": 19780,
+   "novel": 19476,
+   "tracks": 855
+  },
+  "hex2": {
+   "n": 192512,
+   "strict": 24305,
+   "tol": 1009,
+   "novel": 1077,
+   "tracks": 1198
+  },
+  "id5": {
+   "n": 192512,
+   "strict": 31706,
+   "tol": 4215,
+   "novel": 7826,
+   "tracks": 20704
+  },
+  "cubic5": {
+   "n": 192512,
+   "strict": 33801,
+   "tol": 6590,
+   "novel": 5639,
+   "tracks": 10740
+  }
+ },
+ "Ti64Cal_y285x37": {
+  "group": "cal",
+  "hex5": {
+   "n": 192512,
+   "strict": 24509,
+   "tol": 3917,
+   "novel": 3393,
+   "tracks": 820
+  },
+  "hex2": {
+   "n": 192512,
+   "strict": 21358,
+   "tol": 652,
+   "novel": 1040,
+   "tracks": 927
+  },
+  "id5": {
+   "n": 192512,
+   "strict": 26597,
+   "tol": 2239,
+   "novel": 7090,
+   "tracks": 18568
+  },
+  "cubic5": {
+   "n": 192512,
+   "strict": 27042,
+   "tol": 3233,
+   "novel": 4540,
+   "tracks": 8567
+  }
+ },
+ "Ti64Cal_y40": {
+  "group": "cal",
+  "hex5": {
+   "n": 192512,
+   "strict": 41844,
+   "tol": 20306,
+   "novel": 20836,
+   "tracks": 651
+  },
+  "hex2": {
+   "n": 192512,
+   "strict": 22037,
+   "tol": 976,
+   "novel": 1398,
+   "tracks": 1044
+  },
+  "id5": {
+   "n": 192512,
+   "strict": 29122,
+   "tol": 3649,
+   "novel": 6581,
+   "tracks": 22887
+  },
+  "cubic5": {
+   "n": 192512,
+   "strict": 33700,
+   "tol": 8768,
+   "novel": 5046,
+   "tracks": 11318
+  }
+ },
+ "Ti64BisQue_w0_0_0": {
+  "group": "blind",
+  "hex5": {
+   "n": 192512,
+   "strict": 46246,
+   "tol": 24112,
+   "novel": 20803,
+   "tracks": 667
+  },
+  "hex2": {
+   "n": 192512,
+   "strict": 25375,
+   "tol": 2387,
+   "novel": 1303,
+   "tracks": 1101
+  },
+  "id5": {
+   "n": 192512,
+   "strict": 32468,
+   "tol": 5501,
+   "novel": 7566,
+   "tracks": 21186
+  },
+  "cubic5": {
+   "n": 192512,
+   "strict": 35008,
+   "tol": 8956,
+   "novel": 6155,
+   "tracks": 10402
+  }
+ }
+}

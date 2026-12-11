@@ -1,0 +1,19 @@
+[hex2] cal/Ti64Cal_x237: tracks 827 | voxel error strict 10.90% tolerance-aware 0.35% | swapped 0.4%
+[hex2] cal/Ti64Cal_x37: tracks 844 | voxel error strict 11.57% tolerance-aware 0.34% | swapped 0.3%
+[hex2] cal/Ti64Cal_y285: tracks 1198 | voxel error strict 12.42% tolerance-aware 0.49% | swapped 0.3%
+[hex2] cal/Ti64Cal_y285x37: tracks 927 | voxel error strict 10.94% tolerance-aware 0.34% | swapped 0.3%
+[hex2] cal/Ti64Cal_y40: tracks 1044 | voxel error strict 11.40% tolerance-aware 0.51% | swapped 0.2%
+[hex2] blind/Ti64BisQue_w0_0_0: tracks 1101 | voxel error strict 13.09% tolerance-aware 1.24% | swapped 0.3%
+=== variant hex2: SA-CRC voxel V0, calibration = 5 HCP calibration windows ===
+  leave-one-window-out inside the calibration windows (realized risk per held-out window; cov = 1 - risk)
+    calibrated on tol3   alpha=0.10: viol 0/5 (worst 0.0051) | singleton 1.0000 | l_x237 100% al_x37 100% l_y285 100% 285x37 100% al_y40 100%
+    calibrated on tol3   alpha=0.05: viol 0/5 (worst 0.0051) | singleton 1.0000 | l_x237 100% al_x37 100% l_y285 100% 285x37 100% al_y40 100%
+    calibrated on strict alpha=0.10: viol 0/5 (worst 0.0956) | singleton 0.9430 | l_x237 94% al_x37 94% l_y285 95% 285x37 94% al_y40 94%
+    calibrated on strict alpha=0.05: viol 0/5 (worst 0.0433) | singleton 0.8279 | l_x237 84% al_x37 83% l_y285 81% 285x37 84% al_y40 81%
+  blind Ti64 window (one evaluation):
+    calibrated on tol3   alpha=0.10: risk 0.0124 (cov 0.9876) singleton 1.0000 | strict coverage of the same set 0.8691
+    calibrated on tol3   alpha=0.05: risk 0.0124 (cov 0.9876) singleton 1.0000 | strict coverage of the same set 0.8691
+    calibrated on strict alpha=0.10: risk 0.0912 (cov 0.9088) singleton 0.9236 | strict coverage of the same set 0.9088
+    calibrated on strict alpha=0.05: risk 0.0482 (cov 0.9518) singleton 0.7989 | strict coverage of the same set 0.9518
+    voxel error of this reconstruction: strict 0.1309 in-plane tolerance 0.0588 3D tolerance 0.0124
+hex2 exit 0

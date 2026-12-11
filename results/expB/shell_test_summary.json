@@ -1,0 +1,8 @@
+{
+  "n_specimens_scored": 6,
+  "coverage_mean": 0.9413406103879033,
+  "coverage_min": 0.8703540144847722,
+  "singleton_frac_mean": 0.8806411787827045,
+  "auroc_min": 0.6905349263709541,
+  "auroc_mean": 0.8678663067006274
+}

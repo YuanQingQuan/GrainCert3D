@@ -1,0 +1,84 @@
+{
+  "doi": "10.18126/yc1m-nk41",
+  "paper_doi": "10.1016/j.ijplas.2024.104146",
+  "source": "https://data.materialsdatafacility.org/mdf_open/0989ee07-e015-494d-8805-8e2703e76763/1.0/sample_S_undeformed_6_grain_center_slice.h5",
+  "license": "CC BY 4.0",
+  "specimen": "LabDCT Al6016 T4",
+  "source_bytes": 567693056,
+  "datasets": {
+    "LabDCT/Data/GrainId": {
+      "shape": [
+        250,
+        60,
+        110
+      ],
+      "dtype": "int32",
+      "chunks": null,
+      "storage_bytes": 6600000,
+      "contiguous_offset": 6608944
+    },
+    "LabDCT/Data/PhaseId": {
+      "shape": [
+        250,
+        60,
+        110
+      ],
+      "dtype": "uint8",
+      "chunks": null,
+      "storage_bytes": 1650000,
+      "contiguous_offset": 14858944
+    },
+    "LabDCT/Data/Mask": {
+      "shape": [
+        250,
+        60,
+        110
+      ],
+      "dtype": "uint8",
+      "chunks": null,
+      "storage_bytes": 1650000,
+      "contiguous_offset": 13208944
+    },
+    "LabDCT/Data/Rodrigues": {
+      "shape": [
+        250,
+        60,
+        110,
+        3
+      ],
+      "dtype": "float32",
+      "chunks": null,
+      "storage_bytes": 19800000,
+      "contiguous_offset": 16508944
+    }
+  },
+  "space_group": 225,
+  "voxel_size_xyz_um": [
+    4.0,
+    4.0,
+    4.0
+  ],
+  "shape_zyx": [
+    250,
+    60,
+    110
+  ],
+  "indexed_fraction": 1.0,
+  "represented_grain_ids": 1666,
+  "prefix_bytes": 35995648,
+  "prefix_sha256": "0c5f0c2bef9b681f1cc680e0141d3854d30e5bb9895f8db353952b23055ff83c",
+  "additional_bytes": 1753088,
+  "additional_ranges": [
+    {
+      "start": 55574528,
+      "end": 56623103,
+      "sha256": "a4c88993dede51e190d94af75c688c0fd8a6ac571f2a34e9d0956915454df7e0"
+    },
+    {
+      "start": 35995648,
+      "end": 36700159,
+      "sha256": "ea2cdbde32bca40cefe83a5035595122184dba8a453aabb3511e5f8394d7ba7a"
+    }
+  ],
+  "processed_sha256": "6de522d7c6305eaec1a802ac369687b149bde474288f3daaa02a4159897655a4"
+}

@@ -1,0 +1,29 @@
+{
+  "URL": "https://zenodo.org/records/20323210/files/T4_AGG100_crop_gm3d.h5.zip?download=1",
+  "archive_bytes": 647232147,
+  "entries": [
+    {
+      "name": "T4_AGG100_crop_gm3d.h5",
+      "method": 8,
+      "csize": 647231609,
+      "usize": 11749231948,
+      "offset": 0,
+      "crc": 3486636353
+    },
+    {
+      "name": "__MACOSX/._T4_AGG100_crop_gm3d.h5",
+      "method": 8,
+      "csize": 86,
+      "usize": 163,
+      "offset": 647231721,
+      "crc": 800911653
+    }
+  ],
+  "bounded_hdf_probe": {
+    "compressed_prefix_bytes": 8388608,
+    "decoded_prefix_bytes": 28378810,
+    "datasets": [],
+    "exception": "HDF5 read outside bounded decompressed prefix",
+    "offset_diagnosis": "HDF5 read outside decoded prefix at 1807586884 for 176 bytes"
+  }
+}

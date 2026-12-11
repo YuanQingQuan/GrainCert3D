@@ -1,0 +1,29 @@
+{
+  "documentation": "https://axelhenningsson.github.io/crispy/#assets",
+  "commit": "5822c236ee552338199cb34fed0cbf9b25fbee49",
+  "files": [
+    {
+      "local_path": "data/raw/crispy_lab_dct_Al1050.h5",
+      "publisher_path": "assets/lab_dct_Al1050.h5",
+      "bytes": 1987744,
+      "sha256": "0893afb8cd8208f42c6fe40d0f7d4766626d5b07aaf176299644579fcdc3af44",
+      "specimen_name_in_file": "3 FGI",
+      "projections": 121,
+      "space_group": 225,
+      "shape_zyx": [64, 103, 109],
+      "voxel_size_xyz_um": [2.5, 2.5, 2.5],
+      "indexed_fraction": 0.9992456800570054,
+      "positive_grain_ids": 105,
+      "fields": ["LabDCT/Data/Rodrigues", "LabDCT/Data/Mask", "LabDCT/Data/PhaseId", "LabDCT/Data/GrainId"],
+      "role": "Independent measured-volume replay with the published LabDCT reconstruction as reference."
+    },
+    {
+      "local_path": "data/raw/crispy_FeAu_0p5_tR_ff1_grains.h5",
+      "publisher_path": "assets/FeAu_0p5_tR_ff1_grains.h5",
+      "bytes": 401528,
+      "sha256": "08ed635143f1f5a4d733bee488844ed3770815428d71daef229a88d3f9cc7d28",
+      "fields": ["Fe/<grain>/ubi", "Fe/<grain>/translation", "Fe/<grain>/npks"],
+      "role": "Grain-center and orientation list. Voxel geometry unavailable, excluded from reconstruction scoring."
+    }
+  ]
+}

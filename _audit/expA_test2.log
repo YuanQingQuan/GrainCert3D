@@ -1,0 +1,15 @@
+[gateA-test] BeladiFerrite
+  mae_law=0.184 mae_naive=5.963 beats=True
+[gateA-test] SmallIN100
+  mae_law=3.386 mae_naive=8.124 beats=True
+[gateA-test] AA6014_IA_interior
+  mae_law=1.169 mae_naive=3.600 beats=True
+[gateA-test] AA6014_NoIA
+  mae_law=0.191 mae_naive=1.879 beats=True
+[gateA-test] Zircaloy4Nb_beta
+[gateA-test] Ti64BisQue
+  mae_law=4.542 mae_naive=39.476 beats=True
+[gateA-test] Al6016-T4
+[gateA-test] Al1050
+  mae_law=1.036 mae_naive=5.031 beats=True
+[gateA-test] beats_naive 6/6

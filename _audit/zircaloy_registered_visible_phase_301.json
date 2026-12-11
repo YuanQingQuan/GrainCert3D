@@ -1,0 +1,65 @@
+{
+  "source_doi": "10.5281/zenodo.3785085",
+  "survey_sha256": "50cf68bde4b3065dd92902d8ebaca3e13c2ea19da19ad42963035cb8144046f3",
+  "keep": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    48,
+    52,
+    56,
+    60,
+    63
+  ],
+  "raw_exposed_ctf_layers": [
+    301,
+    305,
+    309,
+    313,
+    317,
+    321,
+    325,
+    329,
+    333,
+    337,
+    341,
+    345,
+    349,
+    353,
+    357,
+    361,
+    364
+  ],
+  "phase_ids": {
+    "unknown": 0,
+    "alpha": 1,
+    "beta": 2
+  },
+  "visible_range_bytes_in_this_run": 36947845,
+  "windows": [
+    {
+      "origin_yx": [
+        264,
+        8
+      ],
+      "phase_volume": "data\\processed\\Zircaloy4Nb_phase_visible_301_264_8.npz",
+      "phase_volume_sha256": "c296345ae8449e3a98243d5e76f9ba196d46acc1ed88927e4f0cbb7fa3a24c23",
+      "orientation_volume": "data\\processed\\Zircaloy4Nb_beta_visible_301_264_8.npz",
+      "orientation_volume_sha256": "e53a589738ef33f7fb8d4e6e01faecbf7d17b9f0a193aae5637047beae6fc65f",
+      "visible_counts_0_1_2": [
+        2759,
+        11342,
+        55531
+      ]
+    }
+  ]
+}

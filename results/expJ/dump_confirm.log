@@ -1,0 +1,3 @@
+[confirm] Zircaloy4Nb_beta_visible_189_200_200: pairs 290858 predicted-boundary 1496 strict error 0.936 tolerance-aware error 0.751 | voxels 153583 strict error 0.0380 tolerance-aware in-plane 0.0307 3D 0.0254 shell 0.012 | base fields reproduced
+[confirm] Zircaloy4Nb_beta_visible_189_8_200: pairs 290946 predicted-boundary 637 strict error 0.772 tolerance-aware error 0.532 | voxels 153348 strict error 0.0114 tolerance-aware in-plane 0.0076 3D 0.0035 shell 0.006 | base fields reproduced
+confirm exit 0

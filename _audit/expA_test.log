@@ -1,0 +1,22 @@
+[gateA-test] BeladiFerrite
+  mae_law=0.184 mae_naive=5.963 beats=True
+[gateA-test] SmallIN100
+  mae_law=3.386 mae_naive=8.124 beats=True
+[gateA-test] AA6014_IA_interior
+  mae_law=1.169 mae_naive=3.600 beats=True
+[gateA-test] AA6014_NoIA
+  mae_law=0.191 mae_naive=1.879 beats=True
+[gateA-test] Zircaloy4Nb_beta
+[gateA-test] Ti64BisQue
+  mae_law=4.542 mae_naive=39.476 beats=True
+[gateA-test] Al6016-T4
+Traceback (most recent call last):
+  File "E:\01-学术研究\AI材料\scripts\expA_spacing_test.py", line 84, in <module>
+    main()
+    ~~~~^^
+  File "E:\01-学术研究\AI材料\scripts\expA_spacing_test.py", line 41, in main
+    for origin in window_grid(valid.shape):
+                  ~~~~~~~~~~~^^^^^^^^^^^^^
+  File "E:\01-学术研究\AI材料\scripts\exp4_hybrid_indep.py", line 56, in window_grid
+    raise ValueError(f"Volume {shape} cannot hold a disjoint {SIZE}^3 window")
+ValueError: Volume (250, 60, 110) cannot hold a disjoint 64^3 window

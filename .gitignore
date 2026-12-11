@@ -1,0 +1,13 @@
+# Full data are distributed as the public Release asset.
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.zip
+*.pt
+!data/processed/symmshell_dev/frozen_symmshell3d.pt
+*.pth
+*.ckpt
+__pycache__/
+*.pyc
+.pytest_cache/

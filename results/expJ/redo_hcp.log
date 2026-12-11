@@ -1,0 +1,5 @@
+[hcp] Ti64Cal_x237: pairs 379008 predicted-boundary 28757 strict error 0.709 tolerance-aware error 0.251 | voxels 192512 strict error 0.1243 tolerance-aware in-plane 0.0588 3D 0.0183 shell 0.197 | base fields reproduced
+[hcp] Ti64Cal_x37: pairs 379008 predicted-boundary 29447 strict error 0.712 tolerance-aware error 0.264 | voxels 192512 strict error 0.1731 tolerance-aware in-plane 0.1086 3D 0.0630 shell 0.204 | base fields reproduced
+[hcp] Ti64Cal_y285: pairs 379008 predicted-boundary 30149 strict error 0.699 tolerance-aware error 0.239 | voxels 192512 strict error 0.2236 tolerance-aware in-plane 0.1519 3D 0.1030 shell 0.215 | base fields reproduced
+[hcp] Ti64Cal_y285x37: pairs 379008 predicted-boundary 27955 strict error 0.732 tolerance-aware error 0.279 | voxels 192512 strict error 0.1259 tolerance-aware in-plane 0.0602 3D 0.0204 shell 0.191 | base fields reproduced
+[hcp] Ti64Cal_y40: pairs 379008 predicted-boundary 28228 strict error 0.688 tolerance-aware error 0.219 | voxels 192512 strict error 0.2172 tolerance-aware in-plane 0.1497 3D 0.1056 shell 0.206 | base fields reproduced

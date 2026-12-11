@@ -1,0 +1,199 @@
+{
+  "version": "shell_cert_v1",
+  "frozen_utc": "2026-12-03",
+  "seed": 20261203,
+  "dev": {
+    "PureIron": {
+      "file": "data/processed/PureIron_full.npz",
+      "seg": "data/processed/PureIron_full_seg.npz",
+      "crystal": "cubic",
+      "windows_expected": 3
+    },
+    "E309L": {
+      "file": "data/processed/E309L_full.npz",
+      "seg": "data/processed/E309L_full_seg.npz",
+      "crystal": "cubic",
+      "windows_expected": 2
+    },
+    "NIST_IN718": {
+      "file": "data/processed/NIST_IN718.npz",
+      "seg": null,
+      "crystal": "cubic",
+      "windows_expected": 8
+    }
+  },
+  "test": {
+    "BeladiFerrite": {
+      "file": "data/processed/BeladiFerrite_full.npz",
+      "seg": null,
+      "crystal": "cubic",
+      "modality": "serial-EBSD",
+      "role": "main benchmark (PolyMicros held-out source)"
+    },
+    "AA6014_IA_interior": {
+      "file": "data/processed/AA6014_IA_interior.npz",
+      "seg": null,
+      "crystal": "cubic",
+      "modality": "serial-EBSD",
+      "role": "independent high-index strip"
+    },
+    "AA6014_NoIA": {
+      "file": "data/processed/AA6014_NoIA_remote.npz",
+      "seg": null,
+      "crystal": "cubic",
+      "modality": "serial-EBSD",
+      "role": "external specimen"
+    },
+    "SmallIN100": {
+      "file": "data/processed/SmallIN100_tutorial.npz",
+      "seg": null,
+      "crystal": "cubic",
+      "modality": "serial-EBSD",
+      "role": "noisy reference"
+    },
+    "Al1050": {
+      "file": "data/raw/crispy_lab_dct_Al1050.h5",
+      "seg": null,
+      "crystal": "cubic",
+      "modality": "LabDCT",
+      "role": "cross-modality"
+    },
+    "Al6016-T4": {
+      "file": "data/raw/al6016_labdct_0989ee07.partial",
+      "seg": null,
+      "crystal": "cubic",
+      "modality": "LabDCT",
+      "role": "cross-modality"
+    },
+    "Ti64R3_HCP": {
+      "file": "data/processed/Ti64BisQue_center64.npz",
+      "seg": null,
+      "crystal": "hexagonal",
+      "modality": "TriBeam",
+      "role": "cross-symmetry HCP"
+    },
+    "Zircaloy4Nb_beta": {
+      "file": "data/processed/Zircaloy4Nb_beta.npz",
+      "seg": null,
+      "crystal": "cubic",
+      "modality": "serial-EBSD",
+      "role": "dual-phase beta-BCC"
+    },
+    "Ti64BisQue": {
+      "file": "data/processed/Ti64BisQue_center64.npz",
+      "seg": null,
+      "crystal": "hexagonal",
+      "modality": "TriBeam",
+      "role": "dual-phase alpha+beta"
+    }
+  },
+  "gates": {
+    "gate_A_spacing_law": {
+      "description": "2D-only prediction of 3D shell mismatch / angular error",
+      "pass_criteria": {
+        "loso_r2_min": 0.65,
+        "external_specimens_beating_naive_min": 7,
+        "external_total": 9
+      },
+      "fallback": "downgrade to empirical scaling + error decomposition, no law claim"
+    },
+    "gate_B1_shell_point_accuracy": {
+      "description": "shell classifier beats bounded_flow on strict face F1 or shell angular error",
+      "pass_criteria": {
+        "external_specimens_improved_min": 6,
+        "external_total": 9,
+        "constraint": "no degradation of hidden C2 RMSE"
+      },
+      "fallback": "record as negative point-prediction result; pillar B2 carries the AI claim"
+    },
+    "gate_B2_conformal_certificate": {
+      "description": "CrossSpecimenCRC coverage/efficiency + downstream property intervals",
+      "pass_criteria": {
+        "alpha": 0.1,
+        "mean_coverage_min": 0.87,
+        "mean_set_size_max": 1.35,
+        "shell_miss_auroc_min": 0.85,
+        "sv_interval_coverage_min": 0.8
+      },
+      "fallback": "report per-specimen coverage-efficiency trade-off honestly"
+    },
+    "gate_B3_adaptive_sectioning": {
+      "description": "conformal-risk-driven next-slice choice beats uniform at equal budget",
+      "pass_criteria": {
+        "beats_uniform_on": "hidden angle error AND certified ambiguity volume"
+      },
+      "fallback": "disclose parity with crossing heuristic if that is the outcome"
+    },
+    "gate_C_unified_benchmark": {
+      "description": "Beladi 12-window same-support comparison incl. Dong transformer, within resource limits",
+      "pass_criteria": {
+        "download_bytes_max": 5000000,
+        "vram_bytes_max": 6500000000,
+        "model_params_max": 1000000
+      }
+    }
+  },
+  "honesty_clause": "bounded_flow / linked_centroid are retrospective baselines (evaluated before this freeze); spacing-law coefficients, shell models, conformal calibrators, adaptive slicing and the Dong transformer follow dev-freeze-test confirmatory protocol.",
+  "window_size": 64,
+  "valid_fraction_min": 0.8,
+  "rates": [
+    2,
+    3,
+    4,
+    6,
+    8
+  ],
+  "primary_rate": 4,
+  "data_sha256": {
+    "PureIron": {
+      "file": "f6b3779be80fae9b40c6edca66b70518433d6ebded7dc7a5a044937358fd7653",
+      "seg": "aee7183a47620bb0261e37070f14d2f3cb7c857bcfb32b889c9a0bd9db2e2e0e"
+    },
+    "E309L": {
+      "file": "c5a296a331d06e7b6780cd84400b3b2730ef8dd6fe6796c02d6097aa0e131c77",
+      "seg": "31333745ae6ade75ab2584639a2b270be958da037ee0780c692d1bac2a937d1b"
+    },
+    "NIST_IN718": {
+      "file": "1f87d627e2d1209af04a7c3153a7adf426cd218165efb7674cc5b32271ba0d76"
+    },
+    "BeladiFerrite": {
+      "file": "c988e5dabe28a26a30f06fde7ec409532c9bbe298b8b79fedf7026ed32148a1b"
+    },
+    "AA6014_IA_interior": {
+      "file": "524537cd62edf6f88f250b1fd3976e1add13e2bd74b3eb5d1365e8644fc58db5"
+    },
+    "AA6014_NoIA": {
+      "file": "f34681d6d286177eba755b621afd1dc80bd07d5924d5bd35207a81a3b55758aa"
+    },
+    "SmallIN100": {
+      "file": "99298e82ae4163ef4ce970696e7ede74e657924527c84ccace795502e7e3fc8e"
+    },
+    "Al1050": {
+      "file": "0893afb8cd8208f42c6fe40d0f7d4766626d5b07aaf176299644579fcdc3af44"
+    },
+    "Al6016-T4": {
+      "file": "0c5f0c2bef9b681f1cc680e0141d3854d30e5bb9895f8db353952b23055ff83c"
+    },
+    "Ti64R3_HCP": {
+      "file": "0c7de27aa694297943cbec1fd14ba9b79509647b5ac1afb3c72c2b64c08c588b"
+    },
+    "Zircaloy4Nb_beta": {
+      "file": "25bcf1209f005d1d4b6b7512a53474b72f8da68ea48337a21c40bbf0bed42f04"
+    },
+    "Ti64BisQue": {
+      "file": "0c7de27aa694297943cbec1fd14ba9b79509647b5ac1afb3c72c2b64c08c588b"
+    }
+  },
+  "code_sha256_at_freeze": {
+    "scripts/freeze_shell_protocol.py": "a942d18f4a8b1305bb2f95dae79207b2e271a0d5caf880a85ffc52444090acc0",
+    "src/chord_band.py": "972a95efcd805aebdd17127c2251093fa64db2db6dab2934e97481674c175f3c",
+    "src/section_flow.py": "993e2b965657937716144c9a74c643917d384d8af077ec7cc453d74872fcd27f",
+    "src/linked_sections.py": "6d9474404f21c360925ef8240632155df97d9f91c792da51545a0b23ca93e093",
+    "src/metrics.py": "6e980790c360effa696fb225c7d833af531e43a98c50766b07ff93f1e64ea4c4",
+    "src/crystal.py": "722b995fb0e4807bbf5a278a47888428d56493959a47d3b205406a489c168419",
+    "src/hexagonal.py": "b67abee9ac13f7e3686f243933eab83597a8a09e6e5bfa636476a72683c5c4a8",
+    "src/observed.py": "b7a5833d5dc16f69df9c87198e5556085693ac8be8e41e00858cfb38c6f49c59",
+    "src/advected.py": "00825da74205e1334c165ce6c254c56be18fa3dd14f03d175408b0b96c4facc5",
+    "src/grains.py": "7762d0b3b0ca6e164af71527581422bee0fc3e8416c60614c6ae45b9fa88be97"
+  }
+}

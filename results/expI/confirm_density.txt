@@ -1,0 +1,33 @@
+confirmation windows: 2  D_test 0.0036  D_lo 0.0225  D_ref 0.1165  scale V2-0.5 2.51  V2-1.0 6.31  V1-0.5 5.71  V1-1.0 32.65
+
+ alpha = 0.1
+  V0 pre-registered        violating 2/2  worst 0.1357  |  risk 0.1357 cert 0.145 err|cert 0.935 tau 0.371 G 0.69 G*s 0.69  risk 0.1146 cert 0.155 err|cert 0.737 tau 0.340 G 0.64 G*s 0.64
+  V2-0.5 adopted           violating 0/2  worst 0.0909  |  risk 0.0909 cert 0.098 err|cert 0.932 tau 0.340 G 0.64 G*s 1.62  risk 0.0644 cert 0.099 err|cert 0.651 tau 0.289 G 0.57 G*s 1.44
+  V2-1.0 sensitivity       violating 0/2  worst 0.0909  |  risk 0.0909 cert 0.098 err|cert 0.932 tau 0.340 G 0.64 G*s 4.06  risk 0.0644 cert 0.099 err|cert 0.651 tau 0.289 G 0.57 G*s 3.61
+  V1-0.5 sensitivity       violating 0/2  worst 0.0909  |  risk 0.0909 cert 0.098 err|cert 0.932 tau 0.340 G 0.64 G*s 3.67  risk 0.0644 cert 0.099 err|cert 0.651 tau 0.289 G 0.57 G*s 3.27
+  V1-1.0 sensitivity       violating 0/2  worst 0.0909  |  risk 0.0909 cert 0.098 err|cert 0.932 tau 0.340 G 0.64 G*s 21.00  risk 0.0644 cert 0.099 err|cert 0.651 tau 0.289 G 0.57 G*s 18.70
+  W0 window-level (1b)     violating 1/2  worst 0.1150  |  risk 0.1150 cert 0.124 err|cert 0.930 tau 0.358 G 0.80 G*s 0.80  risk 0.0911 cert 0.130 err|cert 0.699 tau 0.329 G 0.74 G*s 0.74
+  W2-0.5 window-level      violating 0/2  worst 0.0909  |  risk 0.0909 cert 0.098 err|cert 0.932 tau 0.340 G 0.77 G*s 1.93  risk 0.0644 cert 0.099 err|cert 0.651 tau 0.289 G 0.72 G*s 1.80
+
+ alpha = 0.05
+  V0 pre-registered        violating 2/2  worst 0.0709  |  risk 0.0709 cert 0.077 err|cert 0.922 tau 0.331 G 0.63 G*s 0.63  risk 0.0581 cert 0.089 err|cert 0.649 tau 0.270 G 0.55 G*s 0.55
+  V2-0.5 adopted           violating 0/2  worst 0.0455  |  risk 0.0455 cert 0.049 err|cert 0.932 tau 0.315 G 0.61 G*s 1.54  risk 0.0361 cert 0.049 err|cert 0.742 tau 0.200 G 0.50 G*s 1.25
+  V2-1.0 sensitivity       violating 0/2  worst 0.0455  |  risk 0.0455 cert 0.049 err|cert 0.932 tau 0.315 G 0.61 G*s 3.86  risk 0.0361 cert 0.049 err|cert 0.742 tau 0.200 G 0.50 G*s 3.15
+  V1-0.5 sensitivity       violating 0/2  worst 0.0455  |  risk 0.0455 cert 0.049 err|cert 0.932 tau 0.315 G 0.61 G*s 3.50  risk 0.0361 cert 0.049 err|cert 0.742 tau 0.200 G 0.50 G*s 2.85
+  V1-1.0 sensitivity       violating 0/2  worst 0.0455  |  risk 0.0455 cert 0.049 err|cert 0.932 tau 0.315 G 0.61 G*s 20.00  risk 0.0361 cert 0.049 err|cert 0.742 tau 0.200 G 0.50 G*s 16.30
+  W0 window-level (1b)     violating 2/2  worst 0.0608  |  risk 0.0608 cert 0.066 err|cert 0.919 tau 0.326 G 0.72 G*s 0.72  risk 0.0534 cert 0.078 err|cert 0.680 tau 0.254 G 0.60 G*s 0.60
+  W2-0.5 window-level      violating 0/2  worst 0.0455  |  risk 0.0455 cert 0.049 err|cert 0.932 tau 0.315 G 0.74 G*s 1.85  risk 0.0361 cert 0.049 err|cert 0.742 tau 0.200 G 0.84 G*s 2.10
+
+ reproduction of the first evaluation: pre-registered arm max diff 0.00e+00, window-level arm max diff 0.00e+00
+
+ V3 (REJECTED on dev nested LOSO; descriptive only): slope fitted on the 13 dev windows = -0.252
+  a=0.10 violating 2/2 worst 0.1297 | risk 0.1297 cert 0.139 err|cert 0.933 G 0.70  risk 0.1005 cert 0.140 err|cert 0.719 G 0.71
+  a=0.05 violating 1/2 worst 0.0608 | risk 0.0608 cert 0.066 err|cert 0.919 G 0.72  risk 0.0361 cert 0.049 err|cert 0.742 G 1.00
+
+ consistency check on the 24 blind windows (V2-0.5 vs stored rows):
+         BeladiFerrite  D_test 0.0729  D_lo 0.0225  scale 1.00  max|V2-0.5 - stored| 0.00e+00
+    AA6014_IA_interior  D_test 0.0308  D_lo 0.0225  scale 1.00  max|V2-0.5 - stored| 0.00e+00
+           AA6014_NoIA  D_test 0.0274  D_lo 0.0225  scale 1.00  max|V2-0.5 - stored| 0.00e+00
+            SmallIN100  D_test 0.0876  D_lo 0.0225  scale 1.00  max|V2-0.5 - stored| 0.00e+00
+                Al1050  D_test 0.0496  D_lo 0.0225  scale 1.00  max|V2-0.5 - stored| 0.00e+00
+            Ti64BisQue  D_test 0.0815  D_lo 0.0702  scale 1.00  max|V2-0.5 - stored| 0.00e+00

@@ -1,0 +1,119 @@
+{
+  "PureIron_w0_64_0": {
+    "material": "PureIron",
+    "origin": [
+      0,
+      64,
+      0
+    ],
+    "file": "data\\processed\\symmshell_dev\\PureIron_w0_64_0.npz"
+  },
+  "PureIron_w0_64_64": {
+    "material": "PureIron",
+    "origin": [
+      0,
+      64,
+      64
+    ],
+    "file": "data\\processed\\symmshell_dev\\PureIron_w0_64_64.npz"
+  },
+  "PureIron_w0_128_64": {
+    "material": "PureIron",
+    "origin": [
+      0,
+      128,
+      64
+    ],
+    "file": "data\\processed\\symmshell_dev\\PureIron_w0_128_64.npz"
+  },
+  "E309L_w0_0_0": {
+    "material": "E309L",
+    "origin": [
+      0,
+      0,
+      0
+    ],
+    "file": "data\\processed\\symmshell_dev\\E309L_w0_0_0.npz"
+  },
+  "E309L_w0_0_64": {
+    "material": "E309L",
+    "origin": [
+      0,
+      0,
+      64
+    ],
+    "file": "data\\processed\\symmshell_dev\\E309L_w0_0_64.npz"
+  },
+  "NIST_IN718_w0_0_0": {
+    "material": "NIST_IN718",
+    "origin": [
+      0,
+      0,
+      0
+    ],
+    "file": "data\\processed\\symmshell_dev\\NIST_IN718_w0_0_0.npz"
+  },
+  "NIST_IN718_w0_0_64": {
+    "material": "NIST_IN718",
+    "origin": [
+      0,
+      0,
+      64
+    ],
+    "file": "data\\processed\\symmshell_dev\\NIST_IN718_w0_0_64.npz"
+  },
+  "NIST_IN718_w0_64_0": {
+    "material": "NIST_IN718",
+    "origin": [
+      0,
+      64,
+      0
+    ],
+    "file": "data\\processed\\symmshell_dev\\NIST_IN718_w0_64_0.npz"
+  },
+  "NIST_IN718_w0_64_64": {
+    "material": "NIST_IN718",
+    "origin": [
+      0,
+      64,
+      64
+    ],
+    "file": "data\\processed\\symmshell_dev\\NIST_IN718_w0_64_64.npz"
+  },
+  "NIST_IN718_w64_0_0": {
+    "material": "NIST_IN718",
+    "origin": [
+      64,
+      0,
+      0
+    ],
+    "file": "data\\processed\\symmshell_dev\\NIST_IN718_w64_0_0.npz"
+  },
+  "NIST_IN718_w64_0_64": {
+    "material": "NIST_IN718",
+    "origin": [
+      64,
+      0,
+      64
+    ],
+    "file": "data\\processed\\symmshell_dev\\NIST_IN718_w64_0_64.npz"
+  },
+  "NIST_IN718_w64_64_0": {
+    "material": "NIST_IN718",
+    "origin": [
+      64,
+      64,
+      0
+    ],
+    "file": "data\\processed\\symmshell_dev\\NIST_IN718_w64_64_0.npz"
+  },
+  "NIST_IN718_w64_64_64": {
+    "material": "NIST_IN718",
+    "origin": [
+      64,
+      64,
+      64
+    ],
+    "file": "data\\processed\\symmshell_dev\\NIST_IN718_w64_64_64.npz"
+  }
+}

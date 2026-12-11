@@ -1,0 +1,62 @@
+{
+  "SmallIN100_w0_0_0": {
+    "selfsup_coverage": 0.8282712829518178,
+    "selfsup_singleton": 0.9573665561778489,
+    "frozen_coverage": 0.8515674518646287,
+    "frozen_singleton": 0.9123016656449049,
+    "tau_self": 0.5,
+    "n_pseudo_rows": 192481,
+    "pseudo_base_rate": 0.8580535054206848,
+    "real_base_rate": 0.8038581013679504,
+    "selfsup_auroc": 0.818202543129315,
+    "frozen_auroc": 0.8191875054784693
+  },
+  "BeladiFerrite_w0_0_0": {
+    "selfsup_coverage": 0.9019593583776596,
+    "selfsup_singleton": 0.9807440575132979,
+    "frozen_coverage": 0.9061668882978723,
+    "frozen_singleton": 0.9720484956781915,
+    "tau_self": 0.5,
+    "n_pseudo_rows": 192512,
+    "pseudo_base_rate": 0.9388609528541565,
+    "real_base_rate": 0.8915755748748779,
+    "selfsup_auroc": 0.8662940890323022,
+    "frozen_auroc": 0.8572489506032287
+  },
+  "BeladiFerrite_w0_0_64": {
+    "selfsup_coverage": 0.922103557180851,
+    "selfsup_singleton": 0.9855022024601063,
+    "frozen_coverage": 0.9342794215425532,
+    "frozen_singleton": 0.9646619431515957,
+    "tau_self": 0.5,
+    "n_pseudo_rows": 192512,
+    "pseudo_base_rate": 0.9476760029792786,
+    "real_base_rate": 0.914623498916626,
+    "selfsup_auroc": 0.9060682589145128,
+    "frozen_auroc": 0.9129778322399787
+  },
+  "AA6014_IA_interior_w0_0_0": {
+    "selfsup_coverage": 0.9768746392401743,
+    "selfsup_singleton": 0.9893739833132182,
+    "frozen_coverage": 0.9781917405677704,
+    "frozen_singleton": 0.9852022878732224,
+    "tau_self": 0.5,
+    "n_pseudo_rows": 190592,
+    "pseudo_base_rate": 0.9773495197296143,
+    "real_base_rate": 0.9706197381019592,
+    "selfsup_auroc": 0.9707953683956708,
+    "frozen_auroc": 0.9666751538753637
+  },
+  "AA6014_IA_interior_w0_0_64": {
+    "selfsup_coverage": 0.9733449339555486,
+    "selfsup_singleton": 0.9877982546336577,
+    "frozen_coverage": 0.9762714545598354,
+    "frozen_singleton": 0.9805320467188695,
+    "tau_self": 0.5,
+    "n_pseudo_rows": 189638,
+    "pseudo_base_rate": 0.9777523279190063,
+    "real_base_rate": 0.9660997986793518,
+    "selfsup_auroc": 0.9600089053388348,
+    "frozen_auroc": 0.9637762037809828
+  }
+}

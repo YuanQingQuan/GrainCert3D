@@ -1,0 +1,2269 @@
+{
+ "total_bytes": 93660753,
+ "entries": [
+  {
+   "name": "SmallIN100/Slice_49.ang",
+   "method": 8,
+   "csize": 781851,
+   "usize": 3308194,
+   "offset": 49104494,
+   "crc": 4185061516
+  },
+  {
+   "name": "SmallIN100/Slice_31.ang",
+   "method": 8,
+   "csize": 784103,
+   "usize": 3307999,
+   "offset": 34093737,
+   "crc": 201961516
+  },
+  {
+   "name": "SmallIN100/Slice_52.ang",
+   "method": 8,
+   "csize": 777797,
+   "usize": 3307982,
+   "offset": 52246219,
+   "crc": 177055882
+  },
+  {
+   "name": "SmallIN100/Slice_14.ang",
+   "method": 8,
+   "csize": 778537,
+   "usize": 3307554,
+   "offset": 19213918,
+   "crc": 1763392368
+  },
+  {
+   "name": "SmallIN100/Slice_3.ang",
+   "method": 8,
+   "csize": 772601,
+   "usize": 3307552,
+   "offset": 32532554,
+   "crc": 2288074920
+  },
+  {
+   "name": "SmallIN100/Slice_104.ang",
+   "method": 8,
+   "csize": 780762,
+   "usize": 3307468,
+   "offset": 5720855,
+   "crc": 516239823
+  },
+  {
+   "name": "SmallIN100/Slice_10.ang",
+   "method": 8,
+   "csize": 780879,
+   "usize": 3307358,
+   "offset": 1757842,
+   "crc": 2579227135
+  },
+  {
+   "name": "SmallIN100/Slice_8.ang",
+   "method": 8,
+   "csize": 781287,
+   "usize": 3307318,
+   "offset": 76032445,
+   "crc": 937359196
+  },
+  {
+   "name": "SmallIN100/Slice_30.ang",
+   "method": 8,
+   "csize": 788413,
+   "usize": 3307204,
+   "offset": 33305239,
+   "crc": 125242952
+  },
+  {
+   "name": "SmallIN100/Slice_97.ang",
+   "method": 8,
+   "csize": 788280,
+   "usize": 3307199,
+   "offset": 91261723,
+   "crc": 2640962703
+  },
+  {
+   "name": "SmallIN100/Slice_24.ang",
+   "method": 8,
+   "csize": 777298,
+   "usize": 3306855,
+   "offset": 27827581,
+   "crc": 2605896955
+  },
+  {
+   "name": "SmallIN100/Slice_2.ang",
+   "method": 8,
+   "csize": 768463,
+   "usize": 3306700,
+   "offset": 23911158,
+   "crc": 4118759370
+  },
+  {
+   "name": "SmallIN100/Slice_66.ang",
+   "method": 8,
+   "csize": 790682,
+   "usize": 3306500,
+   "offset": 64109517,
+   "crc": 2295873678
+  },
+  {
+   "name": "SmallIN100/Slice_15.ang",
+   "method": 8,
+   "csize": 778802,
+   "usize": 3306462,
+   "offset": 19992540,
+   "crc": 45916467
+  },
+  {
+   "name": "SmallIN100/Slice_11.ang",
+   "method": 8,
+   "csize": 780608,
+   "usize": 3306390,
+   "offset": 10489349,
+   "crc": 3305994335
+  },
+  {
+   "name": "SmallIN100/Slice_1.ang",
+   "method": 8,
+   "csize": 767865,
+   "usize": 3306248,
+   "offset": 989893,
+   "crc": 1205764309
+  },
+  {
+   "name": "SmallIN100/Slice_18.ang",
+   "method": 8,
+   "csize": 782428,
+   "usize": 3306207,
+   "offset": 22343324,
+   "crc": 4134247802
+  },
+  {
+   "name": "SmallIN100/Slice_43.ang",
+   "method": 8,
+   "csize": 788590,
+   "usize": 3306138,
+   "offset": 44352040,
+   "crc": 3304207973
+  },
+  {
+   "name": "SmallIN100/Slice_57.ang",
+   "method": 8,
+   "csize": 788727,
+   "usize": 3306099,
+   "offset": 56197863,
+   "crc": 3515800449
+  },
+  {
+   "name": "SmallIN100/Slice_9.ang",
+   "method": 8,
+   "csize": 783225,
+   "usize": 3306097,
+   "offset": 84844055,
+   "crc": 2234437764
+  },
+  {
+   "name": "SmallIN100/Slice_16.ang",
+   "method": 8,
+   "csize": 783311,
+   "usize": 3306081,
+   "offset": 20771427,
+   "crc": 4034079257
+  },
+  {
+   "name": "SmallIN100/Slice_19.ang",
+   "method": 8,
+   "csize": 785236,
+   "usize": 3306078,
+   "offset": 23125837,
+   "crc": 3791265374
+  },
+  {
+   "name": "SmallIN100/Slice_42.ang",
+   "method": 8,
+   "csize": 792427,
+   "usize": 3305968,
+   "offset": 43559528,
+   "crc": 37675337
+  },
+  {
+   "name": "SmallIN100/Slice_23.ang",
+   "method": 8,
+   "csize": 789632,
+   "usize": 3305894,
+   "offset": 27037864,
+   "crc": 3982118125
+  },
+  {
+   "name": "SmallIN100/Slice_4.ang",
+   "method": 8,
+   "csize": 778482,
+   "usize": 3305886,
+   "offset": 41197876,
+   "crc": 448496967
+  },
+  {
+   "name": "SmallIN100/Slice_37.ang",
+   "method": 8,
+   "csize": 790810,
+   "usize": 3305723,
+   "offset": 38823501,
+   "crc": 1955072143
+  },
+  {
+   "name": "SmallIN100/Slice_63.ang",
+   "method": 8,
+   "csize": 790236,
+   "usize": 3305707,
+   "offset": 61729583,
+   "crc": 1367278898
+  },
+  {
+   "name": "SmallIN100/Slice_99.ang",
+   "method": 8,
+   "csize": 791841,
+   "usize": 3305682,
+   "offset": 92846647,
+   "crc": 395745691
+  },
+  {
+   "name": "SmallIN100/Slice_47.ang",
+   "method": 8,
+   "csize": 792564,
+   "usize": 3305680,
+   "offset": 47519352,
+   "crc": 2901797872
+  },
+  {
+   "name": "SmallIN100/Slice_44.ang",
+   "method": 8,
+   "csize": 790001,
+   "usize": 3305674,
+   "offset": 45140715,
+   "crc": 2625211161
+  },
+  {
+   "name": "SmallIN100/Slice_12.ang",
+   "method": 8,
+   "csize": 782028,
+   "usize": 3305657,
+   "offset": 17649012,
+   "crc": 830300117
+  },
+  {
+   "name": "SmallIN100/Slice_20.ang",
+   "method": 8,
+   "csize": 786564,
+   "usize": 3305614,
+   "offset": 24679705,
+   "crc": 1929911673
+  },
+  {
+   "name": "SmallIN100/Slice_72.ang",
+   "method": 8,
+   "csize": 791533,
+   "usize": 3305596,
+   "offset": 69650053,
+   "crc": 1304532598
+  },
+  {
+   "name": "SmallIN100/Slice_38.ang",
+   "method": 8,
+   "csize": 790482,
+   "usize": 3305593,
+   "offset": 39614396,
+   "crc": 1530980512
+  },
+  {
+   "name": "SmallIN100/Slice_21.ang",
+   "method": 8,
+   "csize": 784956,
+   "usize": 3305563,
+   "offset": 25466354,
+   "crc": 1294191252
+  },
+  {
+   "name": "SmallIN100/Slice_41.ang",
+   "method": 8,
+   "csize": 790476,
+   "usize": 3305532,
+   "offset": 42768967,
+   "crc": 3229339604
+  },
+  {
+   "name": "SmallIN100/Slice_17.ang",
+   "method": 8,
+   "csize": 788416,
+   "usize": 3305521,
+   "offset": 21554823,
+   "crc": 310372560
+  },
+  {
+   "name": "SmallIN100/Slice_5.ang",
+   "method": 8,
+   "csize": 780008,
+   "usize": 3305516,
+   "offset": 49886430,
+   "crc": 3498124108
+  },
+  {
+   "name": "SmallIN100/Slice_13.ang",
+   "method": 8,
+   "csize": 782708,
+   "usize": 3305502,
+   "offset": 18431125,
+   "crc": 1658490668
+  },
+  {
+   "name": "SmallIN100/Slice_64.ang",
+   "method": 8,
+   "csize": 790448,
+   "usize": 3305502,
+   "offset": 62519904,
+   "crc": 4062550173
+  },
+  {
+   "name": "SmallIN100/Slice_34.ang",
+   "method": 8,
+   "csize": 788406,
+   "usize": 3305494,
+   "offset": 36454778,
+   "crc": 3050006931
+  },
+  {
+   "name": "SmallIN100/Slice_29.ang",
+   "method": 8,
+   "csize": 788807,
+   "usize": 3305456,
+   "offset": 31743662,
+   "crc": 1716260507
+  },
+  {
+   "name": "SmallIN100/Slice_101.ang",
+   "method": 8,
+   "csize": 788955,
+   "usize": 3305363,
+   "offset": 3332099,
+   "crc": 1686595454
+  },
+  {
+   "name": "SmallIN100/Slice_6.ang",
+   "method": 8,
+   "csize": 779895,
+   "usize": 3305359,
+   "offset": 58570175,
+   "crc": 1452179292
+  },
+  {
+   "name": "SmallIN100/Slice_7.ang",
+   "method": 8,
+   "csize": 780174,
+   "usize": 3305325,
+   "offset": 67280045,
+   "crc": 2542651589
+  },
+  {
+   "name": "SmallIN100/Slice_26.ang",
+   "method": 8,
+   "csize": 782556,
+   "usize": 3305303,
+   "offset": 29388158,
+   "crc": 864666709
+  },
+  {
+   "name": "SmallIN100/Slice_48.ang",
+   "method": 8,
+   "csize": 792408,
+   "usize": 3305250,
+   "offset": 48312001,
+   "crc": 1998950113
+  },
+  {
+   "name": "SmallIN100/Slice_32.ang",
+   "method": 8,
+   "csize": 787787,
+   "usize": 3305238,
+   "offset": 34877925,
+   "crc": 1862698298
+  },
+  {
+   "name": "SmallIN100/Slice_45.ang",
+   "method": 8,
+   "csize": 792674,
+   "usize": 3305226,
+   "offset": 45930801,
+   "crc": 3448905901
+  },
+  {
+   "name": "SmallIN100/Slice_25.ang",
+   "method": 8,
+   "csize": 783109,
+   "usize": 3305221,
+   "offset": 28604964,
+   "crc": 249769445
+  },
+  {
+   "name": "SmallIN100/Slice_40.ang",
+   "method": 8,
+   "csize": 792440,
+   "usize": 3305185,
+   "offset": 41976442,
+   "crc": 4180699839
+  },
+  {
+   "name": "SmallIN100/Slice_36.ang",
+   "method": 8,
+   "csize": 789485,
+   "usize": 3305167,
+   "offset": 38033931,
+   "crc": 4006838383
+  },
+  {
+   "name": "SmallIN100/Slice_50.ang",
+   "method": 8,
+   "csize": 788822,
+   "usize": 3305118,
+   "offset": 50666522,
+   "crc": 1867790741
+  },
+  {
+   "name": "SmallIN100/Slice_35.ang",
+   "method": 8,
+   "csize": 790577,
+   "usize": 3305108,
+   "offset": 37243269,
+   "crc": 54120310
+  },
+  {
+   "name": "SmallIN100/Slice_33.ang",
+   "method": 8,
+   "csize": 788896,
+   "usize": 3305062,
+   "offset": 35665797,
+   "crc": 594686920
+  },
+  {
+   "name": "SmallIN100/Slice_22.ang",
+   "method": 8,
+   "csize": 786384,
+   "usize": 3305030,
+   "offset": 26251395,
+   "crc": 2516696636
+  },
+  {
+   "name": "SmallIN100/Slice_67.ang",
+   "method": 8,
+   "csize": 792752,
+   "usize": 3304963,
+   "offset": 64900284,
+   "crc": 377529540
+  },
+  {
+   "name": "SmallIN100/Slice_61.ang",
+   "method": 8,
+   "csize": 791033,
+   "usize": 3304912,
+   "offset": 60141521,
+   "crc": 3960208307
+  },
+  {
+   "name": "SmallIN100/Slice_56.ang",
+   "method": 8,
+   "csize": 795536,
+   "usize": 3304891,
+   "offset": 55402242,
+   "crc": 2768713909
+  },
+  {
+   "name": "SmallIN100/Slice_69.ang",
+   "method": 8,
+   "csize": 790724,
+   "usize": 3304880,
+   "offset": 66489236,
+   "crc": 768006457
+  },
+  {
+   "name": "SmallIN100/Slice_27.ang",
+   "method": 8,
+   "csize": 786805,
+   "usize": 3304868,
+   "offset": 30170799,
+   "crc": 385870403
+  },
+  {
+   "name": "SmallIN100/Slice_46.ang",
+   "method": 8,
+   "csize": 795707,
+   "usize": 3304865,
+   "offset": 46723560,
+   "crc": 3049640937
+  },
+  {
+   "name": "SmallIN100/Slice_28.ang",
+   "method": 8,
+   "csize": 785888,
+   "usize": 3304833,
+   "offset": 30957689,
+   "crc": 212623276
+  },
+  {
+   "name": "SmallIN100/Slice_39.ang",
+   "method": 8,
+   "csize": 792828,
+   "usize": 3304755,
+   "offset": 40404963,
+   "crc": 1789795777
+  },
+  {
+   "name": "SmallIN100/Slice_83.ang",
+   "method": 8,
+   "csize": 797730,
+   "usize": 3304685,
+   "offset": 79213144,
+   "crc": 2570210347
+  },
+  {
+   "name": "SmallIN100/Slice_59.ang",
+   "method": 8,
+   "csize": 790332,
+   "usize": 3304572,
+   "offset": 57779758,
+   "crc": 1887189617
+  },
+  {
+   "name": "SmallIN100/Slice_60.ang",
+   "method": 8,
+   "csize": 791282,
+   "usize": 3304537,
+   "offset": 59350154,
+   "crc": 102420722
+  },
+  {
+   "name": "SmallIN100/Slice_98.ang",
+   "method": 8,
+   "csize": 796474,
+   "usize": 3304399,
+   "offset": 92050088,
+   "crc": 537178171
+  },
+  {
+   "name": "SmallIN100/Slice_55.ang",
+   "method": 8,
+   "csize": 793248,
+   "usize": 3304379,
+   "offset": 54608909,
+   "crc": 3892065606
+  },
+  {
+   "name": "SmallIN100/Slice_78.ang",
+   "method": 8,
+   "csize": 792804,
+   "usize": 3304320,
+   "offset": 74440114,
+   "crc": 384887750
+  },
+  {
+   "name": "SmallIN100/Slice_62.ang",
+   "method": 8,
+   "csize": 796859,
+   "usize": 3304309,
+   "offset": 60932639,
+   "crc": 1069415174
+  },
+  {
+   "name": "SmallIN100/Slice_58.ang",
+   "method": 8,
+   "csize": 792998,
+   "usize": 3304295,
+   "offset": 56986675,
+   "crc": 1087436603
+  },
+  {
+   "name": "SmallIN100/Slice_105.ang",
+   "method": 8,
+   "csize": 795933,
+   "usize": 3304283,
+   "offset": 6501703,
+   "crc": 1087324462
+  },
+  {
+   "name": "SmallIN100/Slice_54.ang",
+   "method": 8,
+   "csize": 791927,
+   "usize": 3304272,
+   "offset": 53816897,
+   "crc": 3290223860
+  },
+  {
+   "name": "SmallIN100/Slice_113.ang",
+   "method": 8,
+   "csize": 793877,
+   "usize": 3304121,
+   "offset": 13686104,
+   "crc": 1934062533
+  },
+  {
+   "name": "SmallIN100/Slice_100.ang",
+   "method": 8,
+   "csize": 793207,
+   "usize": 3304084,
+   "offset": 2538806,
+   "crc": 2117705605
+  },
+  {
+   "name": "SmallIN100/Slice_117.ang",
+   "method": 8,
+   "csize": 790180,
+   "usize": 3304027,
+   "offset": 16858746,
+   "crc": 2538773391
+  },
+  {
+   "name": "SmallIN100/Slice_70.ang",
+   "method": 8,
+   "csize": 792318,
+   "usize": 3304024,
+   "offset": 68060303,
+   "crc": 4085478274
+  },
+  {
+   "name": "SmallIN100/Slice_114.ang",
+   "method": 8,
+   "csize": 794101,
+   "usize": 3303953,
+   "offset": 14480067,
+   "crc": 3305168977
+  },
+  {
+   "name": "SmallIN100/Slice_65.ang",
+   "method": 8,
+   "csize": 798995,
+   "usize": 3303937,
+   "offset": 63310437,
+   "crc": 3929959879
+  },
+  {
+   "name": "SmallIN100/Slice_81.ang",
+   "method": 8,
+   "csize": 797901,
+   "usize": 3303888,
+   "offset": 77612369,
+   "crc": 3923906215
+  },
+  {
+   "name": "SmallIN100/Slice_53.ang",
+   "method": 8,
+   "csize": 792711,
+   "usize": 3303878,
+   "offset": 53024101,
+   "crc": 3010284879
+  },
+  {
+   "name": "SmallIN100/Slice_51.ang",
+   "method": 8,
+   "csize": 790705,
+   "usize": 3303847,
+   "offset": 51455429,
+   "crc": 805785793
+  },
+  {
+   "name": "SmallIN100/Slice_109.ang",
+   "method": 8,
+   "csize": 794455,
+   "usize": 3303754,
+   "offset": 9694808,
+   "crc": 3753184351
+  },
+  {
+   "name": "SmallIN100/Slice_102.ang",
+   "method": 8,
+   "csize": 796127,
+   "usize": 3303719,
+   "offset": 4121140,
+   "crc": 1287327345
+  },
+  {
+   "name": "SmallIN100/Slice_75.ang",
+   "method": 8,
+   "csize": 799935,
+   "usize": 3303639,
+   "offset": 72040933,
+   "crc": 3168290493
+  },
+  {
+   "name": "SmallIN100/Slice_108.ang",
+   "method": 8,
+   "csize": 792312,
+   "usize": 3303620,
+   "offset": 8902410,
+   "crc": 834124803
+  },
+  {
+   "name": "SmallIN100/Slice_93.ang",
+   "method": 8,
+   "csize": 796979,
+   "usize": 3303562,
+   "offset": 88040502,
+   "crc": 3722186049
+  },
+  {
+   "name": "SmallIN100/Slice_74.ang",
+   "method": 8,
+   "csize": 799239,
+   "usize": 3303479,
+   "offset": 71241609,
+   "crc": 1628645818
+  },
+  {
+   "name": "SmallIN100/Slice_87.ang",
+   "method": 8,
+   "csize": 804903,
+   "usize": 3303461,
+   "offset": 82423100,
+   "crc": 3972633868
+  },
+  {
+   "name": "SmallIN100/Slice_116.ang",
+   "method": 8,
+   "csize": 790662,
+   "usize": 3303383,
+   "offset": 16067998,
+   "crc": 3938142811
+  },
+  {
+   "name": "SmallIN100/Slice_76.ang",
+   "method": 8,
+   "csize": 800723,
+   "usize": 3303337,
+   "offset": 72840953,
+   "crc": 408646005
+  },
+  {
+   "name": "SmallIN100/Slice_85.ang",
+   "method": 8,
+   "csize": 807389,
+   "usize": 3303322,
+   "offset": 80814999,
+   "crc": 51701568
+  },
+  {
+   "name": "SmallIN100/Slice_84.ang",
+   "method": 8,
+   "csize": 803955,
+   "usize": 3303205,
+   "offset": 80010959,
+   "crc": 1860152666
+  },
+  {
+   "name": "SmallIN100/Slice_77.ang",
+   "method": 8,
+   "csize": 798268,
+   "usize": 3303177,
+   "offset": 73641761,
+   "crc": 316697976
+  },
+  {
+   "name": "SmallIN100/Slice_110.ang",
+   "method": 8,
+   "csize": 800492,
+   "usize": 3303111,
+   "offset": 11270042,
+   "crc": 1994422197
+  },
+  {
+   "name": "SmallIN100/Slice_95.ang",
+   "method": 8,
+   "csize": 802230,
+   "usize": 3303083,
+   "offset": 89642738,
+   "crc": 738545824
+  },
+  {
+   "name": "SmallIN100/Slice_73.ang",
+   "method": 8,
+   "csize": 799853,
+   "usize": 3303009,
+   "offset": 70441671,
+   "crc": 3834837699
+  },
+  {
+   "name": "SmallIN100/Slice_82.ang",
+   "method": 8,
+   "csize": 802704,
+   "usize": 3302884,
+   "offset": 78410355,
+   "crc": 428150809
+  },
+  {
+   "name": "SmallIN100/Slice_80.ang",
+   "method": 8,
+   "csize": 798468,
+   "usize": 3302802,
+   "offset": 76813816,
+   "crc": 3019334594
+  },
+  {
+   "name": "SmallIN100/Slice_112.ang",
+   "method": 8,
+   "csize": 802967,
+   "usize": 3302794,
+   "offset": 12883051,
+   "crc": 2836469415
+  },
+  {
+   "name": "SmallIN100/Slice_86.ang",
+   "method": 8,
+   "csize": 800542,
+   "usize": 3302674,
+   "offset": 81622473,
+   "crc": 1481911480
+  },
+  {
+   "name": "SmallIN100/Slice_103.ang",
+   "method": 8,
+   "csize": 803416,
+   "usize": 3302650,
+   "offset": 4917353,
+   "crc": 1334125627
+  },
+  {
+   "name": "SmallIN100/Slice_115.ang",
+   "method": 8,
+   "csize": 793658,
+   "usize": 3302632,
+   "offset": 15274254,
+   "crc": 2385787441
+  },
+  {
+   "name": "SmallIN100/Slice_88.ang",
+   "method": 8,
+   "csize": 805332,
+   "usize": 3302513,
+   "offset": 83228088,
+   "crc": 56329764
+  },
+  {
+   "name": "SmallIN100/Slice_79.ang",
+   "method": 8,
+   "csize": 799357,
+   "usize": 3302446,
+   "offset": 75233003,
+   "crc": 1219431289
+  },
+  {
+   "name": "SmallIN100/Slice_94.ang",
+   "method": 8,
+   "csize": 805087,
+   "usize": 3302338,
+   "offset": 88837566,
+   "crc": 3067389245
+  },
+  {
+   "name": "SmallIN100/Slice_90.ang",
+   "method": 8,
+   "csize": 799890,
+   "usize": 3302090,
+   "offset": 85627364,
+   "crc": 3804990108
+  },
+  {
+   "name": "SmallIN100/Slice_71.ang",
+   "method": 8,
+   "csize": 797262,
+   "usize": 3302084,
+   "offset": 68852706,
+   "crc": 1807726207
+  },
+  {
+   "name": "SmallIN100/Slice_91.ang",
+   "method": 8,
+   "csize": 805865,
+   "usize": 3301725,
+   "offset": 86427339,
+   "crc": 895188599
+  },
+  {
+   "name": "SmallIN100/Slice_89.ang",
+   "method": 8,
+   "csize": 810465,
+   "usize": 3301538,
+   "offset": 84033505,
+   "crc": 75088496
+  },
+  {
+   "name": "SmallIN100/Slice_106.ang",
+   "method": 8,
+   "csize": 800001,
+   "usize": 3301443,
+   "offset": 7297722,
+   "crc": 935497955
+  },
+  {
+   "name": "SmallIN100/Slice_68.ang",
+   "method": 8,
+   "csize": 796030,
+   "usize": 3301097,
+   "offset": 65693121,
+   "crc": 9105103
+  },
+  {
+   "name": "SmallIN100/Slice_92.ang",
+   "method": 8,
+   "csize": 807128,
+   "usize": 3300995,
+   "offset": 87233289,
+   "crc": 97798490
+  },
+  {
+   "name": "SmallIN100/Slice_96.ang",
+   "method": 8,
+   "csize": 816585,
+   "usize": 3300578,
+   "offset": 90445053,
+   "crc": 2220839816
+  },
+  {
+   "name": "SmallIN100/Slice_107.ang",
+   "method": 8,
+   "csize": 804515,
+   "usize": 3300279,
+   "offset": 8097809,
+   "crc": 2730252527
+  },
+  {
+   "name": "SmallIN100/Slice_111.ang",
+   "method": 8,
+   "csize": 812345,
+   "usize": 3300191,
+   "offset": 12070620,
+   "crc": 354978704
+  },
+  {
+   "name": "Image/slice_150.tif",
+   "method": 8,
+   "csize": 6846,
+   "usize": 225476,
+   "offset": 333705,
+   "crc": 3796534770
+  },
+  {
+   "name": "Image/slice_74.tif",
+   "method": 8,
+   "csize": 6739,
+   "usize": 225452,
+   "offset": 832459,
+   "crc": 4077108063
+  },
+  {
+   "name": "Image/slice_148.tif",
+   "method": 8,
+   "csize": 6754,
+   "usize": 225412,
+   "offset": 314457,
+   "crc": 1902570684
+  },
+  {
+   "name": "Image/slice_146.tif",
+   "method": 8,
+   "csize": 6715,
+   "usize": 225348,
+   "offset": 300968,
+   "crc": 135693752
+  },
+  {
+   "name": "Image/slice_147.tif",
+   "method": 8,
+   "csize": 6612,
+   "usize": 225328,
+   "offset": 307764,
+   "crc": 2695347359
+  },
+  {
+   "name": "Image/slice_52.tif",
+   "method": 8,
+   "csize": 6647,
+   "usize": 225320,
+   "offset": 701805,
+   "crc": 2195601845
+  },
+  {
+   "name": "Image/slice_166.tif",
+   "method": 8,
+   "csize": 6530,
+   "usize": 225296,
+   "offset": 439321,
+   "crc": 2929323085
+  },
+  {
+   "name": "Image/slice_118.tif",
+   "method": 8,
+   "csize": 6439,
+   "usize": 225288,
+   "offset": 111932,
+   "crc": 387644353
+  },
+  {
+   "name": "Image/slice_33.tif",
+   "method": 8,
+   "csize": 6637,
+   "usize": 225280,
+   "offset": 586016,
+   "crc": 1574333428
+  },
+  {
+   "name": "Image/slice_149.tif",
+   "method": 8,
+   "csize": 6539,
+   "usize": 225272,
+   "offset": 321292,
+   "crc": 554520886
+  },
+  {
+   "name": "Image/slice_37.tif",
+   "method": 8,
+   "csize": 6459,
+   "usize": 225260,
+   "offset": 611802,
+   "crc": 3780247065
+  },
+  {
+   "name": "Image/slice_142.tif",
+   "method": 8,
+   "csize": 6516,
+   "usize": 225224,
+   "offset": 274912,
+   "crc": 1568378117
+  },
+  {
+   "name": "Image/slice_144.tif",
+   "method": 8,
+   "csize": 6443,
+   "usize": 225216,
+   "offset": 287923,
+   "crc": 376140189
+  },
+  {
+   "name": "Image/slice_79.tif",
+   "method": 8,
+   "csize": 6448,
+   "usize": 225216,
+   "offset": 864143,
+   "crc": 1118143275
+  },
+  {
+   "name": "Image/slice_158.tif",
+   "method": 8,
+   "csize": 6395,
+   "usize": 225212,
+   "offset": 384193,
+   "crc": 3155626629
+  },
+  {
+   "name": "Image/slice_73.tif",
+   "method": 8,
+   "csize": 6411,
+   "usize": 225212,
+   "offset": 825968,
+   "crc": 976755631
+  },
+  {
+   "name": "Image/slice_145.tif",
+   "method": 8,
+   "csize": 6440,
+   "usize": 225196,
+   "offset": 294447,
+   "crc": 659625098
+  },
+  {
+   "name": "Image/slice_143.tif",
+   "method": 8,
+   "csize": 6333,
+   "usize": 225168,
+   "offset": 281509,
+   "crc": 1385781120
+  },
+  {
+   "name": "Image/slice_51.tif",
+   "method": 8,
+   "csize": 6400,
+   "usize": 225168,
+   "offset": 695325,
+   "crc": 3290640753
+  },
+  {
+   "name": "Image/slice_66.tif",
+   "method": 8,
+   "csize": 6338,
+   "usize": 225168,
+   "offset": 784215,
+   "crc": 894384930
+  },
+  {
+   "name": "Image/slice_165.tif",
+   "method": 8,
+   "csize": 6311,
+   "usize": 225160,
+   "offset": 432929,
+   "crc": 2028220611
+  },
+  {
+   "name": "Image/slice_96.tif",
+   "method": 8,
+   "csize": 6314,
+   "usize": 225160,
+   "offset": 964733,
+   "crc": 100248557
+  },
+  {
+   "name": "Image/slice_170.tif",
+   "method": 8,
+   "csize": 6358,
+   "usize": 225152,
+   "offset": 470115,
+   "crc": 2956226438
+  },
+  {
+   "name": "Image/slice_117.tif",
+   "method": 8,
+   "csize": 6236,
+   "usize": 225148,
+   "offset": 105615,
+   "crc": 2273200555
+  },
+  {
+   "name": "Image/slice_34.tif",
+   "method": 8,
+   "csize": 6350,
+   "usize": 225144,
+   "offset": 592733,
+   "crc": 1266081896
+  },
+  {
+   "name": "Image/slice_114.tif",
+   "method": 8,
+   "csize": 6282,
+   "usize": 225136,
+   "offset": 86855,
+   "crc": 2690447903
+  },
+  {
+   "name": "Image/slice_113.tif",
+   "method": 8,
+   "csize": 6260,
+   "usize": 225128,
+   "offset": 80514,
+   "crc": 1118187363
+  },
+  {
+   "name": "Image/slice_151.tif",
+   "method": 8,
+   "csize": 6306,
+   "usize": 225124,
+   "offset": 340632,
+   "crc": 3313028189
+  },
+  {
+   "name": "Image/slice_119.tif",
+   "method": 8,
+   "csize": 6177,
+   "usize": 225116,
+   "offset": 118452,
+   "crc": 3638767756
+  },
+  {
+   "name": "Image/slice_138.tif",
+   "method": 8,
+   "csize": 6316,
+   "usize": 225108,
+   "offset": 244239,
+   "crc": 2284916047
+  },
+  {
+   "name": "Image/slice_160.tif",
+   "method": 8,
+   "csize": 6192,
+   "usize": 225108,
+   "offset": 402706,
+   "crc": 2564647546
+  },
+  {
+   "name": "Image/slice_116.tif",
+   "method": 8,
+   "csize": 6175,
+   "usize": 225104,
+   "offset": 99359,
+   "crc": 1931862390
+  },
+  {
+   "name": "Image/slice_14.tif",
+   "method": 8,
+   "csize": 6191,
+   "usize": 225104,
+   "offset": 256576,
+   "crc": 2383977423
+  },
+  {
+   "name": "Image/slice_36.tif",
+   "method": 8,
+   "csize": 6270,
+   "usize": 225100,
+   "offset": 605452,
+   "crc": 1552478878
+  },
+  {
+   "name": "Image/slice_77.tif",
+   "method": 8,
+   "csize": 6223,
+   "usize": 225100,
+   "offset": 851651,
+   "crc": 2191018678
+  },
+  {
+   "name": "Image/slice_152.tif",
+   "method": 8,
+   "csize": 6203,
+   "usize": 225088,
+   "offset": 347019,
+   "crc": 2577657879
+  },
+  {
+   "name": "Image/slice_122.tif",
+   "method": 8,
+   "csize": 6200,
+   "usize": 225084,
+   "offset": 143147,
+   "crc": 3149234390
+  },
+  {
+   "name": "Image/slice_99.tif",
+   "method": 8,
+   "csize": 6151,
+   "usize": 225084,
+   "offset": 983605,
+   "crc": 2142765670
+  },
+  {
+   "name": "Image/slice_97.tif",
+   "method": 8,
+   "csize": 6217,
+   "usize": 225072,
+   "offset": 971127,
+   "crc": 1174767995
+  },
+  {
+   "name": "Image/slice_12.tif",
+   "method": 8,
+   "csize": 6180,
+   "usize": 225068,
+   "offset": 124710,
+   "crc": 2013048379
+  },
+  {
+   "name": "Image/slice_120.tif",
+   "method": 8,
+   "csize": 6174,
+   "usize": 225064,
+   "offset": 130970,
+   "crc": 2099995513
+  },
+  {
+   "name": "Image/slice_157.tif",
+   "method": 8,
+   "csize": 6122,
+   "usize": 225064,
+   "offset": 377990,
+   "crc": 3546212359
+  },
+  {
+   "name": "Image/slice_85.tif",
+   "method": 8,
+   "csize": 6085,
+   "usize": 225064,
+   "offset": 900362,
+   "crc": 467011771
+  },
+  {
+   "name": "Image/slice_47.tif",
+   "method": 8,
+   "csize": 6079,
+   "usize": 225048,
+   "offset": 671512,
+   "crc": 1113054955
+  },
+  {
+   "name": "Image/slice_68.tif",
+   "method": 8,
+   "csize": 6154,
+   "usize": 225048,
+   "offset": 796682,
+   "crc": 1131954701
+  },
+  {
+   "name": "Image/slice_13.tif",
+   "method": 8,
+   "csize": 6059,
+   "usize": 225044,
+   "offset": 191050,
+   "crc": 72645624
+  },
+  {
+   "name": "Image/slice_156.tif",
+   "method": 8,
+   "csize": 6146,
+   "usize": 225044,
+   "offset": 371763,
+   "crc": 1043507180
+  },
+  {
+   "name": "Image/slice_159.tif",
+   "method": 8,
+   "csize": 6051,
+   "usize": 225044,
+   "offset": 390669,
+   "crc": 4262494875
+  },
+  {
+   "name": "Image/slice_75.tif",
+   "method": 8,
+   "csize": 6082,
+   "usize": 225044,
+   "offset": 839278,
+   "crc": 3354999527
+  },
+  {
+   "name": "Image/slice_154.tif",
+   "method": 8,
+   "csize": 6189,
+   "usize": 225040,
+   "offset": 359299,
+   "crc": 3043483815
+  },
+  {
+   "name": "Image/slice_168.tif",
+   "method": 8,
+   "csize": 6141,
+   "usize": 225040,
+   "offset": 452109,
+   "crc": 1382906610
+  },
+  {
+   "name": "Image/slice_35.tif",
+   "method": 8,
+   "csize": 6209,
+   "usize": 225040,
+   "offset": 599163,
+   "crc": 3926644777
+  },
+  {
+   "name": "Image/slice_39.tif",
+   "method": 8,
+   "csize": 6152,
+   "usize": 225040,
+   "offset": 624357,
+   "crc": 2510969448
+  },
+  {
+   "name": "Image/slice_11.tif",
+   "method": 8,
+   "csize": 6109,
+   "usize": 225036,
+   "offset": 56915,
+   "crc": 3941564668
+  },
+  {
+   "name": "Image/slice_167.tif",
+   "method": 8,
+   "csize": 6096,
+   "usize": 225036,
+   "offset": 445932,
+   "crc": 2030088223
+  },
+  {
+   "name": "Image/slice_32.tif",
+   "method": 8,
+   "csize": 6244,
+   "usize": 225036,
+   "offset": 579692,
+   "crc": 3557542580
+  },
+  {
+   "name": "Image/slice_95.tif",
+   "method": 8,
+   "csize": 6220,
+   "usize": 225036,
+   "offset": 958433,
+   "crc": 873193177
+  },
+  {
+   "name": "Image/slice_72.tif",
+   "method": 8,
+   "csize": 6168,
+   "usize": 225032,
+   "offset": 819720,
+   "crc": 1585539709
+  },
+  {
+   "name": "Image/slice_155.tif",
+   "method": 8,
+   "csize": 6113,
+   "usize": 225028,
+   "offset": 365569,
+   "crc": 3626908975
+  },
+  {
+   "name": "Image/slice_84.tif",
+   "method": 8,
+   "csize": 6096,
+   "usize": 225020,
+   "offset": 894186,
+   "crc": 3724898862
+  },
+  {
+   "name": "Image/slice_132.tif",
+   "method": 8,
+   "csize": 6080,
+   "usize": 225016,
+   "offset": 208488,
+   "crc": 1976235992
+  },
+  {
+   "name": "Image/slice_78.tif",
+   "method": 8,
+   "csize": 6109,
+   "usize": 225016,
+   "offset": 857954,
+   "crc": 1972676962
+  },
+  {
+   "name": "Image/slice_98.tif",
+   "method": 8,
+   "csize": 6101,
+   "usize": 225016,
+   "offset": 977424,
+   "crc": 490119737
+  },
+  {
+   "name": "Image/slice_115.tif",
+   "method": 8,
+   "csize": 6060,
+   "usize": 225012,
+   "offset": 93218,
+   "crc": 378252435
+  },
+  {
+   "name": "Image/slice_125.tif",
+   "method": 8,
+   "csize": 6122,
+   "usize": 225012,
+   "offset": 161321,
+   "crc": 2771387904
+  },
+  {
+   "name": "Image/slice_76.tif",
+   "method": 8,
+   "csize": 6131,
+   "usize": 225012,
+   "offset": 845440,
+   "crc": 2764419228
+  },
+  {
+   "name": "Image/slice_137.tif",
+   "method": 8,
+   "csize": 6036,
+   "usize": 224996,
+   "offset": 238122,
+   "crc": 1534101007
+  },
+  {
+   "name": "Image/slice_171.tif",
+   "method": 8,
+   "csize": 6060,
+   "usize": 224996,
+   "offset": 476554,
+   "crc": 376658859
+  },
+  {
+   "name": "Image/slice_63.tif",
+   "method": 8,
+   "csize": 6043,
+   "usize": 224992,
+   "offset": 766278,
+   "crc": 1541201229
+  },
+  {
+   "name": "Image/slice_169.tif",
+   "method": 8,
+   "csize": 6009,
+   "usize": 224988,
+   "offset": 458331,
+   "crc": 4182207683
+  },
+  {
+   "name": "Image/slice_164.tif",
+   "method": 8,
+   "csize": 6051,
+   "usize": 224976,
+   "offset": 426797,
+   "crc": 2763209423
+  },
+  {
+   "name": "Image/slice_67.tif",
+   "method": 8,
+   "csize": 5969,
+   "usize": 224976,
+   "offset": 790633,
+   "crc": 92764914
+  },
+  {
+   "name": "Image/slice_86.tif",
+   "method": 8,
+   "csize": 5942,
+   "usize": 224956,
+   "offset": 906527,
+   "crc": 1812930786
+  },
+  {
+   "name": "Image/slice_50.tif",
+   "method": 8,
+   "csize": 6041,
+   "usize": 224952,
+   "offset": 689204,
+   "crc": 399918116
+  },
+  {
+   "name": "Image/slice_162.tif",
+   "method": 8,
+   "csize": 5934,
+   "usize": 224948,
+   "offset": 414881,
+   "crc": 3132601882
+  },
+  {
+   "name": "Image/slice_53.tif",
+   "method": 8,
+   "csize": 6001,
+   "usize": 224944,
+   "offset": 708532,
+   "crc": 2045980678
+  },
+  {
+   "name": "Image/slice_100.tif",
+   "method": 8,
+   "csize": 5969,
+   "usize": 224940,
+   "offset": 52,
+   "crc": 2104429073
+  },
+  {
+   "name": "Image/slice_80.tif",
+   "method": 8,
+   "csize": 5978,
+   "usize": 224928,
+   "offset": 870671,
+   "crc": 3210508989
+  },
+  {
+   "name": "Image/slice_140.tif",
+   "method": 8,
+   "csize": 5951,
+   "usize": 224916,
+   "offset": 262847,
+   "crc": 3920125859
+  },
+  {
+   "name": "Image/slice_40.tif",
+   "method": 8,
+   "csize": 5951,
+   "usize": 224908,
+   "offset": 630589,
+   "crc": 1060370799
+  },
+  {
+   "name": "Image/slice_123.tif",
+   "method": 8,
+   "csize": 5875,
+   "usize": 224904,
+   "offset": 149428,
+   "crc": 2097588764
+  },
+  {
+   "name": "Image/slice_134.tif",
+   "method": 8,
+   "csize": 5968,
+   "usize": 224904,
+   "offset": 220442,
+   "crc": 691667206
+  },
+  {
+   "name": "Image/slice_69.tif",
+   "method": 8,
+   "csize": 5905,
+   "usize": 224904,
+   "offset": 802916,
+   "crc": 2561179732
+  },
+  {
+   "name": "Image/slice_136.tif",
+   "method": 8,
+   "csize": 5866,
+   "usize": 224900,
+   "offset": 232175,
+   "crc": 1558928333
+  },
+  {
+   "name": "Image/slice_141.tif",
+   "method": 8,
+   "csize": 5952,
+   "usize": 224900,
+   "offset": 268879,
+   "crc": 882824653
+  },
+  {
+   "name": "Image/slice_30.tif",
+   "method": 8,
+   "csize": 5905,
+   "usize": 224892,
+   "offset": 567775,
+   "crc": 2960291737
+  },
+  {
+   "name": "Image/slice_38.tif",
+   "method": 8,
+   "csize": 5936,
+   "usize": 224892,
+   "offset": 618341,
+   "crc": 422460122
+  },
+  {
+   "name": "Image/slice_49.tif",
+   "method": 8,
+   "csize": 5871,
+   "usize": 224892,
+   "offset": 683253,
+   "crc": 4166870000
+  },
+  {
+   "name": "Image/slice_111.tif",
+   "method": 8,
+   "csize": 5878,
+   "usize": 224888,
+   "offset": 68798,
+   "crc": 2852666603
+  },
+  {
+   "name": "Image/slice_41.tif",
+   "method": 8,
+   "csize": 5924,
+   "usize": 224888,
+   "offset": 636620,
+   "crc": 1471238501
+  },
+  {
+   "name": "Image/slice_88.tif",
+   "method": 8,
+   "csize": 5868,
+   "usize": 224888,
+   "offset": 918345,
+   "crc": 2224008662
+  },
+  {
+   "name": "Image/slice_46.tif",
+   "method": 8,
+   "csize": 5864,
+   "usize": 224884,
+   "offset": 665568,
+   "crc": 942376283
+  },
+  {
+   "name": "Image/slice_139.tif",
+   "method": 8,
+   "csize": 5859,
+   "usize": 224876,
+   "offset": 250636,
+   "crc": 2081298959
+  },
+  {
+   "name": "Image/slice_153.tif",
+   "method": 8,
+   "csize": 5915,
+   "usize": 224876,
+   "offset": 353303,
+   "crc": 1761275597
+  },
+  {
+   "name": "Image/slice_161.tif",
+   "method": 8,
+   "csize": 5821,
+   "usize": 224872,
+   "offset": 408979,
+   "crc": 3699737027
+  },
+  {
+   "name": "Image/slice_24.tif",
+   "method": 8,
+   "csize": 5815,
+   "usize": 224872,
+   "offset": 534074,
+   "crc": 3263952757
+  },
+  {
+   "name": "Image/slice_163.tif",
+   "method": 8,
+   "csize": 5820,
+   "usize": 224868,
+   "offset": 420896,
+   "crc": 117333483
+  },
+  {
+   "name": "Image/slice_128.tif",
+   "method": 8,
+   "csize": 5842,
+   "usize": 224864,
+   "offset": 179200,
+   "crc": 837176744
+  },
+  {
+   "name": "Image/slice_59.tif",
+   "method": 8,
+   "csize": 5772,
+   "usize": 224864,
+   "offset": 743256,
+   "crc": 1005514583
+  },
+  {
+   "name": "Image/slice_26.tif",
+   "method": 8,
+   "csize": 5816,
+   "usize": 224860,
+   "offset": 545735,
+   "crc": 1772325003
+  },
+  {
+   "name": "Image/slice_83.tif",
+   "method": 8,
+   "csize": 5841,
+   "usize": 224860,
+   "offset": 888265,
+   "crc": 4266682091
+  },
+  {
+   "name": "Image/slice_121.tif",
+   "method": 8,
+   "csize": 5841,
+   "usize": 224856,
+   "offset": 137225,
+   "crc": 2133333969
+  },
+  {
+   "name": "Image/slice_124.tif",
+   "method": 8,
+   "csize": 5856,
+   "usize": 224852,
+   "offset": 155384,
+   "crc": 1200669487
+  },
+  {
+   "name": "Image/slice_31.tif",
+   "method": 8,
+   "csize": 5852,
+   "usize": 224848,
+   "offset": 573760,
+   "crc": 1829541908
+  },
+  {
+   "name": "Image/slice_54.tif",
+   "method": 8,
+   "csize": 5786,
+   "usize": 224848,
+   "offset": 714613,
+   "crc": 4199774302
+  },
+  {
+   "name": "Image/slice_101.tif",
+   "method": 8,
+   "csize": 5786,
+   "usize": 224844,
+   "offset": 6102,
+   "crc": 2960172704
+  },
+  {
+   "name": "Image/slice_22.tif",
+   "method": 8,
+   "csize": 5823,
+   "usize": 224844,
+   "offset": 522652,
+   "crc": 781110961
+  },
+  {
+   "name": "Image/slice_65.tif",
+   "method": 8,
+   "csize": 5884,
+   "usize": 224844,
+   "offset": 778251,
+   "crc": 3615625827
+  },
+  {
+   "name": "Image/slice_82.tif",
+   "method": 8,
+   "csize": 5769,
+   "usize": 224844,
+   "offset": 882416,
+   "crc": 2861256316
+  },
+  {
+   "name": "Image/slice_126.tif",
+   "method": 8,
+   "csize": 5871,
+   "usize": 224840,
+   "offset": 167524,
+   "crc": 4114421186
+  },
+  {
+   "name": "Image/slice_129.tif",
+   "method": 8,
+   "csize": 5846,
+   "usize": 224836,
+   "offset": 185123,
+   "crc": 829661582
+  },
+  {
+   "name": "Image/slice_173.tif",
+   "method": 8,
+   "csize": 5785,
+   "usize": 224836,
+   "offset": 488504,
+   "crc": 551881933
+  },
+  {
+   "name": "Image/slice_44.tif",
+   "method": 8,
+   "csize": 5794,
+   "usize": 224836,
+   "offset": 654108,
+   "crc": 583850004
+  },
+  {
+   "name": "Image/slice_87.tif",
+   "method": 8,
+   "csize": 5716,
+   "usize": 224804,
+   "offset": 912549,
+   "crc": 1876104671
+  },
+  {
+   "name": "Image/slice_18.tif",
+   "method": 8,
+   "csize": 5855,
+   "usize": 224800,
+   "offset": 499986,
+   "crc": 171734718
+  },
+  {
+   "name": "Image/slice_62.tif",
+   "method": 8,
+   "csize": 5764,
+   "usize": 224800,
+   "offset": 760434,
+   "crc": 3393164598
+  },
+  {
+   "name": "Image/slice_102.tif",
+   "method": 8,
+   "csize": 5669,
+   "usize": 224796,
+   "offset": 11969,
+   "crc": 1598180750
+  },
+  {
+   "name": "Image/slice_16.tif",
+   "method": 8,
+   "csize": 5825,
+   "usize": 224796,
+   "offset": 396801,
+   "crc": 3859488888
+  },
+  {
+   "name": "Image/slice_56.tif",
+   "method": 8,
+   "csize": 5703,
+   "usize": 224796,
+   "offset": 726060,
+   "crc": 4184945080
+  },
+  {
+   "name": "Image/slice_112.tif",
+   "method": 8,
+   "csize": 5676,
+   "usize": 224792,
+   "offset": 74757,
+   "crc": 3915363482
+  },
+  {
+   "name": "Image/slice_172.tif",
+   "method": 8,
+   "csize": 5728,
+   "usize": 224788,
+   "offset": 482695,
+   "crc": 994604706
+  },
+  {
+   "name": "Image/slice_89.tif",
+   "method": 8,
+   "csize": 5702,
+   "usize": 224788,
+   "offset": 924293,
+   "crc": 1508306038
+  },
+  {
+   "name": "Image/slice_91.tif",
+   "method": 8,
+   "csize": 5661,
+   "usize": 224788,
+   "offset": 935713,
+   "crc": 4087578906
+  },
+  {
+   "name": "Image/slice_25.tif",
+   "method": 8,
+   "csize": 5686,
+   "usize": 224784,
+   "offset": 539969,
+   "crc": 3686710024
+  },
+  {
+   "name": "Image/slice_64.tif",
+   "method": 8,
+   "csize": 5770,
+   "usize": 224776,
+   "offset": 772401,
+   "crc": 2769635236
+  },
+  {
+   "name": "Image/slice_57.tif",
+   "method": 8,
+   "csize": 5682,
+   "usize": 224772,
+   "offset": 731843,
+   "crc": 3162922226
+  },
+  {
+   "name": "Image/slice_107.tif",
+   "method": 8,
+   "csize": 5684,
+   "usize": 224768,
+   "offset": 39805,
+   "crc": 3968473695
+  },
+  {
+   "name": "Image/slice_133.tif",
+   "method": 8,
+   "csize": 5712,
+   "usize": 224768,
+   "offset": 214649,
+   "crc": 1952383593
+  },
+  {
+   "name": "Image/slice_15.tif",
+   "method": 8,
+   "csize": 5713,
+   "usize": 224768,
+   "offset": 327912,
+   "crc": 1143106664
+  },
+  {
+   "name": "Image/slice_108.tif",
+   "method": 8,
+   "csize": 5622,
+   "usize": 224760,
+   "offset": 45570,
+   "crc": 185201471
+  },
+  {
+   "name": "Image/slice_43.tif",
+   "method": 8,
+   "csize": 5677,
+   "usize": 224760,
+   "offset": 648351,
+   "crc": 414149581
+  },
+  {
+   "name": "Image/slice_60.tif",
+   "method": 8,
+   "csize": 5584,
+   "usize": 224752,
+   "offset": 749108,
+   "crc": 3215731058
+  },
+  {
+   "name": "Image/slice_130.tif",
+   "method": 8,
+   "csize": 5700,
+   "usize": 224748,
+   "offset": 197189,
+   "crc": 1673890291
+  },
+  {
+   "name": "Image/slice_81.tif",
+   "method": 8,
+   "csize": 5607,
+   "usize": 224748,
+   "offset": 876729,
+   "crc": 4189044704
+  },
+  {
+   "name": "Image/slice_94.tif",
+   "method": 8,
+   "csize": 5680,
+   "usize": 224748,
+   "offset": 952673,
+   "crc": 1684315469
+  },
+  {
+   "name": "Image/slice_105.tif",
+   "method": 8,
+   "csize": 5638,
+   "usize": 224736,
+   "offset": 28540,
+   "crc": 2331170391
+  },
+  {
+   "name": "Image/slice_135.tif",
+   "method": 8,
+   "csize": 5603,
+   "usize": 224732,
+   "offset": 226491,
+   "crc": 1365208525
+  },
+  {
+   "name": "Image/slice_127.tif",
+   "method": 8,
+   "csize": 5643,
+   "usize": 224728,
+   "offset": 173476,
+   "crc": 1862329257
+  },
+  {
+   "name": "Image/slice_42.tif",
+   "method": 8,
+   "csize": 5647,
+   "usize": 224724,
+   "offset": 642624,
+   "crc": 2302239607
+  },
+  {
+   "name": "Image/slice_92.tif",
+   "method": 8,
+   "csize": 5548,
+   "usize": 224724,
+   "offset": 941454,
+   "crc": 3918836656
+  },
+  {
+   "name": "Image/slice_61.tif",
+   "method": 8,
+   "csize": 5582,
+   "usize": 224716,
+   "offset": 754772,
+   "crc": 92810618
+  },
+  {
+   "name": "Image/slice_110.tif",
+   "method": 8,
+   "csize": 5613,
+   "usize": 224688,
+   "offset": 63104,
+   "crc": 799367064
+  },
+  {
+   "name": "Image/slice_55.tif",
+   "method": 8,
+   "csize": 5501,
+   "usize": 224688,
+   "offset": 720479,
+   "crc": 1697559692
+  },
+  {
+   "name": "Image/slice_58.tif",
+   "method": 8,
+   "csize": 5571,
+   "usize": 224688,
+   "offset": 737605,
+   "crc": 918949545
+  },
+  {
+   "name": "Image/slice_109.tif",
+   "method": 8,
+   "csize": 5561,
+   "usize": 224676,
+   "offset": 51273,
+   "crc": 3953966950
+  },
+  {
+   "name": "Image/slice_20.tif",
+   "method": 8,
+   "csize": 5610,
+   "usize": 224676,
+   "offset": 511463,
+   "crc": 460624130
+  },
+  {
+   "name": "Image/slice_90.tif",
+   "method": 8,
+   "csize": 5558,
+   "usize": 224676,
+   "offset": 930075,
+   "crc": 2596059809
+  },
+  {
+   "name": "Image/slice_174.tif",
+   "method": 8,
+   "csize": 5535,
+   "usize": 224672,
+   "offset": 494370,
+   "crc": 1105861803
+  },
+  {
+   "name": "Image/slice_45.tif",
+   "method": 8,
+   "csize": 5506,
+   "usize": 224656,
+   "offset": 659982,
+   "crc": 659074256
+  },
+  {
+   "name": "Image/slice_48.tif",
+   "method": 8,
+   "csize": 5502,
+   "usize": 224656,
+   "offset": 677671,
+   "crc": 3429865233
+  },
+  {
+   "name": "Image/slice_93.tif",
+   "method": 8,
+   "csize": 5511,
+   "usize": 224656,
+   "offset": 947082,
+   "crc": 1234422083
+  },
+  {
+   "name": "Image/slice_106.tif",
+   "method": 8,
+   "csize": 5465,
+   "usize": 224648,
+   "offset": 34259,
+   "crc": 2575316686
+  },
+  {
+   "name": "Image/slice_17.tif",
+   "method": 8,
+   "csize": 5614,
+   "usize": 224648,
+   "offset": 464421,
+   "crc": 2406432606
+  },
+  {
+   "name": "Image/slice_104.tif",
+   "method": 8,
+   "csize": 5396,
+   "usize": 224612,
+   "offset": 23063,
+   "crc": 1300885728
+  },
+  {
+   "name": "Image/slice_21.tif",
+   "method": 8,
+   "csize": 5419,
+   "usize": 224596,
+   "offset": 517153,
+   "crc": 2541846278
+  },
+  {
+   "name": "Image/slice_23.tif",
+   "method": 8,
+   "csize": 5439,
+   "usize": 224584,
+   "offset": 528555,
+   "crc": 917228955
+  },
+  {
+   "name": "Image/slice_71.tif",
+   "method": 8,
+   "csize": 5410,
+   "usize": 224584,
+   "offset": 814230,
+   "crc": 1311359444
+  },
+  {
+   "name": "Image/slice_27.tif",
+   "method": 8,
+   "csize": 5401,
+   "usize": 224576,
+   "offset": 551631,
+   "crc": 2480256318
+  },
+  {
+   "name": "Image/slice_131.tif",
+   "method": 8,
+   "csize": 5437,
+   "usize": 224564,
+   "offset": 202970,
+   "crc": 1822856185
+  },
+  {
+   "name": "Image/slice_19.tif",
+   "method": 8,
+   "csize": 5462,
+   "usize": 224564,
+   "offset": 505921,
+   "crc": 1911813270
+  },
+  {
+   "name": "Image/slice_103.tif",
+   "method": 8,
+   "csize": 5263,
+   "usize": 224504,
+   "offset": 17719,
+   "crc": 436163016
+  },
+  {
+   "name": "Image/slice_28.tif",
+   "method": 8,
+   "csize": 5263,
+   "usize": 224500,
+   "offset": 557112,
+   "crc": 1155175948
+  },
+  {
+   "name": "Image/slice_70.tif",
+   "method": 8,
+   "csize": 5249,
+   "usize": 224480,
+   "offset": 808901,
+   "crc": 767450855
+  },
+  {
+   "name": "Image/slice_29.tif",
+   "method": 8,
+   "csize": 5240,
+   "usize": 224460,
+   "offset": 562455,
+   "crc": 1373830958
+  },
+  {
+   "name": "Image/",
+   "method": 0,
+   "csize": 0,
+   "usize": 0,
+   "offset": 0,
+   "crc": 0
+  },
+  {
+   "name": "SmallIN100/",
+   "method": 0,
+   "csize": 0,
+   "usize": 0,
+   "offset": 989836,
+   "crc": 0
+  }
+ ]
+}

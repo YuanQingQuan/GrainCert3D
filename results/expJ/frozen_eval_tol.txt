@@ -1,0 +1,67 @@
+=== BLIND: 24 expF windows, frozen calibration (cubic envelope = 13 dev windows; Ti64 = hexagonal group); endpoint = tol ===
+  density-rule scale per specimen: AA6014_IA 1.00 AA6014_No 1.00 Al1050 1.00 BeladiFer 1.00 SmallIN10 1.00 Ti64BisQu 1.00
+  alpha = 0.10   endpoint = tol   (viol = windows with realized risk > alpha; ok = mean fraction of predicted-boundary pairs certified AND correct)
+    criteria: C1 viol = 0;  C2 ok >= 0.30;  C3 per specimen ok >= 0.15
+    S0      viol  0/24 worst 0.0944 | cert 0.338 err|cert 0.145 | ok 0.2920 (1.00x S0) | C1+C2- C3 | AA6014_IA 0.362 (x1.0) AA6014_No 0.303 (x1.0) Al1050 0.369 (x1.0) BeladiFer 0.243 (x1.0) SmallIN10 0.191 (x1.0) Ti64BisQu 0.454 (x1.0)
+    S_both  viol  0/24 worst 0.0140 | cert 0.049 err|cert 0.115 | ok 0.0445 (0.15x S0) | C1+C2- C3- | AA6014_IA 0.067 (x0.2) AA6014_No 0.050 (x0.2) Al1050 0.095 (x0.3) BeladiFer 0.032 (x0.1) SmallIN10 0.012 (x0.1) Ti64BisQu 0.025 (x0.1)
+    S_near  viol  1/24 worst 0.1016 | cert 0.271 err|cert 0.178 | ok 0.2231 (0.76x S0) | C1+C2- C3- | AA6014_IA 0.260 (x0.7) AA6014_No 0.216 (x0.7) Al1050 0.307 (x0.8) BeladiFer 0.197 (x0.8) SmallIN10 0.147 (x0.8) Ti64BisQu 0.328 (x0.7)
+    S_any   viol  0/24 worst 0.0942 | cert 0.336 err|cert 0.146 | ok 0.2897 (0.99x S0) | C1+C2- C3 | AA6014_IA 0.360 (x1.0) AA6014_No 0.301 (x1.0) Al1050 0.365 (x1.0) BeladiFer 0.241 (x1.0) SmallIN10 0.187 (x1.0) Ti64BisQu 0.448 (x1.0)
+    S_d     viol  0/24 worst 0.0993 | cert 0.139 err|cert 0.246 | ok 0.1040 (0.36x S0) | C1+C2- C3- | AA6014_IA 0.172 (x0.5) AA6014_No 0.000 (x0.0) Al1050 0.025 (x0.1) BeladiFer 0.105 (x0.4) SmallIN10 0.095 (x0.5) Ti64BisQu 0.087 (x0.2)
+    S_lex   viol  0/24 worst 0.0140 | cert 0.049 err|cert 0.115 | ok 0.0445 (0.15x S0) | C1+C2- C3- | AA6014_IA 0.067 (x0.2) AA6014_No 0.050 (x0.2) Al1050 0.095 (x0.3) BeladiFer 0.032 (x0.1) SmallIN10 0.012 (x0.1) Ti64BisQu 0.025 (x0.1)
+    reference: stored STRICT-endpoint SA-CRC rows (pre-registered; Ti64 amendment 1a)  viol 0/24 worst 0.0992 | cert 0.145 | ok 0.0696
+  alpha = 0.05   endpoint = tol   (viol = windows with realized risk > alpha; ok = mean fraction of predicted-boundary pairs certified AND correct)
+    criteria: C1 viol = 0;  C2 ok >= 0.30;  C3 per specimen ok >= 0.15
+    S0      viol  1/24 worst 0.0554 | cert 0.217 err|cert 0.130 | ok 0.1909 (1.00x S0) | C1+C2- C3- | AA6014_IA 0.241 (x1.0) AA6014_No 0.204 (x1.0) Al1050 0.246 (x1.0) BeladiFer 0.152 (x1.0) SmallIN10 0.117 (x1.0) Ti64BisQu 0.337 (x1.0)
+    S_both  viol  0/24 worst 0.0140 | cert 0.049 err|cert 0.115 | ok 0.0445 (0.23x S0) | C1+C2- C3- | AA6014_IA 0.067 (x0.3) AA6014_No 0.050 (x0.2) Al1050 0.095 (x0.4) BeladiFer 0.032 (x0.2) SmallIN10 0.012 (x0.1) Ti64BisQu 0.025 (x0.1)
+    S_near  viol  1/24 worst 0.0508 | cert 0.182 err|cert 0.149 | ok 0.1563 (0.82x S0) | C1+C2- C3- | AA6014_IA 0.190 (x0.8) AA6014_No 0.158 (x0.8) Al1050 0.222 (x0.9) BeladiFer 0.132 (x0.9) SmallIN10 0.093 (x0.8) Ti64BisQu 0.240 (x0.7)
+    S_any   viol  1/24 worst 0.0554 | cert 0.215 err|cert 0.131 | ok 0.1890 (0.99x S0) | C1+C2- C3- | AA6014_IA 0.239 (x1.0) AA6014_No 0.203 (x1.0) Al1050 0.247 (x1.0) BeladiFer 0.150 (x1.0) SmallIN10 0.116 (x1.0) Ti64BisQu 0.331 (x1.0)
+    S_d     viol  0/24 worst 0.0496 | cert 0.071 err|cert 0.260 | ok 0.0512 (0.27x S0) | C1+C2- C3- | AA6014_IA 0.078 (x0.3) AA6014_No 0.000 (x0.0) Al1050 0.025 (x0.1) BeladiFer 0.051 (x0.3) SmallIN10 0.041 (x0.4) Ti64BisQu 0.087 (x0.3)
+    S_lex   viol  0/24 worst 0.0140 | cert 0.049 err|cert 0.115 | ok 0.0445 (0.23x S0) | C1+C2- C3- | AA6014_IA 0.067 (x0.3) AA6014_No 0.050 (x0.2) Al1050 0.095 (x0.4) BeladiFer 0.032 (x0.2) SmallIN10 0.012 (x0.1) Ti64BisQu 0.025 (x0.1)
+    reference: stored STRICT-endpoint SA-CRC rows (pre-registered; Ti64 amendment 1a)  viol 7/24 worst 0.0548 | cert 0.079 | ok 0.0393
+
+=== CONFIRMATION: 2 Zircaloy-beta windows, frozen cubic calibration; endpoint = tol ===
+  without the density rule (scale 1):
+  alpha = 0.10   endpoint = tol   (viol = windows with realized risk > alpha; ok = mean fraction of predicted-boundary pairs certified AND correct)
+    criteria: C1 viol = 0;  C2 ok >= 0.30;  C3 per specimen ok >= 0.15
+    S0      viol  2/2  worst 0.2426 | cert 0.342 err|cert 0.616 | ok 0.1325 (1.00x S0) | C1+C2- C3- | Zircaloy4 0.132 (x1.0)
+    S_both  viol  0/2  worst 0.0007 | cert 0.005 err|cert 0.067 | ok 0.0047 (0.04x S0) | C1+C2- C3- | Zircaloy4 0.005 (x0.0)
+    S_near  viol  0/2  worst 0.0267 | cert 0.049 err|cert 0.608 | ok 0.0259 (0.20x S0) | C1+C2- C3- | Zircaloy4 0.026 (x0.2)
+    S_any   viol  2/2  worst 0.2420 | cert 0.342 err|cert 0.615 | ok 0.1325 (1.00x S0) | C1+C2- C3- | Zircaloy4 0.132 (x1.0)
+    S_d     viol  0/2  worst 0.0016 | cert 0.001 err|cert 1.000 | ok 0.0000 (0.00x S0) | C1+C2- C3- | Zircaloy4 0.000 (x0.0)
+    S_lex   viol  0/2  worst 0.0007 | cert 0.005 err|cert 0.067 | ok 0.0047 (0.04x S0) | C1+C2- C3- | Zircaloy4 0.005 (x0.0)
+  with the density rule (scale 6.31):
+  alpha = 0.10   endpoint = tol   (viol = windows with realized risk > alpha; ok = mean fraction of predicted-boundary pairs certified AND correct)
+    criteria: C1 viol = 0;  C2 ok >= 0.30;  C3 per specimen ok >= 0.15
+    S0      viol  0/2  worst 0.0735 | cert 0.105 err|cert 0.412 | ok 0.0638 (1.00x S0) | C1+C2- C3- | Zircaloy4 0.064 (x1.0)
+    S_both  viol  0/2  worst 0.0007 | cert 0.005 err|cert 0.067 | ok 0.0047 (0.07x S0) | C1+C2- C3- | Zircaloy4 0.005 (x0.1)
+    S_near  viol  0/2  worst 0.0267 | cert 0.049 err|cert 0.608 | ok 0.0259 (0.40x S0) | C1+C2- C3- | Zircaloy4 0.026 (x0.4)
+    S_any   viol  0/2  worst 0.0735 | cert 0.105 err|cert 0.418 | ok 0.0638 (1.00x S0) | C1+C2- C3- | Zircaloy4 0.064 (x1.0)
+    S_d     viol  0/2  worst 0.0016 | cert 0.001 err|cert 1.000 | ok 0.0000 (0.00x S0) | C1+C2- C3- | Zircaloy4 0.000 (x0.0)
+    S_lex   viol  0/2  worst 0.0007 | cert 0.005 err|cert 0.067 | ok 0.0047 (0.07x S0) | C1+C2- C3- | Zircaloy4 0.005 (x0.1)
+  without the density rule (scale 1):
+  alpha = 0.05   endpoint = tol   (viol = windows with realized risk > alpha; ok = mean fraction of predicted-boundary pairs certified AND correct)
+    criteria: C1 viol = 0;  C2 ok >= 0.30;  C3 per specimen ok >= 0.15
+    S0      viol  2/2  worst 0.1557 | cert 0.225 err|cert 0.604 | ok 0.0916 (1.00x S0) | C1+C2- C3- | Zircaloy4 0.092 (x1.0)
+    S_both  viol  0/2  worst 0.0007 | cert 0.005 err|cert 0.067 | ok 0.0047 (0.05x S0) | C1+C2- C3- | Zircaloy4 0.005 (x0.1)
+    S_near  viol  0/2  worst 0.0267 | cert 0.049 err|cert 0.608 | ok 0.0259 (0.28x S0) | C1+C2- C3- | Zircaloy4 0.026 (x0.3)
+    S_any   viol  2/2  worst 0.1557 | cert 0.225 err|cert 0.604 | ok 0.0916 (1.00x S0) | C1+C2- C3- | Zircaloy4 0.092 (x1.0)
+    S_d     viol  0/2  worst 0.0016 | cert 0.001 err|cert 1.000 | ok 0.0000 (0.00x S0) | C1+C2- C3- | Zircaloy4 0.000 (x0.0)
+    S_lex   viol  0/2  worst 0.0007 | cert 0.005 err|cert 0.067 | ok 0.0047 (0.05x S0) | C1+C2- C3- | Zircaloy4 0.005 (x0.1)
+  with the density rule (scale 6.31):
+  alpha = 0.05   endpoint = tol   (viol = windows with realized risk > alpha; ok = mean fraction of predicted-boundary pairs certified AND correct)
+    criteria: C1 viol = 0;  C2 ok >= 0.30;  C3 per specimen ok >= 0.15
+    S0      viol  0/2  worst 0.0434 | cert 0.051 err|cert 0.406 | ok 0.0293 (1.00x S0) | C1+C2- C3- | Zircaloy4 0.029 (x1.0)
+    S_both  viol  0/2  worst 0.0007 | cert 0.005 err|cert 0.067 | ok 0.0047 (0.16x S0) | C1+C2- C3- | Zircaloy4 0.005 (x0.2)
+    S_near  viol  0/2  worst 0.0267 | cert 0.039 err|cert 0.540 | ok 0.0222 (0.76x S0) | C1+C2- C3- | Zircaloy4 0.022 (x0.8)
+    S_any   viol  0/2  worst 0.0434 | cert 0.051 err|cert 0.406 | ok 0.0293 (1.00x S0) | C1+C2- C3- | Zircaloy4 0.029 (x1.0)
+    S_d     viol  0/2  worst 0.0016 | cert 0.001 err|cert 1.000 | ok 0.0000 (0.00x S0) | C1+C2- C3- | Zircaloy4 0.000 (x0.0)
+    S_lex   viol  0/2  worst 0.0007 | cert 0.005 err|cert 0.067 | ok 0.0047 (0.16x S0) | C1+C2- C3- | Zircaloy4 0.005 (x0.2)
+
+ blind: pi among the lowest-score 10%: S0 0.511  S_both 0.518  S_near 0.528  S_any 0.512  S_d 0.419  S_lex 0.526
+ blind: verified subsets: V_both frac 4.9% err 0.11 pi 0.54 | V_near frac 38.0% err 0.23 pi 0.41 | V_any frac 95.7% err 0.26 pi 0.35
+
+ confirm: pi among the lowest-score 10%: S0 0.027  S_both 0.047  S_near 0.091  S_any 0.027  S_d 0.099  S_lex 0.091
+ confirm: verified subsets: V_both frac 0.5% err 0.07 pi 0.47 | V_near frac 4.9% err 0.61 pi 0.13 | V_any frac 99.7% err 0.64 pi 0.04
+
+ per blind specimen, V_both / V_near: AA6014_IA both 6.7% (err 0.00) near 32.6% (err 0.05) | AA6014_No both 5.8% (err 0.14) near 31.0% (err 0.19) | Al1050 both 9.5% (err 0.00) near 45.7% (err 0.07) | BeladiFer both 3.9% (err 0.16) near 40.9% (err 0.32) | SmallIN10 both 1.8% (err 0.32) near 41.8% (err 0.49) | Ti64BisQu both 2.6% (err 0.04) near 45.0% (err 0.19)
+ per confirmation window (S0): e_189_200_200 strict err of all B 0.94 tol err of all B 0.75 | ble_189_8_200 strict err of all B 0.77 tol err of all B 0.53

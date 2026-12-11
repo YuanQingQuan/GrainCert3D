@@ -1,0 +1,1133 @@
+{
+ "total_bytes": 45893363,
+ "entries": [
+  {
+   "name": "3D_Ferrite/Slice_00.ang",
+   "method": 8,
+   "csize": 675978,
+   "usize": 4503292,
+   "offset": 571,
+   "crc": 1462544082
+  },
+  {
+   "name": "3D_Ferrite/Slice_01.ang",
+   "method": 8,
+   "csize": 679593,
+   "usize": 4503292,
+   "offset": 676634,
+   "crc": 815214712
+  },
+  {
+   "name": "3D_Ferrite/Slice_02.ang",
+   "method": 8,
+   "csize": 679378,
+   "usize": 4503292,
+   "offset": 1356514,
+   "crc": 2709073365
+  },
+  {
+   "name": "3D_Ferrite/Slice_03.ang",
+   "method": 8,
+   "csize": 675098,
+   "usize": 4503292,
+   "offset": 2036179,
+   "crc": 3321169126
+  },
+  {
+   "name": "3D_Ferrite/Slice_04.ang",
+   "method": 8,
+   "csize": 674185,
+   "usize": 4503292,
+   "offset": 2711564,
+   "crc": 3858868573
+  },
+  {
+   "name": "3D_Ferrite/Slice_05.ang",
+   "method": 8,
+   "csize": 673174,
+   "usize": 4503292,
+   "offset": 3386036,
+   "crc": 1337400063
+  },
+  {
+   "name": "3D_Ferrite/Slice_06.ang",
+   "method": 8,
+   "csize": 673072,
+   "usize": 4503292,
+   "offset": 4059497,
+   "crc": 2576847903
+  },
+  {
+   "name": "3D_Ferrite/Slice_07.ang",
+   "method": 8,
+   "csize": 672578,
+   "usize": 4503292,
+   "offset": 4732856,
+   "crc": 1721624250
+  },
+  {
+   "name": "3D_Ferrite/Slice_08.ang",
+   "method": 8,
+   "csize": 672858,
+   "usize": 4503292,
+   "offset": 5405721,
+   "crc": 1603416660
+  },
+  {
+   "name": "3D_Ferrite/Slice_09.ang",
+   "method": 8,
+   "csize": 672585,
+   "usize": 4503292,
+   "offset": 6078866,
+   "crc": 1489778527
+  },
+  {
+   "name": "3D_Ferrite/Slice_10.ang",
+   "method": 8,
+   "csize": 674467,
+   "usize": 4503292,
+   "offset": 6751738,
+   "crc": 2762616265
+  },
+  {
+   "name": "3D_Ferrite/Slice_11.ang",
+   "method": 8,
+   "csize": 671874,
+   "usize": 4503292,
+   "offset": 7426492,
+   "crc": 2910420889
+  },
+  {
+   "name": "3D_Ferrite/Slice_12.ang",
+   "method": 8,
+   "csize": 672238,
+   "usize": 4503292,
+   "offset": 8098653,
+   "crc": 2546362321
+  },
+  {
+   "name": "3D_Ferrite/Slice_13.ang",
+   "method": 8,
+   "csize": 673290,
+   "usize": 4503292,
+   "offset": 8771178,
+   "crc": 992398745
+  },
+  {
+   "name": "3D_Ferrite/Slice_14.ang",
+   "method": 8,
+   "csize": 672830,
+   "usize": 4503292,
+   "offset": 9444755,
+   "crc": 3246256569
+  },
+  {
+   "name": "3D_Ferrite/Slice_15.ang",
+   "method": 8,
+   "csize": 672492,
+   "usize": 4503292,
+   "offset": 10117872,
+   "crc": 697978133
+  },
+  {
+   "name": "3D_Ferrite/Slice_16.ang",
+   "method": 8,
+   "csize": 672000,
+   "usize": 4503292,
+   "offset": 10790651,
+   "crc": 3937734097
+  },
+  {
+   "name": "3D_Ferrite/Slice_17.ang",
+   "method": 8,
+   "csize": 674618,
+   "usize": 4503292,
+   "offset": 11462938,
+   "crc": 62409083
+  },
+  {
+   "name": "3D_Ferrite/Slice_18.ang",
+   "method": 8,
+   "csize": 674807,
+   "usize": 4503292,
+   "offset": 12137843,
+   "crc": 1282253110
+  },
+  {
+   "name": "3D_Ferrite/Slice_19.ang",
+   "method": 8,
+   "csize": 676398,
+   "usize": 4503292,
+   "offset": 12812937,
+   "crc": 2817617658
+  },
+  {
+   "name": "3D_Ferrite/Slice_20.ang",
+   "method": 8,
+   "csize": 675276,
+   "usize": 4503292,
+   "offset": 13489622,
+   "crc": 4134527673
+  },
+  {
+   "name": "3D_Ferrite/Slice_21.ang",
+   "method": 8,
+   "csize": 676479,
+   "usize": 4503292,
+   "offset": 14165185,
+   "crc": 3011389584
+  },
+  {
+   "name": "3D_Ferrite/Slice_22.ang",
+   "method": 8,
+   "csize": 674895,
+   "usize": 4503292,
+   "offset": 14841951,
+   "crc": 168084144
+  },
+  {
+   "name": "3D_Ferrite/Slice_23.ang",
+   "method": 8,
+   "csize": 675763,
+   "usize": 4503292,
+   "offset": 15517133,
+   "crc": 1557184920
+  },
+  {
+   "name": "3D_Ferrite/Slice_24.ang",
+   "method": 8,
+   "csize": 675577,
+   "usize": 4503292,
+   "offset": 16193183,
+   "crc": 4162952901
+  },
+  {
+   "name": "3D_Ferrite/Slice_25.ang",
+   "method": 8,
+   "csize": 673722,
+   "usize": 4503292,
+   "offset": 16869047,
+   "crc": 1282232199
+  },
+  {
+   "name": "3D_Ferrite/Slice_26.ang",
+   "method": 8,
+   "csize": 673103,
+   "usize": 4503292,
+   "offset": 17543056,
+   "crc": 1653353219
+  },
+  {
+   "name": "3D_Ferrite/Slice_27.ang",
+   "method": 8,
+   "csize": 674789,
+   "usize": 4503292,
+   "offset": 18216446,
+   "crc": 2220579161
+  },
+  {
+   "name": "3D_Ferrite/Slice_28.ang",
+   "method": 8,
+   "csize": 674232,
+   "usize": 4503292,
+   "offset": 18891522,
+   "crc": 1244794594
+  },
+  {
+   "name": "3D_Ferrite/Slice_29.ang",
+   "method": 8,
+   "csize": 673407,
+   "usize": 4503292,
+   "offset": 19566041,
+   "crc": 3680088412
+  },
+  {
+   "name": "3D_Ferrite/Slice_30.ang",
+   "method": 8,
+   "csize": 672394,
+   "usize": 4503292,
+   "offset": 20239735,
+   "crc": 2545581410
+  },
+  {
+   "name": "3D_Ferrite/Slice_31.ang",
+   "method": 8,
+   "csize": 672877,
+   "usize": 4503292,
+   "offset": 20912416,
+   "crc": 2911781915
+  },
+  {
+   "name": "3D_Ferrite/Slice_32.ang",
+   "method": 8,
+   "csize": 673042,
+   "usize": 4503292,
+   "offset": 21585580,
+   "crc": 770429064
+  },
+  {
+   "name": "3D_Ferrite/Slice_33.ang",
+   "method": 8,
+   "csize": 674039,
+   "usize": 4503292,
+   "offset": 22258909,
+   "crc": 191252160
+  },
+  {
+   "name": "3D_Ferrite/Slice_34.ang",
+   "method": 8,
+   "csize": 672466,
+   "usize": 4503292,
+   "offset": 22933235,
+   "crc": 453366507
+  },
+  {
+   "name": "3D_Ferrite/Slice_35.ang",
+   "method": 8,
+   "csize": 672134,
+   "usize": 4503292,
+   "offset": 23605988,
+   "crc": 1157700263
+  },
+  {
+   "name": "3D_Ferrite/Slice_36.ang",
+   "method": 8,
+   "csize": 672475,
+   "usize": 4503292,
+   "offset": 24278409,
+   "crc": 157447006
+  },
+  {
+   "name": "3D_Ferrite/Slice_37.ang",
+   "method": 8,
+   "csize": 672571,
+   "usize": 4503292,
+   "offset": 24951172,
+   "crc": 1875694059
+  },
+  {
+   "name": "3D_Ferrite/Slice_38.ang",
+   "method": 8,
+   "csize": 672426,
+   "usize": 4503292,
+   "offset": 25624031,
+   "crc": 546774193
+  },
+  {
+   "name": "3D_Ferrite/Slice_39.ang",
+   "method": 8,
+   "csize": 672554,
+   "usize": 4503292,
+   "offset": 26296745,
+   "crc": 2969608562
+  },
+  {
+   "name": "3D_Ferrite/Slice_40.ang",
+   "method": 8,
+   "csize": 671495,
+   "usize": 4503292,
+   "offset": 26969587,
+   "crc": 666859105
+  },
+  {
+   "name": "3D_Ferrite/Slice_41.ang",
+   "method": 8,
+   "csize": 673173,
+   "usize": 4503292,
+   "offset": 27641370,
+   "crc": 67721154
+  },
+  {
+   "name": "3D_Ferrite/Slice_42.ang",
+   "method": 8,
+   "csize": 673372,
+   "usize": 4503292,
+   "offset": 28314831,
+   "crc": 2287799495
+  },
+  {
+   "name": "3D_Ferrite/Slice_43.ang",
+   "method": 8,
+   "csize": 672187,
+   "usize": 4503292,
+   "offset": 28988491,
+   "crc": 801503362
+  },
+  {
+   "name": "3D_Ferrite/Slice_44.ang",
+   "method": 8,
+   "csize": 673577,
+   "usize": 4503292,
+   "offset": 29660966,
+   "crc": 4112624138
+  },
+  {
+   "name": "3D_Ferrite/Slice_45.ang",
+   "method": 8,
+   "csize": 673794,
+   "usize": 4503292,
+   "offset": 30334830,
+   "crc": 3161557382
+  },
+  {
+   "name": "3D_Ferrite/Slice_46.ang",
+   "method": 8,
+   "csize": 673018,
+   "usize": 4503292,
+   "offset": 31008912,
+   "crc": 3037406537
+  },
+  {
+   "name": "3D_Ferrite/Slice_47.ang",
+   "method": 8,
+   "csize": 672750,
+   "usize": 4503292,
+   "offset": 31682218,
+   "crc": 2551108072
+  },
+  {
+   "name": "3D_Ferrite/Slice_48.ang",
+   "method": 8,
+   "csize": 673251,
+   "usize": 4503292,
+   "offset": 32355256,
+   "crc": 82908864
+  },
+  {
+   "name": "3D_Ferrite/Slice_49.ang",
+   "method": 8,
+   "csize": 673629,
+   "usize": 4503292,
+   "offset": 33028795,
+   "crc": 396515786
+  },
+  {
+   "name": "3D_Ferrite/Slice_50.ang",
+   "method": 8,
+   "csize": 672787,
+   "usize": 4503292,
+   "offset": 33702712,
+   "crc": 640095856
+  },
+  {
+   "name": "3D_Ferrite/Slice_51.ang",
+   "method": 8,
+   "csize": 673619,
+   "usize": 4503292,
+   "offset": 34375787,
+   "crc": 930273011
+  },
+  {
+   "name": "3D_Ferrite/Slice_52.ang",
+   "method": 8,
+   "csize": 672752,
+   "usize": 4503292,
+   "offset": 35049694,
+   "crc": 3476320212
+  },
+  {
+   "name": "3D_Ferrite/Slice_53.ang",
+   "method": 8,
+   "csize": 674625,
+   "usize": 4503292,
+   "offset": 35722734,
+   "crc": 3270461495
+  },
+  {
+   "name": "3D_Ferrite/Slice_54.ang",
+   "method": 8,
+   "csize": 673863,
+   "usize": 4503292,
+   "offset": 36397647,
+   "crc": 4217877627
+  },
+  {
+   "name": "3D_Ferrite/Slice_55.ang",
+   "method": 8,
+   "csize": 673236,
+   "usize": 4503292,
+   "offset": 37071798,
+   "crc": 3888344689
+  },
+  {
+   "name": "3D_Ferrite/Slice_56.ang",
+   "method": 8,
+   "csize": 673557,
+   "usize": 4503292,
+   "offset": 37745322,
+   "crc": 1102817402
+  },
+  {
+   "name": "3D_Ferrite/Slice_57.ang",
+   "method": 8,
+   "csize": 673777,
+   "usize": 4503292,
+   "offset": 38419167,
+   "crc": 3641629017
+  },
+  {
+   "name": "3D_Ferrite/Slice_58.ang",
+   "method": 8,
+   "csize": 675916,
+   "usize": 4503292,
+   "offset": 39093232,
+   "crc": 1821835080
+  },
+  {
+   "name": "3D_Ferrite/Slice_59.ang",
+   "method": 8,
+   "csize": 674105,
+   "usize": 4503292,
+   "offset": 39769436,
+   "crc": 4180201950
+  },
+  {
+   "name": "3D_Ferrite/Slice_60.ang",
+   "method": 8,
+   "csize": 675363,
+   "usize": 4503292,
+   "offset": 40443829,
+   "crc": 3637864538
+  },
+  {
+   "name": "3D_Ferrite/Slice_61.ang",
+   "method": 8,
+   "csize": 676854,
+   "usize": 4503292,
+   "offset": 41119480,
+   "crc": 4141188877
+  },
+  {
+   "name": "3D_Ferrite/Slice_62.ang",
+   "method": 8,
+   "csize": 675552,
+   "usize": 4503292,
+   "offset": 41796622,
+   "crc": 3367194004
+  },
+  {
+   "name": "3D_Ferrite/Slice_63.ang",
+   "method": 8,
+   "csize": 676792,
+   "usize": 4503292,
+   "offset": 42472462,
+   "crc": 4252417178
+  },
+  {
+   "name": "3D_Ferrite/Slice_64.ang",
+   "method": 8,
+   "csize": 677480,
+   "usize": 4503292,
+   "offset": 43149542,
+   "crc": 2197575751
+  },
+  {
+   "name": "3D_Ferrite/Slice_65.ang",
+   "method": 8,
+   "csize": 681963,
+   "usize": 4503292,
+   "offset": 43827310,
+   "crc": 2987705246
+  },
+  {
+   "name": "3D_Ferrite/Slice_66.ang",
+   "method": 8,
+   "csize": 683998,
+   "usize": 4503292,
+   "offset": 44509561,
+   "crc": 422855244
+  },
+  {
+   "name": "3D_Ferrite/Slice_67.ang",
+   "method": 8,
+   "csize": 686885,
+   "usize": 4503292,
+   "offset": 45193847,
+   "crc": 2771248553
+  },
+  {
+   "name": "3D_Ferrite/.DS_Store",
+   "method": 8,
+   "csize": 178,
+   "usize": 6148,
+   "offset": 57,
+   "crc": 1837629546
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_01.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 1356312,
+   "crc": 3578457995
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_02.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 2035977,
+   "crc": 2784930852
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_03.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 2711362,
+   "crc": 233457825
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_04.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 3385834,
+   "crc": 2103315214
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_05.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 4059295,
+   "crc": 3967995903
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_06.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 4732654,
+   "crc": 2463196289
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_07.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 5405519,
+   "crc": 447588493
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_08.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 6078664,
+   "crc": 1780083490
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_09.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 6751536,
+   "crc": 4224004051
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_10.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 7426290,
+   "crc": 2339466364
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_11.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 8098451,
+   "crc": 155537089
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_12.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 8770976,
+   "crc": 2045840750
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_13.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 9444553,
+   "crc": 3895314847
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_14.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 10117670,
+   "crc": 2524865249
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_15.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 10790449,
+   "crc": 503492333
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_16.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 11462736,
+   "crc": 4176420376
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_17.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 12137641,
+   "crc": 1765006057
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_18.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 12812735,
+   "crc": 428316998
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_19.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 13489420,
+   "crc": 2979233219
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_20.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 14164983,
+   "crc": 3240574572
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_21.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 14841749,
+   "crc": 1358690973
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_22.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 15516931,
+   "crc": 542095666
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_23.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 16192981,
+   "crc": 3596672576
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_24.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 16868845,
+   "crc": 3827726919
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_25.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 17542854,
+   "crc": 1979367094
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_26.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 18216244,
+   "crc": 4253446842
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_27.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 18891320,
+   "crc": 2777000738
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_28.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 19565839,
+   "crc": 878276563
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_29.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 20239533,
+   "crc": 2405806629
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_30.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 20912214,
+   "crc": 515471060
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_31.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 21585378,
+   "crc": 1626004906
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_32.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 22258707,
+   "crc": 3902149030
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_33.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 22933033,
+   "crc": 2552386057
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_34.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 23605786,
+   "crc": 450277259
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_35.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 24278207,
+   "crc": 1784867876
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_36.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 24950969,
+   "crc": 3084784166
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_37.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 25623828,
+   "crc": 3345633673
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_38.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 26296542,
+   "crc": 689258713
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_39.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 26969384,
+   "crc": 1503724406
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_40.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 27641167,
+   "crc": 3520974714
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_41.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 28314628,
+   "crc": 2945344516
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_42.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 28988288,
+   "crc": 1045602549
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_43.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 29660763,
+   "crc": 1323754330
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_44.ang",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 30334628,
+   "crc": 4124720812
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_45.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 31008709,
+   "crc": 2238610691
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_46.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 31682015,
+   "crc": 127565953
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_47.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 32355053,
+   "crc": 4283567906
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_48.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 33028592,
+   "crc": 507152508
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_49.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 33702509,
+   "crc": 3775487513
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_50.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 34375584,
+   "crc": 1769312789
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_51.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 35049491,
+   "crc": 857852093
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_52.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 35722531,
+   "crc": 713146432
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_53.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 36397444,
+   "crc": 3750405237
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_54.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 37071595,
+   "crc": 2625566240
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_55.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 37745119,
+   "crc": 335690284
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_56.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 38418964,
+   "crc": 1783730514
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_57.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 39093029,
+   "crc": 4220343715
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_58.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 39769233,
+   "crc": 2856347096
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_59.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 40443626,
+   "crc": 3017829669
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_60.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 41119277,
+   "crc": 1101058824
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_61.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 41796419,
+   "crc": 2317897041
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_62.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 42472259,
+   "crc": 469010848
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_63.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 43149339,
+   "crc": 3990613714
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_64.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 43827107,
+   "crc": 2641341821
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_65.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 44509358,
+   "crc": 213084556
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_66.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 45193644,
+   "crc": 2080844323
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._Slice_67.ang",
+   "method": 8,
+   "csize": 107,
+   "usize": 197,
+   "offset": 45880817,
+   "crc": 4264757406
+  },
+  {
+   "name": "__MACOSX/._3D_Ferrite",
+   "method": 8,
+   "csize": 106,
+   "usize": 197,
+   "offset": 45881020,
+   "crc": 874670293
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/._.DS_Store",
+   "method": 8,
+   "csize": 40,
+   "usize": 82,
+   "offset": 438,
+   "crc": 3096416732
+  },
+  {
+   "name": "3D_Ferrite/",
+   "method": 0,
+   "csize": 0,
+   "usize": 0,
+   "offset": 0,
+   "crc": 0
+  },
+  {
+   "name": "__MACOSX/",
+   "method": 0,
+   "csize": 0,
+   "usize": 0,
+   "offset": 317,
+   "crc": 0
+  },
+  {
+   "name": "__MACOSX/3D_Ferrite/",
+   "method": 0,
+   "csize": 0,
+   "usize": 0,
+   "offset": 372,
+   "crc": 0
+  }
+ ]
+}

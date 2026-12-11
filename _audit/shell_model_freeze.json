@@ -1,0 +1,39 @@
+{
+  "model_file": "data\\processed\\shell_dataset\\frozen_model.txt",
+  "model_sha256": "39a29409be11eef8d89ced608838ca8409f97d3749df95d97811e7d68f92bf1f",
+  "features": [
+    "cost1",
+    "margin12",
+    "rel_margin",
+    "rawdist1",
+    "depth_t",
+    "edge_dist",
+    "gap",
+    "n_candidates",
+    "support",
+    "miso12",
+    "persistent1",
+    "flow_mag"
+  ],
+  "temperature": 0.9900104373375852,
+  "alpha": 0.1,
+  "qhat_split_conformal": 0.4318604650659178,
+  "tau_crc": 0.5,
+  "dataset_sha256": {
+    "E309L_w0_0_0.npz": "1e28b28f7750f220ac6bfed15149452ff2aa4943f9b148d583b611a738102509",
+    "E309L_w0_0_64.npz": "0c6a3c74c74e812b8a80d8bddc2ee1b8696f03ebdfa044df8bcd843b1ae8506b",
+    "NIST_IN718_w0_0_0.npz": "4abf164c7087535841bca37ee553bb35ab959aa7c922c7e046b7371e0540c673",
+    "NIST_IN718_w0_0_64.npz": "c8c78ee9e1d075a0a8c5c34524a16c5708e3a5010ee73340fde14e927b0f408a",
+    "NIST_IN718_w0_64_0.npz": "dade824b4600b43c4dbec9d86a24e4c9d88f80a19dc7aa4455b637c95d53234c",
+    "NIST_IN718_w0_64_64.npz": "bef8e80a7755b17fab6f0554e4cd72ccc15e083db7ef4a7f91202c78932bde0f",
+    "NIST_IN718_w64_0_0.npz": "da5f9e93eb1073aa046f3583f84338a5e5906fe33c2e9fec6485feaea04ed684",
+    "NIST_IN718_w64_0_64.npz": "011fa1d79582d19a9c722b596ad984f42309f799cbf4b4a8d3ea18ad73d0b0fe",
+    "NIST_IN718_w64_64_0.npz": "ab3708ee99436205f0126651ac2149cda26e5bb1815d4100d0230e7afc3bd95c",
+    "NIST_IN718_w64_64_64.npz": "6ea2abbc8ae8169f53a3ba71c6b69877dbf1d2495bf72b95cb68c22ee1877e53",
+    "PureIron_w0_128_64.npz": "b31901f1a1c497ef13791438a541684b6db361072a3bc7d535c8cc2c502b1752",
+    "PureIron_w0_64_0.npz": "4b5176870ca134e2ede3249b2dd14c4a85cfd9e2cc84f4937f1f71bcf648da99",
+    "PureIron_w0_64_64.npz": "db7ecacc0287bdb8ec93173761960e811cf9cd045e635e05080f6fb18054a461"
+  },
+  "n_train_rows": 2397604,
+  "train_base_rate": 0.8722737431526184
+}

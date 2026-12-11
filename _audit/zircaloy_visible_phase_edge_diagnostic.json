@@ -1,0 +1,86 @@
+{
+  "source_doi": "10.5281/zenodo.3785085",
+  "registered": false,
+  "selection": "first, middle and late exposed slices in 4x block",
+  "compressed_member_bytes": 6563862,
+  "layers": [
+    {
+      "visible_layer": 189,
+      "source_crc32": 533506065,
+      "windows": [
+        {
+          "raw_origin_yx": [
+            8,
+            200
+          ],
+          "beta_pixels": 3582,
+          "alpha_pixels": 333,
+          "beta_alpha_edges": 110,
+          "beta_unknown_edges": 325
+        },
+        {
+          "raw_origin_yx": [
+            200,
+            200
+          ],
+          "beta_pixels": 3822,
+          "alpha_pixels": 210,
+          "beta_alpha_edges": 253,
+          "beta_unknown_edges": 196
+        }
+      ]
+    },
+    {
+      "visible_layer": 221,
+      "source_crc32": 643727718,
+      "windows": [
+        {
+          "raw_origin_yx": [
+            8,
+            200
+          ],
+          "beta_pixels": 2538,
+          "alpha_pixels": 1029,
+          "beta_alpha_edges": 127,
+          "beta_unknown_edges": 389
+        },
+        {
+          "raw_origin_yx": [
+            200,
+            200
+          ],
+          "beta_pixels": 3949,
+          "alpha_pixels": 13,
+          "beta_alpha_edges": 22,
+          "beta_unknown_edges": 285
+        }
+      ]
+    },
+    {
+      "visible_layer": 249,
+      "source_crc32": 3676943146,
+      "windows": [
+        {
+          "raw_origin_yx": [
+            8,
+            200
+          ],
+          "beta_pixels": 3256,
+          "alpha_pixels": 737,
+          "beta_alpha_edges": 158,
+          "beta_unknown_edges": 243
+        },
+        {
+          "raw_origin_yx": [
+            200,
+            200
+          ],
+          "beta_pixels": 1842,
+          "alpha_pixels": 2119,
+          "beta_alpha_edges": 72,
+          "beta_unknown_edges": 225
+        }
+      ]
+    }
+  ]
+}

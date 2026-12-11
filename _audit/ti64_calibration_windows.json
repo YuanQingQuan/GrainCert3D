@@ -1,0 +1,137 @@
+{
+  "x37": {
+    "dataset": "https://bisque2.ece.ucsb.edu/data_service/00-JLL6nPPamosxg8VQWdqrJ4",
+    "source": "https://bisque2.ece.ucsb.edu/blob_service/00-oiu4R8ixJjcEYe7k5dKvt3",
+    "origin_zyx": [
+      28,
+      156,
+      37
+    ],
+    "shape_zyx": [
+      64,
+      64,
+      64
+    ],
+    "disjoint_from_blind_window": true,
+    "blind_origin_zyx": [
+      28,
+      156,
+      127
+    ],
+    "indexed_fraction": 1.0,
+    "positive_ids": 168,
+    "indexed_phase_counts": {
+      "1": 255853,
+      "2": 6291
+    },
+    "processed_sha256": "6f07ff96bf7dd1bf18d6aa37d3028255e78028731f4e32353d9076157e2c20eb"
+  },
+  "y40": {
+    "dataset": "https://bisque2.ece.ucsb.edu/data_service/00-JLL6nPPamosxg8VQWdqrJ4",
+    "source": "https://bisque2.ece.ucsb.edu/blob_service/00-oiu4R8ixJjcEYe7k5dKvt3",
+    "origin_zyx": [
+      28,
+      40,
+      127
+    ],
+    "shape_zyx": [
+      64,
+      64,
+      64
+    ],
+    "disjoint_from_blind_window": true,
+    "blind_origin_zyx": [
+      28,
+      156,
+      127
+    ],
+    "indexed_fraction": 1.0,
+    "positive_ids": 158,
+    "indexed_phase_counts": {
+      "1": 255020,
+      "2": 7124
+    },
+    "processed_sha256": "ef12b8dfd938e0675fca2de3797c7ba426b48c6d8f8a42c5c6da46fbc53ffbf5"
+  },
+  "y285": {
+    "dataset": "https://bisque2.ece.ucsb.edu/data_service/00-JLL6nPPamosxg8VQWdqrJ4",
+    "source": "https://bisque2.ece.ucsb.edu/blob_service/00-oiu4R8ixJjcEYe7k5dKvt3",
+    "origin_zyx": [
+      28,
+      285,
+      127
+    ],
+    "shape_zyx": [
+      64,
+      64,
+      64
+    ],
+    "disjoint_from_blind_window": true,
+    "blind_origin_zyx": [
+      28,
+      156,
+      127
+    ],
+    "indexed_fraction": 1.0,
+    "positive_ids": 163,
+    "indexed_phase_counts": {
+      "1": 251809,
+      "2": 10335
+    },
+    "processed_sha256": "9bfc3cf4fe05fe5ad181c1d97e71185c23f20c659242335feb390f0ae75d9347"
+  },
+  "x237": {
+    "dataset": "https://bisque2.ece.ucsb.edu/data_service/00-JLL6nPPamosxg8VQWdqrJ4",
+    "source": "https://bisque2.ece.ucsb.edu/blob_service/00-oiu4R8ixJjcEYe7k5dKvt3",
+    "origin_zyx": [
+      28,
+      156,
+      237
+    ],
+    "shape_zyx": [
+      64,
+      64,
+      64
+    ],
+    "disjoint_from_blind_window": true,
+    "blind_origin_zyx": [
+      28,
+      156,
+      127
+    ],
+    "indexed_fraction": 1.0,
+    "positive_ids": 143,
+    "indexed_phase_counts": {
+      "1": 255107,
+      "2": 7037
+    },
+    "processed_sha256": "6fef5821d3c73345947994223b8a5b6813a526b678f776ee82786d57fe5d27e5"
+  },
+  "y285x37": {
+    "dataset": "https://bisque2.ece.ucsb.edu/data_service/00-JLL6nPPamosxg8VQWdqrJ4",
+    "source": "https://bisque2.ece.ucsb.edu/blob_service/00-oiu4R8ixJjcEYe7k5dKvt3",
+    "origin_zyx": [
+      28,
+      285,
+      37
+    ],
+    "shape_zyx": [
+      64,
+      64,
+      64
+    ],
+    "disjoint_from_blind_window": true,
+    "blind_origin_zyx": [
+      28,
+      156,
+      127
+    ],
+    "indexed_fraction": 1.0,
+    "positive_ids": 165,
+    "indexed_phase_counts": {
+      "1": 253332,
+      "2": 8812
+    },
+    "processed_sha256": "4635ea94a1384299a5413e0f9a68dd489ee5086d847d491dc4d020930db5f552"
+  }
+}

@@ -1,0 +1,290 @@
+{
+ "hcp/Ti64Cal_x237": {
+  "hex": {
+   "cand0": {
+    "n": 192512,
+    "strict": 24206,
+    "tol": 3537,
+    "chosen": 0,
+    "novel": 3732
+   },
+   "gated": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   },
+   "argmax": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   }
+  },
+  "cubic": {
+   "cand0": {
+    "n": 192512,
+    "strict": 27476,
+    "tol": 2835,
+    "chosen": 0,
+    "novel": 4273
+   },
+   "gated": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   },
+   "argmax": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   }
+  }
+ },
+ "hcp/Ti64Cal_x37": {
+  "hex": {
+   "cand0": {
+    "n": 192512,
+    "strict": 33548,
+    "tol": 12132,
+    "chosen": 0,
+    "novel": 12102
+   },
+   "gated": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   },
+   "argmax": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   }
+  },
+  "cubic": {
+   "cand0": {
+    "n": 192512,
+    "strict": 30490,
+    "tol": 4824,
+    "chosen": 0,
+    "novel": 4634
+   },
+   "gated": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   },
+   "argmax": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   }
+  }
+ },
+ "hcp/Ti64Cal_y285": {
+  "hex": {
+   "cand0": {
+    "n": 192512,
+    "strict": 43278,
+    "tol": 19780,
+    "chosen": 0,
+    "novel": 19476
+   },
+   "gated": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   },
+   "argmax": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   }
+  },
+  "cubic": {
+   "cand0": {
+    "n": 192512,
+    "strict": 33801,
+    "tol": 6590,
+    "chosen": 0,
+    "novel": 5639
+   },
+   "gated": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   },
+   "argmax": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   }
+  }
+ },
+ "hcp/Ti64Cal_y285x37": {
+  "hex": {
+   "cand0": {
+    "n": 192512,
+    "strict": 24509,
+    "tol": 3917,
+    "chosen": 0,
+    "novel": 3393
+   },
+   "gated": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   },
+   "argmax": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   }
+  },
+  "cubic": {
+   "cand0": {
+    "n": 192512,
+    "strict": 27042,
+    "tol": 3233,
+    "chosen": 0,
+    "novel": 4540
+   },
+   "gated": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   },
+   "argmax": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   }
+  }
+ },
+ "hcp/Ti64Cal_y40": {
+  "hex": {
+   "cand0": {
+    "n": 192512,
+    "strict": 41844,
+    "tol": 20306,
+    "chosen": 0,
+    "novel": 20836
+   },
+   "gated": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   },
+   "argmax": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   }
+  },
+  "cubic": {
+   "cand0": {
+    "n": 192512,
+    "strict": 33700,
+    "tol": 8768,
+    "chosen": 0,
+    "novel": 5046
+   },
+   "gated": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   },
+   "argmax": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   }
+  }
+ },
+ "blind/Ti64BisQue_w0_0_0": {
+  "hex": {
+   "cand0": {
+    "n": 192512,
+    "strict": 46246,
+    "tol": 24112,
+    "chosen": 0,
+    "novel": 20803
+   },
+   "gated": {
+    "n": 192512,
+    "strict": 46171,
+    "tol": 24166,
+    "chosen": 492,
+    "novel": 0
+   },
+   "argmax": {
+    "n": 192512,
+    "strict": 46321,
+    "tol": 24551,
+    "chosen": 6868,
+    "novel": 0
+   }
+  },
+  "cubic": {
+   "cand0": {
+    "n": 192512,
+    "strict": 35008,
+    "tol": 8956,
+    "chosen": 0,
+    "novel": 6155
+   },
+   "gated": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   },
+   "argmax": {
+    "n": 0,
+    "strict": 0,
+    "tol": 0,
+    "chosen": 0,
+    "novel": 0
+   }
+  }
+ }
+}

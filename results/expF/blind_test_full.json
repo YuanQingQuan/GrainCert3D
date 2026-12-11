@@ -1,0 +1,2208 @@
+{
+  "overall": {
+    "n_specimens": 6,
+    "auroc_mean": 0.8812420570639569,
+    "auroc_min": 0.7344485864550188,
+    "crc_coverage_mean": 0.9104360534130672,
+    "crc_singleton_mean": 0.957784726088415,
+    "split_coverage_mean": 0.915183037086145,
+    "split_singleton_mean": 0.947770276316381,
+    "sv_interval_coverage": 1.0,
+    "specimens_beating_bounded_ang": 6,
+    "specimens_beating_bounded_f1": 6,
+    "pair_crc_10": {
+      "total_spurious_pairs": 348311,
+      "spurious_flagged_vox_mean": 0.5440803989378648,
+      "spurious_flagged_vox_pooled": 0.5726462844986233,
+      "spurious_flagged_pair_crc_mean": 0.7606818277017869,
+      "spurious_flagged_pair_crc_pooled": 0.7880428697342318,
+      "certified_pair_frac_mean": 0.9059298558046699,
+      "certified_pair_err_gt5_mean": 0.04692529513538505,
+      "certified_pair_gerr_mean": 2.023948902885119,
+      "uncertified_pair_gerr_mean": 18.605355461438496,
+      "grad_interval_coverage_mean": 0.6401817094570905,
+      "grad_interval_width_mean": 15.317409058411917
+    },
+    "pair_crc_05": {
+      "total_spurious_pairs": 348311,
+      "spurious_flagged_vox_mean": 0.5440803989378648,
+      "spurious_flagged_vox_pooled": 0.5726462844986233,
+      "spurious_flagged_pair_crc_mean": 0.8550357925212486,
+      "spurious_flagged_pair_crc_pooled": 0.8735584003950493,
+      "certified_pair_frac_mean": 0.8754901733388825,
+      "certified_pair_err_gt5_mean": 0.039714431161543245,
+      "certified_pair_gerr_mean": 1.7445725227395694,
+      "uncertified_pair_gerr_mean": 16.320167620976765,
+      "grad_interval_coverage_mean": 0.6401817094570905,
+      "grad_interval_width_mean": 15.317409058411917
+    },
+    "beladi_12w_benchmark": {
+      "bounded_flow": {
+        "mean_angle_deg": 6.252936840057373,
+        "p90_deg": 28.457081993420918,
+        "strict_face_f1": 0.30780568112759826,
+        "c2_rmse": 0.007153356779424274,
+        "predicted_instances": 152.83333333333334,
+        "reference_instances": 175.66666666666666,
+        "matched_iou_gt_half": 64.66666666666667,
+        "instance_f1": 0.40161785197610517,
+        "predicted_hidden_contacts": 667.75,
+        "reference_hidden_contacts": 749.6666666666666,
+        "known_identity_contacts": 271.5833333333333,
+        "matched_contacts": 257.1666666666667,
+        "contact_f1": 0.3645376584076054,
+        "disconnected_extra_components": 0.0,
+        "interior_size_records": 55.5,
+        "interior_aspect_records": 55.5,
+        "reference_interior_size_records": 66.0,
+        "reference_interior_aspect_records": 66.0,
+        "log_volume_w1": 0.3226618123343203,
+        "log_aspect_w1": 0.05563619622954182
+      },
+      "symmshell3d": {
+        "mean_angle_deg": 6.152239282925923,
+        "p90_deg": 28.027294596036274,
+        "strict_face_f1": 0.3111438874633056,
+        "c2_rmse": 0.007197629844145208,
+        "predicted_instances": 150.66666666666666,
+        "reference_instances": 175.66666666666666,
+        "matched_iou_gt_half": 65.08333333333333,
+        "instance_f1": 0.40653736390986883,
+        "predicted_hidden_contacts": 659.75,
+        "reference_hidden_contacts": 749.6666666666666,
+        "known_identity_contacts": 274.3333333333333,
+        "matched_contacts": 259.5,
+        "contact_f1": 0.3702039046681989,
+        "disconnected_extra_components": 0.0,
+        "interior_size_records": 54.0,
+        "interior_aspect_records": 54.0,
+        "reference_interior_size_records": 66.0,
+        "reference_interior_aspect_records": 66.0,
+        "log_volume_w1": 0.3492425954348681,
+        "log_aspect_w1": 0.0540273925233108
+      }
+    }
+  },
+  "specimens": {
+    "BeladiFerrite": {
+      "pooled": {
+        "crystal": "cubic",
+        "n_windows": 12,
+        "acc_base": 0.8683904409408569,
+        "acc_symm": 0.8703691363334656,
+        "ang_base": 6.252936840057373,
+        "ang_symm": 6.152239282925923,
+        "strict_f1_base": 0.30780568112759826,
+        "strict_f1_symm": 0.3111438874633056,
+        "auroc": 0.8835747946432397,
+        "auroc_novel": 0.791027468165983,
+        "crc": {
+          "coverage": 0.902916874445922,
+          "singleton_frac": 0.9426360434674202,
+          "mean_set_size": 1.0860459347988696,
+          "certified_precision": 0.8970088973078468,
+          "shell_error_rate": 0.5673903364800519
+        },
+        "split": {
+          "coverage": 0.9094350828346631,
+          "singleton_frac": 0.92895810823914,
+          "mean_set_size": 1.10656283764129,
+          "certified_precision": 0.9025091483005573,
+          "shell_error_rate": 0.549900375951303
+        }
+      },
+      "per_window": {
+        "BeladiFerrite_w0_0_0": {
+          "auroc": 0.8814848853727143,
+          "brier": 0.07411417365074158,
+          "logloss": 0.25250595808029175,
+          "auroc_novel": 0.7359495685989277,
+          "acc_base": 0.8915755748748779,
+          "acc_symm": 0.8942195773124695,
+          "ang_base": 4.775185585021973,
+          "ang_symm": 4.662904739379883,
+          "strict_f1_base": 0.30182726436177204,
+          "strict_f1_symm": 0.30542983111423594,
+          "crc": {
+            "coverage": 0.9130599650930851,
+            "singleton_frac": 0.9648229720744681,
+            "mean_set_size": 1.0527655418882977,
+            "certified_precision": 0.9098901690535157,
+            "shell_error_rate": 0.5355877141169522
+          },
+          "split": {
+            "coverage": 0.9171168550531915,
+            "singleton_frac": 0.9561637716090425,
+            "mean_set_size": 1.0657543425864362,
+            "certified_precision": 0.9133169992339996,
+            "shell_error_rate": 0.5223367697594502
+          },
+          "runtime_s": 20.9
+        },
+        "BeladiFerrite_w0_0_64": {
+          "auroc": 0.913834502943834,
+          "brier": 0.05876755341887474,
+          "logloss": 0.18576601147651672,
+          "auroc_novel": 0.9069784767931525,
+          "acc_base": 0.9145975112915039,
+          "acc_symm": 0.9162182211875916,
+          "ang_base": 4.116543292999268,
+          "ang_symm": 4.027332305908203,
+          "strict_f1_base": 0.29054297015462066,
+          "strict_f1_symm": 0.2936947622698277,
+          "crc": {
+            "coverage": 0.9321081283244681,
+            "singleton_frac": 0.9674202127659575,
+            "mean_set_size": 1.0488696808510638,
+            "certified_precision": 0.929821735395189,
+            "shell_error_rate": 0.4877232142857143
+          },
+          "split": {
+            "coverage": 0.9358845162898937,
+            "singleton_frac": 0.9590155418882979,
+            "mean_set_size": 1.0614766871675532,
+            "certified_precision": 0.9331444789895029,
+            "shell_error_rate": 0.47984790874524713
+          },
+          "runtime_s": 16.5
+        },
+        "BeladiFerrite_w0_0_128": {
+          "auroc": 0.9241401761831294,
+          "brier": 0.05385296046733856,
+          "logloss": 0.16919495165348053,
+          "auroc_novel": 0.9218344440124251,
+          "acc_base": 0.917516827583313,
+          "acc_symm": 0.9201815724372864,
+          "ang_base": 4.2459516525268555,
+          "ang_symm": 4.10382080078125,
+          "strict_f1_base": 0.3104988830975428,
+          "strict_f1_symm": 0.3158768180608395,
+          "crc": {
+            "coverage": 0.9403933261303191,
+            "singleton_frac": 0.9606258311170213,
+            "mean_set_size": 1.059061253324468,
+            "certified_precision": 0.9379501654662254,
+            "shell_error_rate": 0.5133245382585752
+          },
+          "split": {
+            "coverage": 0.9441956865026596,
+            "singleton_frac": 0.9520081865026596,
+            "mean_set_size": 1.0719877202460106,
+            "certified_precision": 0.9413825277045719,
+            "shell_error_rate": 0.5003788288775841
+          },
+          "runtime_s": 12.5
+        },
+        "BeladiFerrite_w0_64_0": {
+          "auroc": 0.8818776105397318,
+          "brier": 0.08709845691919327,
+          "logloss": 0.27409520745277405,
+          "auroc_novel": 0.7980503466985434,
+          "acc_base": 0.8638007044792175,
+          "acc_symm": 0.8671926856040955,
+          "ang_base": 5.673079013824463,
+          "ang_symm": 5.570326805114746,
+          "strict_f1_base": 0.2874043710302563,
+          "strict_f1_symm": 0.29072651011848266,
+          "crc": {
+            "coverage": 0.896245428856383,
+            "singleton_frac": 0.9502160904255319,
+            "mean_set_size": 1.0746758643617023,
+            "certified_precision": 0.8908094988192076,
+            "shell_error_rate": 0.5835767946577629
+          },
+          "split": {
+            "coverage": 0.9023749168882979,
+            "singleton_frac": 0.937998670212766,
+            "mean_set_size": 1.0930019946808511,
+            "certified_precision": 0.8959219386850966,
+            "shell_error_rate": 0.5674430294906166
+          },
+          "runtime_s": 25.6
+        },
+        "BeladiFerrite_w0_64_64": {
+          "auroc": 0.9051367152509339,
+          "brier": 0.07134721428155899,
+          "logloss": 0.2231578230857849,
+          "auroc_novel": 0.9135141304436144,
+          "acc_base": 0.886791467666626,
+          "acc_symm": 0.8887549638748169,
+          "ang_base": 5.674278259277344,
+          "ang_symm": 5.598052501678467,
+          "strict_f1_base": 0.30486420583536533,
+          "strict_f1_symm": 0.30859758090879374,
+          "crc": {
+            "coverage": 0.9180570561835106,
+            "singleton_frac": 0.9502420628324468,
+            "mean_set_size": 1.0746369057513299,
+            "certified_precision": 0.9137662422854269,
+            "shell_error_rate": 0.5888923687232488
+          },
+          "split": {
+            "coverage": 0.9236463181515957,
+            "singleton_frac": 0.9380454205452128,
+            "mean_set_size": 1.0929318691821808,
+            "certified_precision": 0.9186034277487056,
+            "shell_error_rate": 0.5631759872558062
+          },
+          "runtime_s": 23.0
+        },
+        "BeladiFerrite_w0_64_128": {
+          "auroc": 0.8686406714147471,
+          "brier": 0.09248080104589462,
+          "logloss": 0.28981950879096985,
+          "auroc_novel": 0.7670507183983949,
+          "acc_base": 0.8582685589790344,
+          "acc_symm": 0.859826922416687,
+          "ang_base": 6.250093460083008,
+          "ang_symm": 6.155488967895508,
+          "strict_f1_base": 0.3044435854331664,
+          "strict_f1_symm": 0.30760354122716865,
+          "crc": {
+            "coverage": 0.8934404089095744,
+            "singleton_frac": 0.9401024351728723,
+            "mean_set_size": 1.0898463472406916,
+            "certified_precision": 0.8866510849205165,
+            "shell_error_rate": 0.5611828982742173
+          },
+          "split": {
+            "coverage": 0.8999750664893617,
+            "singleton_frac": 0.925786444481383,
+            "mean_set_size": 1.1113203332779253,
+            "certified_precision": 0.8919567961845981,
+            "shell_error_rate": 0.5409813116819486
+          },
+          "runtime_s": 26.6
+        },
+        "BeladiFerrite_w0_128_0": {
+          "auroc": 0.8720562953149604,
+          "brier": 0.09415788948535919,
+          "logloss": 0.2943013906478882,
+          "auroc_novel": 0.7932912613423021,
+          "acc_base": 0.8490431904792786,
+          "acc_symm": 0.851110577583313,
+          "ang_base": 6.876739025115967,
+          "ang_symm": 6.757486343383789,
+          "strict_f1_base": 0.3049331785281984,
+          "strict_f1_symm": 0.3089797977292085,
+          "crc": {
+            "coverage": 0.8922820395611702,
+            "singleton_frac": 0.9303887549867021,
+            "mean_set_size": 1.1044168675199468,
+            "certified_precision": 0.8842226328924522,
+            "shell_error_rate": 0.591448399373181
+          },
+          "split": {
+            "coverage": 0.9000010388962766,
+            "singleton_frac": 0.914311835106383,
+            "mean_set_size": 1.1285322473404253,
+            "certified_precision": 0.8906292609762749,
+            "shell_error_rate": 0.5705625606207565
+          },
+          "runtime_s": 24.6
+        },
+        "BeladiFerrite_w0_128_64": {
+          "auroc": 0.8710001363775466,
+          "brier": 0.09454743564128876,
+          "logloss": 0.29529958963394165,
+          "auroc_novel": 0.7546047710471168,
+          "acc_base": 0.850975513458252,
+          "acc_symm": 0.8530896902084351,
+          "ang_base": 7.24061918258667,
+          "ang_symm": 7.117514133453369,
+          "strict_f1_base": 0.3125756382036891,
+          "strict_f1_symm": 0.3166632723717975,
+          "crc": {
+            "coverage": 0.8894822140957447,
+            "singleton_frac": 0.9374272772606383,
+            "mean_set_size": 1.0938590841090425,
+            "certified_precision": 0.8821052164950739,
+            "shell_error_rate": 0.581603851901046
+          },
+          "split": {
+            "coverage": 0.8969986286569149,
+            "singleton_frac": 0.9220723902925532,
+            "mean_set_size": 1.1168914145611701,
+            "certified_precision": 0.8882936172609994,
+            "shell_error_rate": 0.5634582055725903
+          },
+          "runtime_s": 27.5
+        },
+        "BeladiFerrite_w0_128_128": {
+          "auroc": 0.889693796186148,
+          "brier": 0.08278605341911316,
+          "logloss": 0.2574361562728882,
+          "auroc_novel": 0.8543420396853025,
+          "acc_base": 0.8681900501251221,
+          "acc_symm": 0.8704860210418701,
+          "ang_base": 6.478241443634033,
+          "ang_symm": 6.365390300750732,
+          "strict_f1_base": 0.31849561719395014,
+          "strict_f1_symm": 0.32164211304937435,
+          "crc": {
+            "coverage": 0.9040890957446809,
+            "singleton_frac": 0.9410062749335106,
+            "mean_set_size": 1.088490587599734,
+            "certified_precision": 0.8980762330600867,
+            "shell_error_rate": 0.5696046491150832
+          },
+          "split": {
+            "coverage": 0.910878282912234,
+            "singleton_frac": 0.927007147606383,
+            "mean_set_size": 1.1094892785904253,
+            "certified_precision": 0.9038608091449064,
+            "shell_error_rate": 0.5533731853116994
+          },
+          "runtime_s": 39.2
+        },
+        "BeladiFerrite_w0_192_0": {
+          "auroc": 0.8733742332010358,
+          "brier": 0.09450329840183258,
+          "logloss": 0.29439547657966614,
+          "auroc_novel": 0.8225407360181258,
+          "acc_base": 0.8482587933540344,
+          "acc_symm": 0.8500353097915649,
+          "ang_base": 7.7367072105407715,
+          "ang_symm": 7.6580400466918945,
+          "strict_f1_base": 0.31441139337209395,
+          "strict_f1_symm": 0.31672726979545435,
+          "crc": {
+            "coverage": 0.891850897606383,
+            "singleton_frac": 0.927505817819149,
+            "mean_set_size": 1.1087412732712765,
+            "certified_precision": 0.8833979255807701,
+            "shell_error_rate": 0.5768128403554027
+          },
+          "split": {
+            "coverage": 0.9002192071143617,
+            "singleton_frac": 0.9105042802526596,
+            "mean_set_size": 1.1342435796210106,
+            "certified_precision": 0.89041150596464,
+            "shell_error_rate": 0.5607406117592432
+          },
+          "runtime_s": 41.7
+        },
+        "BeladiFerrite_w0_192_64": {
+          "auroc": 0.8619934536721408,
+          "brier": 0.10356760770082474,
+          "logloss": 0.3198522925376892,
+          "auroc_novel": 0.7655276447524454,
+          "acc_base": 0.8345193862915039,
+          "acc_symm": 0.835168719291687,
+          "ang_base": 7.936838150024414,
+          "ang_symm": 7.8648552894592285,
+          "strict_f1_base": 0.32166130228472267,
+          "strict_f1_symm": 0.3238218950710832,
+          "crc": {
+            "coverage": 0.8812074052526596,
+            "singleton_frac": 0.920176404587766,
+            "mean_set_size": 1.1197353931183511,
+            "certified_precision": 0.8709023681165147,
+            "shell_error_rate": 0.5767553849157285
+          },
+          "split": {
+            "coverage": 0.8903341090425532,
+            "singleton_frac": 0.9015178274601063,
+            "mean_set_size": 1.1477232588098405,
+            "certified_precision": 0.8783541627053407,
+            "shell_error_rate": 0.5601561263779735
+          },
+          "runtime_s": 42.7
+        },
+        "BeladiFerrite_w0_192_128": {
+          "auroc": 0.8592974783125501,
+          "brier": 0.1026715338230133,
+          "logloss": 0.31750693917274475,
+          "auroc_novel": 0.8190511186949077,
+          "acc_base": 0.8371478319168091,
+          "acc_symm": 0.8381451368331909,
+          "ang_base": 8.030965805053711,
+          "ang_symm": 7.945659160614014,
+          "strict_f1_base": 0.32200976403580145,
+          "strict_f1_symm": 0.32396325784340146,
+          "crc": {
+            "coverage": 0.8827865275930851,
+            "singleton_frac": 0.9216983876329787,
+            "mean_set_size": 1.117452418550532,
+            "certified_precision": 0.8728288190804675,
+            "shell_error_rate": 0.5701207376940427
+          },
+          "split": {
+            "coverage": 0.891596368018617,
+            "singleton_frac": 0.903065782912234,
+            "mean_set_size": 1.1454013256316489,
+            "certified_precision": 0.8799604258819334,
+            "shell_error_rate": 0.5514173945662076
+          },
+          "runtime_s": 23.2
+        }
+      }
+    },
+    "AA6014_IA_interior": {
+      "pooled": {
+        "crystal": "cubic",
+        "n_windows": 6,
+        "acc_base": 0.9707230925559998,
+        "acc_symm": 0.9714997410774231,
+        "ang_base": 1.4379070202509563,
+        "ang_symm": 1.4057263334592183,
+        "strict_f1_base": 0.6503544670794849,
+        "strict_f1_symm": 0.6562468720802476,
+        "auroc": 0.9705554704298477,
+        "auroc_novel": 0.9013349777245208,
+        "crc": {
+          "coverage": 0.9805290440081957,
+          "singleton_frac": 0.9844762972173091,
+          "mean_set_size": 1.0232855541740364,
+          "certified_precision": 0.9802220164702388,
+          "shell_error_rate": 0.5816458909131931
+        },
+        "split": {
+          "coverage": 0.9824816559550287,
+          "singleton_frac": 0.9797444967865085,
+          "mean_set_size": 1.0303832548202372,
+          "certified_precision": 0.9821194769631978,
+          "shell_error_rate": 0.5421691955215493
+        }
+      },
+      "per_window": {
+        "AA6014_IA_interior_w0_0_0": {
+          "auroc": 0.9751281853860816,
+          "brier": 0.018535679206252098,
+          "logloss": 0.06426481157541275,
+          "auroc_novel": 0.9265123608221151,
+          "acc_base": 0.9706040024757385,
+          "acc_symm": 0.9714382886886597,
+          "ang_base": 1.4600119590759277,
+          "ang_symm": 1.4219361543655396,
+          "strict_f1_base": 0.6487957731982342,
+          "strict_f1_symm": 0.6544788925752202,
+          "crc": {
+            "coverage": 0.9813244477095031,
+            "singleton_frac": 0.9841790418219027,
+            "mean_set_size": 1.0237314372671458,
+            "certified_precision": 0.981024232891685,
+            "shell_error_rate": 0.6248756218905472
+          },
+          "split": {
+            "coverage": 0.983433908799916,
+            "singleton_frac": 0.9792989452694548,
+            "mean_set_size": 1.0310515820958177,
+            "certified_precision": 0.9830837240455459,
+            "shell_error_rate": 0.5794676806083651
+          },
+          "runtime_s": 26.4
+        },
+        "AA6014_IA_interior_w0_0_64": {
+          "auroc": 0.9644871280795334,
+          "brier": 0.0234903022646904,
+          "logloss": 0.0807088240981102,
+          "auroc_novel": 0.9277142400315743,
+          "acc_base": 0.9660365581512451,
+          "acc_symm": 0.9668275117874146,
+          "ang_base": 1.7131373882293701,
+          "ang_symm": 1.6747114658355713,
+          "strict_f1_base": 0.6253549742571515,
+          "strict_f1_symm": 0.6310733419545539,
+          "crc": {
+            "coverage": 0.9777426243771257,
+            "singleton_frac": 0.9807429671227821,
+            "mean_set_size": 1.0288855493158269,
+            "certified_precision": 0.9773055975224874,
+            "shell_error_rate": 0.5668127053669222
+          },
+          "split": {
+            "coverage": 0.9798307363758602,
+            "singleton_frac": 0.9750533892272404,
+            "mean_set_size": 1.0374199161591395,
+            "certified_precision": 0.9793147084590674,
+            "shell_error_rate": 0.5212428662016487
+          },
+          "runtime_s": 10.7
+        },
+        "AA6014_IA_interior_w0_0_128": {
+          "auroc": 0.9753146789606707,
+          "brier": 0.01864435151219368,
+          "logloss": 0.06474075466394424,
+          "auroc_novel": 0.9348921765076093,
+          "acc_base": 0.9712757468223572,
+          "acc_symm": 0.9720908999443054,
+          "ang_base": 1.5305784940719604,
+          "ang_symm": 1.4954109191894531,
+          "strict_f1_base": 0.6503305219968087,
+          "strict_f1_symm": 0.6561908454398249,
+          "crc": {
+            "coverage": 0.9813518587663618,
+            "singleton_frac": 0.9844651412283792,
+            "mean_set_size": 1.0233022881574312,
+            "certified_precision": 0.9810575911196107,
+            "shell_error_rate": 0.5961408259986459
+          },
+          "split": {
+            "coverage": 0.9835027583051543,
+            "singleton_frac": 0.9797478872276535,
+            "mean_set_size": 1.0303781691585199,
+            "certified_precision": 0.9831617481293813,
+            "shell_error_rate": 0.5634900025967281
+          },
+          "runtime_s": 14.5
+        },
+        "AA6014_IA_interior_w0_0_192": {
+          "auroc": 0.9729718189993208,
+          "brier": 0.020513271912932396,
+          "logloss": 0.07053516805171967,
+          "auroc_novel": 0.9584853407941657,
+          "acc_base": 0.9683187007904053,
+          "acc_symm": 0.9692003130912781,
+          "ang_base": 1.5498310327529907,
+          "ang_symm": 1.5187994241714478,
+          "strict_f1_base": 0.632452695465905,
+          "strict_f1_symm": 0.6409809702492629,
+          "crc": {
+            "coverage": 0.9792762156659005,
+            "singleton_frac": 0.9827502965038781,
+            "mean_set_size": 1.0258745552441828,
+            "certified_precision": 0.9789124618859703,
+            "shell_error_rate": 0.5841192576817767
+          },
+          "split": {
+            "coverage": 0.9814855631474543,
+            "singleton_frac": 0.9774552095469001,
+            "mean_set_size": 1.0338171856796499,
+            "certified_precision": 0.981058531714074,
+            "shell_error_rate": 0.5449255121042831
+          },
+          "runtime_s": 15.2
+        },
+        "AA6014_IA_interior_w0_0_256": {
+          "auroc": 0.9790262906089844,
+          "brier": 0.015402997843921185,
+          "logloss": 0.05402623116970062,
+          "auroc_novel": 0.9820845686495012,
+          "acc_base": 0.976502537727356,
+          "acc_symm": 0.9776307344436646,
+          "ang_base": 1.2470811605453491,
+          "ang_symm": 1.2037324905395508,
+          "strict_f1_base": 0.6729082989194999,
+          "strict_f1_symm": 0.6795049701226247,
+          "crc": {
+            "coverage": 0.9853862541584896,
+            "singleton_frac": 0.9865826398144553,
+            "mean_set_size": 1.020126040278317,
+            "certified_precision": 0.9851875096400857,
+            "shell_error_rate": 0.5780211184982401
+          },
+          "split": {
+            "coverage": 0.9869237146725157,
+            "singleton_frac": 0.9826104295444289,
+            "mean_set_size": 1.0260843556833565,
+            "certified_precision": 0.9866922994766635,
+            "shell_error_rate": 0.5343995171997586
+          },
+          "runtime_s": 14.3
+        },
+        "AA6014_IA_interior_w0_0_320": {
+          "auroc": 0.9598025092719484,
+          "brier": 0.020459406077861786,
+          "logloss": 0.07089107483625412,
+          "auroc_novel": 0.9053532841310769,
+          "acc_base": 0.9715790748596191,
+          "acc_symm": 0.9717890024185181,
+          "ang_base": 1.1268020868301392,
+          "ang_symm": 1.1197675466537476,
+          "strict_f1_base": 0.67228453863931,
+          "strict_f1_symm": 0.6752522121399989,
+          "crc": {
+            "coverage": 0.9780808547259713,
+            "singleton_frac": 0.9881194769211393,
+            "mean_set_size": 1.017820784618291,
+            "certified_precision": 0.9778173127987254,
+            "shell_error_rate": 0.5295936395759717
+          },
+          "split": {
+            "coverage": 0.9797023572133247,
+            "singleton_frac": 0.9842782477277975,
+            "mean_set_size": 1.0235826284083038,
+            "certified_precision": 0.9793781455258893,
+            "shell_error_rate": 0.5033377837116155
+          },
+          "runtime_s": 14.1
+        }
+      }
+    },
+    "AA6014_NoIA": {
+      "pooled": {
+        "crystal": "cubic",
+        "n_windows": 3,
+        "acc_base": 0.9646518230438232,
+        "acc_symm": 0.9647367000579834,
+        "ang_base": 1.9891839027404785,
+        "ang_symm": 1.9750500917434692,
+        "strict_f1_base": 0.583961814462739,
+        "strict_f1_symm": 0.5863143107282272,
+        "auroc": 0.9448444628498728,
+        "auroc_novel": 0.832899496718855,
+        "crc": {
+          "coverage": 0.972257148891569,
+          "singleton_frac": 0.9857841327867009,
+          "mean_set_size": 1.0213238008199488,
+          "certified_precision": 0.9718570727751469,
+          "shell_error_rate": 0.5290197167453485
+        },
+        "split": {
+          "coverage": 0.9740494298454256,
+          "singleton_frac": 0.9813863332655636,
+          "mean_set_size": 1.0279205001016547,
+          "certified_precision": 0.9735572329928176,
+          "shell_error_rate": 0.5003181336161188
+        }
+      },
+      "per_window": {
+        "AA6014_NoIA_w0_0_0": {
+          "auroc": 0.941069490668583,
+          "brier": 0.025084378197789192,
+          "logloss": 0.08988809585571289,
+          "auroc_novel": 0.8242117994269442,
+          "acc_base": 0.9649790525436401,
+          "acc_symm": 0.9653186202049255,
+          "ang_base": 2.1439855098724365,
+          "ang_symm": 2.1214892864227295,
+          "strict_f1_base": 0.6361791367879854,
+          "strict_f1_symm": 0.6377360532438721,
+          "crc": {
+            "coverage": 0.9734782705494701,
+            "singleton_frac": 0.9857790097070086,
+            "mean_set_size": 1.021331485439487,
+            "certified_precision": 0.9730956642519578,
+            "shell_error_rate": 0.5737769080234834
+          },
+          "split": {
+            "coverage": 0.9753484281770416,
+            "singleton_frac": 0.9814487042479295,
+            "mean_set_size": 1.0278269436281058,
+            "certified_precision": 0.9748824653634358,
+            "shell_error_rate": 0.5406540654065407
+          },
+          "runtime_s": 14.7
+        },
+        "AA6014_NoIA_w0_0_64": {
+          "auroc": 0.9457746106629116,
+          "brier": 0.024935396388173103,
+          "logloss": 0.08724503219127655,
+          "auroc_novel": 0.7790037685462694,
+          "acc_base": 0.9659281969070435,
+          "acc_symm": 0.9661804437637329,
+          "ang_base": 2.166381597518921,
+          "ang_symm": 2.145439386367798,
+          "strict_f1_base": 0.5895648562868923,
+          "strict_f1_symm": 0.5930167017710404,
+          "crc": {
+            "coverage": 0.9742687383059715,
+            "singleton_frac": 0.9842046301021157,
+            "mean_set_size": 1.0236930548468264,
+            "certified_precision": 0.9738557806912992,
+            "shell_error_rate": 0.5120683252877831
+          },
+          "split": {
+            "coverage": 0.9762688204207798,
+            "singleton_frac": 0.9793070683253858,
+            "mean_set_size": 1.0310393975119212,
+            "certified_precision": 0.9757673763962507,
+            "shell_error_rate": 0.4875283446712018
+          },
+          "runtime_s": 13.2
+        },
+        "AA6014_NoIA_w0_0_128": {
+          "auroc": 0.9497784400900052,
+          "brier": 0.02808307483792305,
+          "logloss": 0.09352315217256546,
+          "auroc_novel": 0.8894638440225509,
+          "acc_base": 0.9628850817680359,
+          "acc_symm": 0.9624952077865601,
+          "ang_base": 1.6571846008300781,
+          "ang_symm": 1.6582216024398804,
+          "strict_f1_base": 0.5261414503133393,
+          "strict_f1_symm": 0.528190177169769,
+          "crc": {
+            "coverage": 0.9686629170394989,
+            "singleton_frac": 0.9875111849674038,
+            "mean_set_size": 1.0187332225488943,
+            "certified_precision": 0.9682666045331573,
+            "shell_error_rate": 0.4938587512794268
+          },
+          "split": {
+            "coverage": 0.9701393327368018,
+            "singleton_frac": 0.983580467851208,
+            "mean_set_size": 1.024629298223188,
+            "certified_precision": 0.9696408496923147,
+            "shell_error_rate": 0.46555079797586607
+          },
+          "runtime_s": 11.3
+        }
+      }
+    },
+    "SmallIN100": {
+      "pooled": {
+        "crystal": "cubic",
+        "n_windows": 1,
+        "acc_base": 0.8038632869720459,
+        "acc_symm": 0.8044347763061523,
+        "ang_base": 12.078335762023926,
+        "ang_symm": 12.020455360412598,
+        "strict_f1_base": 0.26947739660147485,
+        "strict_f1_symm": 0.27000744947573313,
+        "auroc": 0.8148336717098029,
+        "auroc_novel": 0.7384047086572534,
+        "crc": {
+          "coverage": 0.8473539833123785,
+          "singleton_frac": 0.9174606968069078,
+          "mean_set_size": 1.1238089547896384,
+          "certified_precision": 0.8336211924730026,
+          "shell_error_rate": 0.5199848933089948
+        },
+        "split": {
+          "coverage": 0.8557237710283773,
+          "singleton_frac": 0.9005600640073151,
+          "mean_set_size": 1.1491599039890272,
+          "certified_precision": 0.839792774809909,
+          "shell_error_rate": 0.515778474399164
+        }
+      },
+      "per_window": {
+        "SmallIN100_w0_0_0": {
+          "auroc": 0.8148336717098029,
+          "brier": 0.13276050984859467,
+          "logloss": 0.41894447803497314,
+          "auroc_novel": 0.7384047086572534,
+          "acc_base": 0.8038632869720459,
+          "acc_symm": 0.8044347763061523,
+          "ang_base": 12.078335762023926,
+          "ang_symm": 12.020455360412598,
+          "strict_f1_base": 0.26947739660147485,
+          "strict_f1_symm": 0.27000744947573313,
+          "crc": {
+            "coverage": 0.8473539833123785,
+            "singleton_frac": 0.9174606968069078,
+            "mean_set_size": 1.1238089547896384,
+            "certified_precision": 0.8336211924730026,
+            "shell_error_rate": 0.5199848933089948
+          },
+          "split": {
+            "coverage": 0.8557237710283773,
+            "singleton_frac": 0.9005600640073151,
+            "mean_set_size": 1.1491599039890272,
+            "certified_precision": 0.839792774809909,
+            "shell_error_rate": 0.515778474399164
+          },
+          "runtime_s": 26.8
+        }
+      }
+    },
+    "Al1050": {
+      "pooled": {
+        "crystal": "cubic",
+        "n_windows": 1,
+        "acc_base": 0.951104462146759,
+        "acc_symm": 0.9516499638557434,
+        "ang_base": 1.3549705743789673,
+        "ang_symm": 1.337645411491394,
+        "strict_f1_base": 0.46692360152892104,
+        "strict_f1_symm": 0.4689379393516241,
+        "auroc": 0.9391953562959582,
+        "auroc_novel": 0.8023327949566051,
+        "crc": {
+          "coverage": 0.9637075826527856,
+          "singleton_frac": 0.9799783887122582,
+          "mean_set_size": 1.0300324169316126,
+          "certified_precision": 0.9629661043904197,
+          "shell_error_rate": 0.6022314478463934
+        },
+        "split": {
+          "coverage": 0.9663674334517798,
+          "singleton_frac": 0.9743937410385887,
+          "mean_set_size": 1.038409388442117,
+          "certified_precision": 0.9654835975112362,
+          "shell_error_rate": 0.5747616149320349
+        }
+      },
+      "per_window": {
+        "Al1050_w0_0_0": {
+          "auroc": 0.9391953562959582,
+          "brier": 0.032394491136074066,
+          "logloss": 0.11209084838628769,
+          "auroc_novel": 0.8023327949566051,
+          "acc_base": 0.951104462146759,
+          "acc_symm": 0.9516499638557434,
+          "ang_base": 1.3549705743789673,
+          "ang_symm": 1.337645411491394,
+          "strict_f1_base": 0.46692360152892104,
+          "strict_f1_symm": 0.4689379393516241,
+          "crc": {
+            "coverage": 0.9637075826527856,
+            "singleton_frac": 0.9799783887122582,
+            "mean_set_size": 1.0300324169316126,
+            "certified_precision": 0.9629661043904197,
+            "shell_error_rate": 0.6022314478463934
+          },
+          "split": {
+            "coverage": 0.9663674334517798,
+            "singleton_frac": 0.9743937410385887,
+            "mean_set_size": 1.038409388442117,
+            "certified_precision": 0.9654835975112362,
+            "shell_error_rate": 0.5747616149320349
+          },
+          "runtime_s": 13.5
+        }
+      }
+    },
+    "Ti64BisQue": {
+      "pooled": {
+        "crystal": "hexagonal",
+        "n_windows": 1,
+        "acc_base": 0.7597759962081909,
+        "acc_symm": 0.7601655721664429,
+        "ang_base": 5.269749641418457,
+        "ang_symm": 5.230936527252197,
+        "strict_f1_base": 0.31274813330905116,
+        "strict_f1_symm": 0.31449774811735315,
+        "auroc": 0.7344485864550188,
+        "auroc_novel": 0.5862251057804682,
+        "crc": {
+          "coverage": 0.7958516871675532,
+          "singleton_frac": 0.9363727975398937,
+          "mean_set_size": 1.0954408036901595,
+          "certified_precision": 0.78197966304788,
+          "shell_error_rate": 0.5608621111927504
+        },
+        "split": {
+          "coverage": 0.8030408494015957,
+          "singleton_frac": 0.9215789145611702,
+          "mean_set_size": 1.1176316281582446,
+          "certified_precision": 0.7862807541639658,
+          "shell_error_rate": 0.5467311386368152
+        }
+      },
+      "per_window": {
+        "Ti64BisQue_w0_0_0": {
+          "auroc": 0.7344485864550188,
+          "brier": 0.175752654671669,
+          "logloss": 0.6330527663230896,
+          "auroc_novel": 0.5862251057804682,
+          "acc_base": 0.7597759962081909,
+          "acc_symm": 0.7601655721664429,
+          "ang_base": 5.269749641418457,
+          "ang_symm": 5.230936527252197,
+          "strict_f1_base": 0.31274813330905116,
+          "strict_f1_symm": 0.31449774811735315,
+          "crc": {
+            "coverage": 0.7958516871675532,
+            "singleton_frac": 0.9363727975398937,
+            "mean_set_size": 1.0954408036901595,
+            "certified_precision": 0.78197966304788,
+            "shell_error_rate": 0.5608621111927504
+          },
+          "split": {
+            "coverage": 0.8030408494015957,
+            "singleton_frac": 0.9215789145611702,
+            "mean_set_size": 1.1176316281582446,
+            "certified_precision": 0.7862807541639658,
+            "shell_error_rate": 0.5467311386368152
+          },
+          "runtime_s": 18.3
+        }
+      }
+    }
+  },
+  "beladi_rows": [
+    {
+      "window": "BeladiFerrite_w0_0_0",
+      "bounded_flow": {
+        "mean_angle_deg": 4.775185585021973,
+        "p90_deg": 9.87006950378418,
+        "strict_face_f1": 0.30182726436177204,
+        "c2_rmse": 0.013727845712058448,
+        "predicted_instances": 44,
+        "reference_instances": 57,
+        "matched_iou_gt_half": 20,
+        "instance_f1": 0.39603960396039606,
+        "predicted_hidden_contacts": 130,
+        "reference_hidden_contacts": 166,
+        "known_identity_contacts": 52,
+        "matched_contacts": 50,
+        "contact_f1": 0.33783783783783783,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 7,
+        "interior_aspect_records": 7,
+        "reference_interior_size_records": 16,
+        "reference_interior_aspect_records": 16,
+        "log_volume_w1": 0.4901093563398583,
+        "log_aspect_w1": 0.09097887494377321
+      },
+      "symmshell3d": {
+        "mean_angle_deg": 4.662904739379883,
+        "p90_deg": 9.786078453063965,
+        "strict_face_f1": 0.30542983111423594,
+        "c2_rmse": 0.014159870001826821,
+        "predicted_instances": 44,
+        "reference_instances": 57,
+        "matched_iou_gt_half": 20,
+        "instance_f1": 0.39603960396039606,
+        "predicted_hidden_contacts": 130,
+        "reference_hidden_contacts": 166,
+        "known_identity_contacts": 52,
+        "matched_contacts": 50,
+        "contact_f1": 0.33783783783783783,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 7,
+        "interior_aspect_records": 7,
+        "reference_interior_size_records": 16,
+        "reference_interior_aspect_records": 16,
+        "log_volume_w1": 0.5219734018144904,
+        "log_aspect_w1": 0.06230022776788964
+      }
+    },
+    {
+      "window": "BeladiFerrite_w0_0_64",
+      "bounded_flow": {
+        "mean_angle_deg": 4.116543292999268,
+        "p90_deg": 6.66367244720459,
+        "strict_face_f1": 0.29054297015462066,
+        "c2_rmse": 0.006464391552933092,
+        "predicted_instances": 59,
+        "reference_instances": 64,
+        "matched_iou_gt_half": 32,
+        "instance_f1": 0.5203252032520326,
+        "predicted_hidden_contacts": 198,
+        "reference_hidden_contacts": 211,
+        "known_identity_contacts": 99,
+        "matched_contacts": 96,
+        "contact_f1": 0.46943765281173594,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 20,
+        "interior_aspect_records": 20,
+        "reference_interior_size_records": 20,
+        "reference_interior_aspect_records": 20,
+        "log_volume_w1": 0.18786106883652295,
+        "log_aspect_w1": 0.09343493586412308
+      },
+      "symmshell3d": {
+        "mean_angle_deg": 4.027332305908203,
+        "p90_deg": 6.42952299118042,
+        "strict_face_f1": 0.2936947622698277,
+        "c2_rmse": 0.0063375502242682125,
+        "predicted_instances": 56,
+        "reference_instances": 64,
+        "matched_iou_gt_half": 32,
+        "instance_f1": 0.5333333333333333,
+        "predicted_hidden_contacts": 186,
+        "reference_hidden_contacts": 211,
+        "known_identity_contacts": 101,
+        "matched_contacts": 98,
+        "contact_f1": 0.49370277078085645,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 20,
+        "interior_aspect_records": 20,
+        "reference_interior_size_records": 20,
+        "reference_interior_aspect_records": 20,
+        "log_volume_w1": 0.18110375119595495,
+        "log_aspect_w1": 0.09677074276390239
+      }
+    },
+    {
+      "window": "BeladiFerrite_w0_0_128",
+      "bounded_flow": {
+        "mean_angle_deg": 4.2459516525268555,
+        "p90_deg": 6.42952299118042,
+        "strict_face_f1": 0.3104988830975428,
+        "c2_rmse": 0.005652942858680889,
+        "predicted_instances": 74,
+        "reference_instances": 70,
+        "matched_iou_gt_half": 27,
+        "instance_f1": 0.375,
+        "predicted_hidden_contacts": 262,
+        "reference_hidden_contacts": 249,
+        "known_identity_contacts": 77,
+        "matched_contacts": 75,
+        "contact_f1": 0.29354207436399216,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 20,
+        "interior_aspect_records": 20,
+        "reference_interior_size_records": 18,
+        "reference_interior_aspect_records": 18,
+        "log_volume_w1": 0.3221897303069888,
+        "log_aspect_w1": 0.05940129622623317
+      },
+      "symmshell3d": {
+        "mean_angle_deg": 4.10382080078125,
+        "p90_deg": 6.145764350891113,
+        "strict_face_f1": 0.3158768180608395,
+        "c2_rmse": 0.004550858689556037,
+        "predicted_instances": 74,
+        "reference_instances": 70,
+        "matched_iou_gt_half": 27,
+        "instance_f1": 0.375,
+        "predicted_hidden_contacts": 260,
+        "reference_hidden_contacts": 249,
+        "known_identity_contacts": 77,
+        "matched_contacts": 75,
+        "contact_f1": 0.29469548133595286,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 18,
+        "interior_aspect_records": 18,
+        "reference_interior_size_records": 18,
+        "reference_interior_aspect_records": 18,
+        "log_volume_w1": 0.34865599922999263,
+        "log_aspect_w1": 0.05729716273546302
+      }
+    },
+    {
+      "window": "BeladiFerrite_w0_64_0",
+      "bounded_flow": {
+        "mean_angle_deg": 5.673079013824463,
+        "p90_deg": 24.96675682067871,
+        "strict_face_f1": 0.2874043710302563,
+        "c2_rmse": 0.007334448680877377,
+        "predicted_instances": 104,
+        "reference_instances": 147,
+        "matched_iou_gt_half": 44,
+        "instance_f1": 0.350597609561753,
+        "predicted_hidden_contacts": 454,
+        "reference_hidden_contacts": 572,
+        "known_identity_contacts": 174,
+        "matched_contacts": 161,
+        "contact_f1": 0.3138401559454191,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 38,
+        "interior_aspect_records": 38,
+        "reference_interior_size_records": 59,
+        "reference_interior_aspect_records": 59,
+        "log_volume_w1": 0.5277533411484572,
+        "log_aspect_w1": 0.057691617892350125
+      },
+      "symmshell3d": {
+        "mean_angle_deg": 5.570326805114746,
+        "p90_deg": 24.808629989624023,
+        "strict_face_f1": 0.29072651011848266,
+        "c2_rmse": 0.007875231833721665,
+        "predicted_instances": 102,
+        "reference_instances": 147,
+        "matched_iou_gt_half": 44,
+        "instance_f1": 0.3534136546184739,
+        "predicted_hidden_contacts": 448,
+        "reference_hidden_contacts": 572,
+        "known_identity_contacts": 174,
+        "matched_contacts": 161,
+        "contact_f1": 0.3156862745098039,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 36,
+        "interior_aspect_records": 36,
+        "reference_interior_size_records": 59,
+        "reference_interior_aspect_records": 59,
+        "log_volume_w1": 0.6210622263906301,
+        "log_aspect_w1": 0.05462050423349015
+      }
+    },
+    {
+      "window": "BeladiFerrite_w0_64_64",
+      "bounded_flow": {
+        "mean_angle_deg": 5.674278259277344,
+        "p90_deg": 27.65107536315918,
+        "strict_face_f1": 0.30486420583536533,
+        "c2_rmse": 0.006186985936646213,
+        "predicted_instances": 116,
+        "reference_instances": 123,
+        "matched_iou_gt_half": 49,
+        "instance_f1": 0.4100418410041841,
+        "predicted_hidden_contacts": 456,
+        "reference_hidden_contacts": 522,
+        "known_identity_contacts": 178,
+        "matched_contacts": 177,
+        "contact_f1": 0.3619631901840491,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 40,
+        "interior_aspect_records": 40,
+        "reference_interior_size_records": 44,
+        "reference_interior_aspect_records": 44,
+        "log_volume_w1": 0.2922684947308257,
+        "log_aspect_w1": 0.06605810006829159
+      },
+      "symmshell3d": {
+        "mean_angle_deg": 5.598052501678467,
+        "p90_deg": 26.957944869995117,
+        "strict_face_f1": 0.30859758090879374,
+        "c2_rmse": 0.005834231389790668,
+        "predicted_instances": 114,
+        "reference_instances": 123,
+        "matched_iou_gt_half": 49,
+        "instance_f1": 0.41350210970464135,
+        "predicted_hidden_contacts": 453,
+        "reference_hidden_contacts": 522,
+        "known_identity_contacts": 178,
+        "matched_contacts": 177,
+        "contact_f1": 0.3630769230769231,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 38,
+        "interior_aspect_records": 38,
+        "reference_interior_size_records": 44,
+        "reference_interior_aspect_records": 44,
+        "log_volume_w1": 0.3510140676140131,
+        "log_aspect_w1": 0.0712423147998345
+      }
+    },
+    {
+      "window": "BeladiFerrite_w0_64_128",
+      "bounded_flow": {
+        "mean_angle_deg": 6.250093460083008,
+        "p90_deg": 29.50651741027832,
+        "strict_face_f1": 0.3044435854331664,
+        "c2_rmse": 0.014851636411571103,
+        "predicted_instances": 164,
+        "reference_instances": 194,
+        "matched_iou_gt_half": 71,
+        "instance_f1": 0.39664804469273746,
+        "predicted_hidden_contacts": 741,
+        "reference_hidden_contacts": 859,
+        "known_identity_contacts": 296,
+        "matched_contacts": 280,
+        "contact_f1": 0.35,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 64,
+        "interior_aspect_records": 64,
+        "reference_interior_size_records": 77,
+        "reference_interior_aspect_records": 77,
+        "log_volume_w1": 0.2855731082661753,
+        "log_aspect_w1": 0.029936562562516065
+      },
+      "symmshell3d": {
+        "mean_angle_deg": 6.155488967895508,
+        "p90_deg": 28.928632736206055,
+        "strict_face_f1": 0.30760354122716865,
+        "c2_rmse": 0.013947671455812088,
+        "predicted_instances": 161,
+        "reference_instances": 194,
+        "matched_iou_gt_half": 71,
+        "instance_f1": 0.4,
+        "predicted_hidden_contacts": 728,
+        "reference_hidden_contacts": 859,
+        "known_identity_contacts": 297,
+        "matched_contacts": 281,
+        "contact_f1": 0.354127284183995,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 61,
+        "interior_aspect_records": 61,
+        "reference_interior_size_records": 77,
+        "reference_interior_aspect_records": 77,
+        "log_volume_w1": 0.35818059956593173,
+        "log_aspect_w1": 0.03154684675015806
+      }
+    },
+    {
+      "window": "BeladiFerrite_w0_128_0",
+      "bounded_flow": {
+        "mean_angle_deg": 6.876739025115967,
+        "p90_deg": 37.5625,
+        "strict_face_f1": 0.3049331785281984,
+        "c2_rmse": 0.003773416156631001,
+        "predicted_instances": 196,
+        "reference_instances": 222,
+        "matched_iou_gt_half": 66,
+        "instance_f1": 0.3157894736842105,
+        "predicted_hidden_contacts": 891,
+        "reference_hidden_contacts": 1023,
+        "known_identity_contacts": 274,
+        "matched_contacts": 257,
+        "contact_f1": 0.26854754440961337,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 76,
+        "interior_aspect_records": 76,
+        "reference_interior_size_records": 105,
+        "reference_interior_aspect_records": 105,
+        "log_volume_w1": 0.4574446027417559,
+        "log_aspect_w1": 0.05563217155650142
+      },
+      "symmshell3d": {
+        "mean_angle_deg": 6.757486343383789,
+        "p90_deg": 36.22307205200195,
+        "strict_face_f1": 0.3089797977292085,
+        "c2_rmse": 0.004413844550041156,
+        "predicted_instances": 191,
+        "reference_instances": 222,
+        "matched_iou_gt_half": 68,
+        "instance_f1": 0.32929782082324455,
+        "predicted_hidden_contacts": 875,
+        "reference_hidden_contacts": 1023,
+        "known_identity_contacts": 284,
+        "matched_contacts": 267,
+        "contact_f1": 0.2813487881981033,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 75,
+        "interior_aspect_records": 75,
+        "reference_interior_size_records": 105,
+        "reference_interior_aspect_records": 105,
+        "log_volume_w1": 0.4644699743522577,
+        "log_aspect_w1": 0.0500185455865802
+      }
+    },
+    {
+      "window": "BeladiFerrite_w0_128_64",
+      "bounded_flow": {
+        "mean_angle_deg": 7.24061918258667,
+        "p90_deg": 39.61226272583008,
+        "strict_face_f1": 0.3125756382036891,
+        "c2_rmse": 0.004264339161523479,
+        "predicted_instances": 172,
+        "reference_instances": 196,
+        "matched_iou_gt_half": 91,
+        "instance_f1": 0.4945652173913043,
+        "predicted_hidden_contacts": 807,
+        "reference_hidden_contacts": 907,
+        "known_identity_contacts": 443,
+        "matched_contacts": 418,
+        "contact_f1": 0.48774795799299886,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 63,
+        "interior_aspect_records": 63,
+        "reference_interior_size_records": 69,
+        "reference_interior_aspect_records": 69,
+        "log_volume_w1": 0.20626006417252288,
+        "log_aspect_w1": 0.04145815948011934
+      },
+      "symmshell3d": {
+        "mean_angle_deg": 7.117514133453369,
+        "p90_deg": 39.296295166015625,
+        "strict_face_f1": 0.3166632723717975,
+        "c2_rmse": 0.004631077142519101,
+        "predicted_instances": 170,
+        "reference_instances": 196,
+        "matched_iou_gt_half": 92,
+        "instance_f1": 0.5027322404371585,
+        "predicted_hidden_contacts": 800,
+        "reference_hidden_contacts": 907,
+        "known_identity_contacts": 449,
+        "matched_contacts": 422,
+        "contact_f1": 0.4944346807264206,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 61,
+        "interior_aspect_records": 61,
+        "reference_interior_size_records": 69,
+        "reference_interior_aspect_records": 69,
+        "log_volume_w1": 0.22346675296224247,
+        "log_aspect_w1": 0.05329630272099662
+      }
+    },
+    {
+      "window": "BeladiFerrite_w0_128_128",
+      "bounded_flow": {
+        "mean_angle_deg": 6.478241443634033,
+        "p90_deg": 35.13670349121094,
+        "strict_face_f1": 0.31849561719395014,
+        "c2_rmse": 0.0067155138606478535,
+        "predicted_instances": 170,
+        "reference_instances": 192,
+        "matched_iou_gt_half": 76,
+        "instance_f1": 0.4198895027624309,
+        "predicted_hidden_contacts": 734,
+        "reference_hidden_contacts": 788,
+        "known_identity_contacts": 338,
+        "matched_contacts": 318,
+        "contact_f1": 0.4178712220762155,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 63,
+        "interior_aspect_records": 63,
+        "reference_interior_size_records": 66,
+        "reference_interior_aspect_records": 66,
+        "log_volume_w1": 0.11477598512134693,
+        "log_aspect_w1": 0.044741707969629646
+      },
+      "symmshell3d": {
+        "mean_angle_deg": 6.365390300750732,
+        "p90_deg": 34.90476989746094,
+        "strict_face_f1": 0.32164211304937435,
+        "c2_rmse": 0.007066839724740102,
+        "predicted_instances": 169,
+        "reference_instances": 192,
+        "matched_iou_gt_half": 76,
+        "instance_f1": 0.42105263157894735,
+        "predicted_hidden_contacts": 730,
+        "reference_hidden_contacts": 788,
+        "known_identity_contacts": 336,
+        "matched_contacts": 318,
+        "contact_f1": 0.4189723320158103,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 62,
+        "interior_aspect_records": 62,
+        "reference_interior_size_records": 66,
+        "reference_interior_aspect_records": 66,
+        "log_volume_w1": 0.11197983706102398,
+        "log_aspect_w1": 0.04128188210929806
+      }
+    },
+    {
+      "window": "BeladiFerrite_w0_192_0",
+      "bounded_flow": {
+        "mean_angle_deg": 7.7367072105407715,
+        "p90_deg": 41.379234313964844,
+        "strict_face_f1": 0.31441139337209395,
+        "c2_rmse": 0.0031283695190999277,
+        "predicted_instances": 220,
+        "reference_instances": 259,
+        "matched_iou_gt_half": 89,
+        "instance_f1": 0.37160751565762007,
+        "predicted_hidden_contacts": 963,
+        "reference_hidden_contacts": 1076,
+        "known_identity_contacts": 400,
+        "matched_contacts": 376,
+        "contact_f1": 0.3688082393330064,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 81,
+        "interior_aspect_records": 81,
+        "reference_interior_size_records": 88,
+        "reference_interior_aspect_records": 88,
+        "log_volume_w1": 0.3244565976512341,
+        "log_aspect_w1": 0.0369344944802561
+      },
+      "symmshell3d": {
+        "mean_angle_deg": 7.6580400466918945,
+        "p90_deg": 40.80248260498047,
+        "strict_face_f1": 0.31672726979545435,
+        "c2_rmse": 0.003233918572841058,
+        "predicted_instances": 218,
+        "reference_instances": 259,
+        "matched_iou_gt_half": 89,
+        "instance_f1": 0.3731656184486373,
+        "predicted_hidden_contacts": 955,
+        "reference_hidden_contacts": 1076,
+        "known_identity_contacts": 400,
+        "matched_contacts": 376,
+        "contact_f1": 0.3702609551944855,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 79,
+        "interior_aspect_records": 79,
+        "reference_interior_size_records": 88,
+        "reference_interior_aspect_records": 88,
+        "log_volume_w1": 0.32784237783839865,
+        "log_aspect_w1": 0.04136045933399621
+      }
+    },
+    {
+      "window": "BeladiFerrite_w0_192_64",
+      "bounded_flow": {
+        "mean_angle_deg": 7.936838150024414,
+        "p90_deg": 40.380393981933594,
+        "strict_face_f1": 0.32166130228472267,
+        "c2_rmse": 0.006145462590523877,
+        "predicted_instances": 270,
+        "reference_instances": 303,
+        "matched_iou_gt_half": 107,
+        "instance_f1": 0.37347294938917974,
+        "predicted_hidden_contacts": 1275,
+        "reference_hidden_contacts": 1414,
+        "known_identity_contacts": 481,
+        "matched_contacts": 452,
+        "contact_f1": 0.33618445518780216,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 107,
+        "interior_aspect_records": 107,
+        "reference_interior_size_records": 131,
+        "reference_interior_aspect_records": 131,
+        "log_volume_w1": 0.3227723491947353,
+        "log_aspect_w1": 0.03525192958930887
+      },
+      "symmshell3d": {
+        "mean_angle_deg": 7.8648552894592285,
+        "p90_deg": 40.04030227661133,
+        "strict_face_f1": 0.3238218950710832,
+        "c2_rmse": 0.006435040772326232,
+        "predicted_instances": 268,
+        "reference_instances": 303,
+        "matched_iou_gt_half": 107,
+        "instance_f1": 0.37478108581436076,
+        "predicted_hidden_contacts": 1270,
+        "reference_hidden_contacts": 1414,
+        "known_identity_contacts": 483,
+        "matched_contacts": 452,
+        "contact_f1": 0.33681073025335323,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 106,
+        "interior_aspect_records": 106,
+        "reference_interior_size_records": 131,
+        "reference_interior_aspect_records": 131,
+        "log_volume_w1": 0.33368469611841445,
+        "log_aspect_w1": 0.02953275637061444
+      }
+    },
+    {
+      "window": "BeladiFerrite_w0_192_128",
+      "bounded_flow": {
+        "mean_angle_deg": 8.030965805053711,
+        "p90_deg": 42.32627487182617,
+        "strict_face_f1": 0.32200976403580145,
+        "c2_rmse": 0.007594928911898012,
+        "predicted_instances": 245,
+        "reference_instances": 281,
+        "matched_iou_gt_half": 104,
+        "instance_f1": 0.39543726235741444,
+        "predicted_hidden_contacts": 1102,
+        "reference_hidden_contacts": 1209,
+        "known_identity_contacts": 447,
+        "matched_contacts": 426,
+        "contact_f1": 0.3686715707485937,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 87,
+        "interior_aspect_records": 87,
+        "reference_interior_size_records": 99,
+        "reference_interior_aspect_records": 99,
+        "log_volume_w1": 0.3404770495014202,
+        "log_aspect_w1": 0.05611450412139913
+      },
+      "symmshell3d": {
+        "mean_angle_deg": 7.945659160614014,
+        "p90_deg": 42.0040397644043,
+        "strict_face_f1": 0.32396325784340146,
+        "c2_rmse": 0.007885423772299355,
+        "predicted_instances": 241,
+        "reference_instances": 281,
+        "matched_iou_gt_half": 106,
+        "instance_f1": 0.4061302681992337,
+        "predicted_hidden_contacts": 1082,
+        "reference_hidden_contacts": 1209,
+        "known_identity_contacts": 461,
+        "matched_contacts": 437,
+        "contact_f1": 0.381492797904845,
+        "disconnected_extra_components": 0,
+        "interior_size_records": 85,
+        "interior_aspect_records": 85,
+        "reference_interior_size_records": 99,
+        "reference_interior_aspect_records": 99,
+        "log_volume_w1": 0.34747746107506655,
+        "log_aspect_w1": 0.059060965107506275
+      }
+    }
+  ],
+  "pair_crc_10_per_window": {
+    "BeladiFerrite_w0_0_0": {
+      "n_spurious": 12741,
+      "spurious_flagged_vox": 0.5215446197315752,
+      "spurious_flagged_pair_crc": 0.7399733144965074,
+      "certified_pair_frac": 0.9221731467409658,
+      "certified_boundary_pair_frac": 0.2828401733640109,
+      "certified_pair_err_gt5": 0.04623030462560549,
+      "certified_pair_gerr_mean": 1.937464714050293,
+      "uncertified_pair_gerr_mean": 19.432222366333008,
+      "grad_interval_coverage": 0.9720085064167511,
+      "grad_interval_width": 15.199483871459961
+    },
+    "BeladiFerrite_w0_0_64": {
+      "n_spurious": 12672,
+      "spurious_flagged_vox": 0.49613320707070707,
+      "spurious_flagged_pair_crc": 0.7230902777777778,
+      "certified_pair_frac": 0.929450037993921,
+      "certified_boundary_pair_frac": 0.2917028670721112,
+      "certified_pair_err_gt5": 0.04591093738024067,
+      "certified_pair_gerr_mean": 1.807857632637024,
+      "uncertified_pair_gerr_mean": 18.286544799804688,
+      "grad_interval_coverage": 0.9745968422830125,
+      "grad_interval_width": 13.058491706848145
+    },
+    "BeladiFerrite_w0_0_128": {
+      "n_spurious": 10906,
+      "spurious_flagged_vox": 0.5849990830735375,
+      "spurious_flagged_pair_crc": 0.7857142857142857,
+      "certified_pair_frac": 0.9246005361364404,
+      "certified_boundary_pair_frac": 0.235622235045201,
+      "certified_pair_err_gt5": 0.03561328763722388,
+      "certified_pair_gerr_mean": 1.363847255706787,
+      "uncertified_pair_gerr_mean": 17.258028030395508,
+      "grad_interval_coverage": 0.9784278959810875,
+      "grad_interval_width": 12.773516654968262
+    },
+    "BeladiFerrite_w0_64_0": {
+      "n_spurious": 19474,
+      "spurious_flagged_vox": 0.5429803841018794,
+      "spurious_flagged_pair_crc": 0.756906644757112,
+      "certified_pair_frac": 0.887155416244512,
+      "certified_boundary_pair_frac": 0.2633623081191049,
+      "certified_pair_err_gt5": 0.06639622411439482,
+      "certified_pair_gerr_mean": 2.4283454418182373,
+      "uncertified_pair_gerr_mean": 17.463544845581055,
+      "grad_interval_coverage": 0.9653833164471463,
+      "grad_interval_width": 17.8005313873291
+    },
+    "BeladiFerrite_w0_64_64": {
+      "n_spurious": 18231,
+      "spurious_flagged_vox": 0.5576216334814327,
+      "spurious_flagged_pair_crc": 0.7718172343809994,
+      "certified_pair_frac": 0.887704217325228,
+      "certified_boundary_pair_frac": 0.24862732967287912,
+      "certified_pair_err_gt5": 0.061073512321405746,
+      "certified_pair_gerr_mean": 2.517031669616699,
+      "uncertified_pair_gerr_mean": 18.839237213134766,
+      "grad_interval_coverage": 0.966765873015873,
+      "grad_interval_width": 18.264741897583008
+    },
+    "BeladiFerrite_w0_64_128": {
+      "n_spurious": 20170,
+      "spurious_flagged_vox": 0.588795240456123,
+      "spurious_flagged_pair_crc": 0.8095190877540902,
+      "certified_pair_frac": 0.8600504474839581,
+      "certified_boundary_pair_frac": 0.20473710734083655,
+      "certified_pair_err_gt5": 0.06529208567764737,
+      "certified_pair_gerr_mean": 2.5191948413848877,
+      "uncertified_pair_gerr_mean": 17.44611358642578,
+      "grad_interval_coverage": 0.9653938703140831,
+      "grad_interval_width": 20.14173126220703
+    },
+    "BeladiFerrite_w0_128_0": {
+      "n_spurious": 23497,
+      "spurious_flagged_vox": 0.616121206962591,
+      "spurious_flagged_pair_crc": 0.8337234540579649,
+      "certified_pair_frac": 0.8410086330631543,
+      "certified_boundary_pair_frac": 0.18044694464191882,
+      "certified_pair_err_gt5": 0.07100257569435511,
+      "certified_pair_gerr_mean": 2.616189479827881,
+      "uncertified_pair_gerr_mean": 17.548782348632812,
+      "grad_interval_coverage": 0.9648529846335697,
+      "grad_interval_width": 22.18549156188965
+    },
+    "BeladiFerrite_w0_128_64": {
+      "n_spurious": 24282,
+      "spurious_flagged_vox": 0.5742113499711721,
+      "spurious_flagged_pair_crc": 0.7897207808253027,
+      "certified_pair_frac": 0.8516469309354948,
+      "certified_boundary_pair_frac": 0.22119964716259924,
+      "certified_pair_err_gt5": 0.07910007094593548,
+      "certified_pair_gerr_mean": 3.135368824005127,
+      "uncertified_pair_gerr_mean": 19.012845993041992,
+      "grad_interval_coverage": 0.9608662613981763,
+      "grad_interval_width": 22.79582405090332
+    },
+    "BeladiFerrite_w0_128_128": {
+      "n_spurious": 22350,
+      "spurious_flagged_vox": 0.5610738255033557,
+      "spurious_flagged_pair_crc": 0.7902013422818792,
+      "certified_pair_frac": 0.8619976359338062,
+      "certified_boundary_pair_frac": 0.22687712512087843,
+      "certified_pair_err_gt5": 0.07373953180860963,
+      "certified_pair_gerr_mean": 2.879061222076416,
+      "uncertified_pair_gerr_mean": 18.462862014770508,
+      "grad_interval_coverage": 0.9628451114488349,
+      "grad_interval_width": 21.155927658081055
+    },
+    "BeladiFerrite_w0_192_0": {
+      "n_spurious": 24235,
+      "spurious_flagged_vox": 0.6108520734474933,
+      "spurious_flagged_pair_crc": 0.8196410150608624,
+      "certified_pair_frac": 0.8338320035460993,
+      "certified_boundary_pair_frac": 0.19365522049851838,
+      "certified_pair_err_gt5": 0.07692964886133867,
+      "certified_pair_gerr_mean": 3.0423338413238525,
+      "uncertified_pair_gerr_mean": 18.141828536987305,
+      "grad_interval_coverage": 0.9604203605200946,
+      "grad_interval_width": 23.574161529541016
+    },
+    "BeladiFerrite_w0_192_64": {
+      "n_spurious": 27409,
+      "spurious_flagged_vox": 0.6113685285855011,
+      "spurious_flagged_pair_crc": 0.8354555073151154,
+      "certified_pair_frac": 0.8131701705504897,
+      "certified_boundary_pair_frac": 0.17851743664642428,
+      "certified_pair_err_gt5": 0.08456901083069975,
+      "certified_pair_gerr_mean": 3.281514883041382,
+      "uncertified_pair_gerr_mean": 18.38030433654785,
+      "grad_interval_coverage": 0.9565866683552854,
+      "grad_interval_width": 25.34324836730957
+    },
+    "BeladiFerrite_w0_192_128": {
+      "n_spurious": 25334,
+      "spurious_flagged_vox": 0.6288387147706639,
+      "spurious_flagged_pair_crc": 0.8511486539827899,
+      "certified_pair_frac": 0.8144260807159743,
+      "certified_boundary_pair_frac": 0.16685991640825132,
+      "certified_pair_err_gt5": 0.07982531732507435,
+      "certified_pair_gerr_mean": 3.169080972671509,
+      "uncertified_pair_gerr_mean": 17.968767166137695,
+      "grad_interval_coverage": 0.9621142561634582,
+      "grad_interval_width": 26.526657104492188
+    },
+    "AA6014_IA_interior_w0_0_0": {
+      "n_spurious": 7039,
+      "spurious_flagged_vox": 0.4945304730785623,
+      "spurious_flagged_pair_crc": 0.714732206279301,
+      "certified_pair_frac": 0.9622945268069277,
+      "certified_boundary_pair_frac": 0.4082405345211581,
+      "certified_pair_err_gt5": 0.017668466284399185,
+      "certified_pair_gerr_mean": 0.9616363644599915,
+      "uncertified_pair_gerr_mean": 20.826416015625,
+      "grad_interval_coverage": 0.1953836395497597,
+      "grad_interval_width": 8.894387245178223
+    },
+    "AA6014_IA_interior_w0_0_64": {
+      "n_spurious": 7071,
+      "spurious_flagged_vox": 0.5282138311412813,
+      "spurious_flagged_pair_crc": 0.7445905812473483,
+      "certified_pair_frac": 0.9546966289702352,
+      "certified_boundary_pair_frac": 0.371966651779068,
+      "certified_pair_err_gt5": 0.017024292071770742,
+      "certified_pair_gerr_mean": 0.941278338432312,
+      "uncertified_pair_gerr_mean": 18.55769157409668,
+      "grad_interval_coverage": 0.2355526329320138,
+      "grad_interval_width": 9.952132225036621
+    },
+    "AA6014_IA_interior_w0_0_128": {
+      "n_spurious": 7107,
+      "spurious_flagged_vox": 0.48839172646686363,
+      "spurious_flagged_pair_crc": 0.7118334036865063,
+      "certified_pair_frac": 0.9627576537834158,
+      "certified_boundary_pair_frac": 0.4216153735009392,
+      "certified_pair_err_gt5": 0.01760099921026543,
+      "certified_pair_gerr_mean": 0.9829654097557068,
+      "uncertified_pair_gerr_mean": 21.447481155395508,
+      "grad_interval_coverage": 0.2066353010959975,
+      "grad_interval_width": 9.31904411315918
+    },
+    "AA6014_IA_interior_w0_0_192": {
+      "n_spurious": 7198,
+      "spurious_flagged_vox": 0.5027785495971103,
+      "spurious_flagged_pair_crc": 0.724506807446513,
+      "certified_pair_frac": 0.9599230177886967,
+      "certified_boundary_pair_frac": 0.4014426727410782,
+      "certified_pair_err_gt5": 0.01709210246301005,
+      "certified_pair_gerr_mean": 0.9515082836151123,
+      "uncertified_pair_gerr_mean": 19.183475494384766,
+      "grad_interval_coverage": 0.21518463366251472,
+      "grad_interval_width": 9.239458084106445
+    },
+    "AA6014_IA_interior_w0_0_256": {
+      "n_spurious": 5551,
+      "spurious_flagged_vox": 0.477751756440281,
+      "spurious_flagged_pair_crc": 0.6831201585299946,
+      "certified_pair_frac": 0.97088299971504,
+      "certified_boundary_pair_frac": 0.4505668091432819,
+      "certified_pair_err_gt5": 0.014448250177903426,
+      "certified_pair_gerr_mean": 0.8903946280479431,
+      "uncertified_pair_gerr_mean": 19.718841552734375,
+      "grad_interval_coverage": 0.17129592292100154,
+      "grad_interval_width": 7.553840637207031
+    },
+    "AA6014_IA_interior_w0_0_320": {
+      "n_spurious": 5689,
+      "spurious_flagged_vox": 0.4375109861135525,
+      "spurious_flagged_pair_crc": 0.6642643698365266,
+      "certified_pair_frac": 0.9726770080987874,
+      "certified_boundary_pair_frac": 0.4695764909248055,
+      "certified_pair_err_gt5": 0.015356513184438439,
+      "certified_pair_gerr_mean": 0.8409625291824341,
+      "uncertified_pair_gerr_mean": 19.017539978027344,
+      "grad_interval_coverage": 0.17177063201722437,
+      "grad_interval_width": 6.825462818145752
+    },
+    "AA6014_NoIA_w0_0_0": {
+      "n_spurious": 6497,
+      "spurious_flagged_vox": 0.45821148222256425,
+      "spurious_flagged_pair_crc": 0.6900107742034786,
+      "certified_pair_frac": 0.9668785913737798,
+      "certified_boundary_pair_frac": 0.4355942224850072,
+      "certified_pair_err_gt5": 0.020335220865082253,
+      "certified_pair_gerr_mean": 1.3343565464019775,
+      "uncertified_pair_gerr_mean": 20.695735931396484,
+      "grad_interval_coverage": 0.19918999376918284,
+      "grad_interval_width": 8.361069679260254
+    },
+    "AA6014_NoIA_w0_0_64": {
+      "n_spurious": 6211,
+      "spurious_flagged_vox": 0.47319272258895506,
+      "spurious_flagged_pair_crc": 0.7021413620995008,
+      "certified_pair_frac": 0.9640113284178765,
+      "certified_boundary_pair_frac": 0.4174946770759404,
+      "certified_pair_err_gt5": 0.01963593539915801,
+      "certified_pair_gerr_mean": 1.3076632022857666,
+      "uncertified_pair_gerr_mean": 18.30329704284668,
+      "grad_interval_coverage": 0.20324371579391506,
+      "grad_interval_width": 7.836400985717773
+    },
+    "AA6014_NoIA_w0_0_128": {
+      "n_spurious": 3394,
+      "spurious_flagged_vox": 0.5241602828520919,
+      "spurious_flagged_pair_crc": 0.7410135533294049,
+      "certified_pair_frac": 0.9734873472834261,
+      "certified_boundary_pair_frac": 0.38020297102515077,
+      "certified_pair_err_gt5": 0.018631961997438485,
+      "certified_pair_gerr_mean": 1.0741831064224243,
+      "uncertified_pair_gerr_mean": 13.60042667388916,
+      "grad_interval_coverage": 0.16399385175607567,
+      "grad_interval_width": 4.366113662719727
+    },
+    "SmallIN100_w0_0_0": {
+      "n_spurious": 27981,
+      "spurious_flagged_vox": 0.6585540187984704,
+      "spurious_flagged_pair_crc": 0.8495407598012937,
+      "certified_pair_frac": 0.811831405246613,
+      "certified_boundary_pair_frac": 0.15988831524602254,
+      "certified_pair_err_gt5": 0.09802295980570971,
+      "certified_pair_gerr_mean": 4.961113452911377,
+      "uncertified_pair_gerr_mean": 21.069910049438477,
+      "grad_interval_coverage": 0.5216365378372172,
+      "grad_interval_width": 27.470142364501953
+    },
+    "Al1050_w0_0_0": {
+      "n_spurious": 9138,
+      "spurious_flagged_vox": 0.4646530969577588,
+      "spurious_flagged_pair_crc": 0.6755307507113154,
+      "certified_pair_frac": 0.9501487015334599,
+      "certified_boundary_pair_frac": 0.42669643829648185,
+      "certified_pair_err_gt5": 0.028912169218121626,
+      "certified_pair_gerr_mean": 0.9390529990196228,
+      "uncertified_pair_gerr_mean": 16.211444854736328,
+      "grad_interval_coverage": 0.9893863785700903,
+      "grad_interval_width": 8.657740592956543
+    },
+    "Ti64BisQue_w0_0_0": {
+      "n_spurious": 14134,
+      "spurious_flagged_vox": 0.6554407810952314,
+      "spurious_flagged_pair_crc": 0.8481675392670157,
+      "certified_pair_frac": 0.8655120736237758,
+      "certified_boundary_pair_frac": 0.21509277495594487,
+      "certified_pair_err_gt5": 0.05579570534941287,
+      "certified_pair_gerr_mean": 2.6923680305480957,
+      "uncertified_pair_gerr_mean": 19.655189514160156,
+      "grad_interval_coverage": 0.5008258400878082,
+      "grad_interval_width": 20.32221794128418
+    }
+  },
+  "pair_crc_05_per_window": {
+    "BeladiFerrite_w0_0_0": {
+      "n_spurious": 12741,
+      "spurious_flagged_vox": 0.5215446197315752,
+      "spurious_flagged_pair_crc": 0.8398084922690526,
+      "certified_pair_frac": 0.8908888466734212,
+      "certified_boundary_pair_frac": 0.1769490074375301,
+      "certified_pair_err_gt5": 0.0397033649830892,
+      "certified_pair_gerr_mean": 1.6569764614105225,
+      "uncertified_pair_gerr_mean": 16.706310272216797,
+      "grad_interval_coverage": 0.9720085064167511,
+      "grad_interval_width": 15.199483871459961
+    },
+    "BeladiFerrite_w0_0_64": {
+      "n_spurious": 12672,
+      "spurious_flagged_vox": 0.49613320707070707,
+      "spurious_flagged_pair_crc": 0.8263888888888888,
+      "certified_pair_frac": 0.9008939125295509,
+      "certified_boundary_pair_frac": 0.18456776715899217,
+      "certified_pair_err_gt5": 0.03970173907440708,
+      "certified_pair_gerr_mean": 1.5588544607162476,
+      "uncertified_pair_gerr_mean": 15.80191421508789,
+      "grad_interval_coverage": 0.9745968422830125,
+      "grad_interval_width": 13.058491706848145
+    },
+    "BeladiFerrite_w0_0_128": {
+      "n_spurious": 10906,
+      "spurious_flagged_vox": 0.5849990830735375,
+      "spurious_flagged_pair_crc": 0.8676875114615807,
+      "certified_pair_frac": 0.8943162149611618,
+      "certified_boundary_pair_frac": 0.14945181765724178,
+      "certified_pair_err_gt5": 0.030340489684410523,
+      "certified_pair_gerr_mean": 1.156473994255066,
+      "uncertified_pair_gerr_mean": 14.458287239074707,
+      "grad_interval_coverage": 0.9784278959810875,
+      "grad_interval_width": 12.773516654968262
+    },
+    "BeladiFerrite_w0_64_0": {
+      "n_spurious": 19474,
+      "spurious_flagged_vox": 0.5429803841018794,
+      "spurious_flagged_pair_crc": 0.8491835267536202,
+      "certified_pair_frac": 0.8485045170550489,
+      "certified_boundary_pair_frac": 0.16730164601442574,
+      "certified_pair_err_gt5": 0.05759196492428247,
+      "certified_pair_gerr_mean": 2.0998451709747314,
+      "uncertified_pair_gerr_mean": 15.467513084411621,
+      "grad_interval_coverage": 0.9653833164471463,
+      "grad_interval_width": 17.8005313873291
+    },
+    "BeladiFerrite_w0_64_64": {
+      "n_spurious": 18231,
+      "spurious_flagged_vox": 0.5576216334814327,
+      "spurious_flagged_pair_crc": 0.8675333223630081,
+      "certified_pair_frac": 0.8506232058426207,
+      "certified_boundary_pair_frac": 0.14793906117082978,
+      "certified_pair_err_gt5": 0.052101007155862564,
+      "certified_pair_gerr_mean": 2.147761821746826,
+      "uncertified_pair_gerr_mean": 16.89024543762207,
+      "grad_interval_coverage": 0.966765873015873,
+      "grad_interval_width": 18.264741897583008
+    },
+    "BeladiFerrite_w0_64_128": {
+      "n_spurious": 20170,
+      "spurious_flagged_vox": 0.588795240456123,
+      "spurious_flagged_pair_crc": 0.8905304908279623,
+      "certified_pair_frac": 0.814808658392435,
+      "certified_boundary_pair_frac": 0.11923399966403495,
+      "certified_pair_err_gt5": 0.056366350515998045,
+      "certified_pair_gerr_mean": 2.1727638244628906,
+      "uncertified_pair_gerr_mean": 15.323738098144531,
+      "grad_interval_coverage": 0.9653938703140831,
+      "grad_interval_width": 20.14173126220703
+    },
+    "BeladiFerrite_w0_128_0": {
+      "n_spurious": 23497,
+      "spurious_flagged_vox": 0.616121206962591,
+      "spurious_flagged_pair_crc": 0.9093501298038047,
+      "certified_pair_frac": 0.7972971546774739,
+      "certified_boundary_pair_frac": 0.10042345377553859,
+      "certified_pair_err_gt5": 0.06067866385158613,
+      "certified_pair_gerr_mean": 2.2312281131744385,
+      "uncertified_pair_gerr_mean": 15.842850685119629,
+      "grad_interval_coverage": 0.9648529846335697,
+      "grad_interval_width": 22.18549156188965
+    },
+    "BeladiFerrite_w0_128_64": {
+      "n_spurious": 24282,
+      "spurious_flagged_vox": 0.5742113499711721,
+      "spurious_flagged_pair_crc": 0.8749279301540236,
+      "certified_pair_frac": 0.8076636904761905,
+      "certified_boundary_pair_frac": 0.13334313437224346,
+      "certified_pair_err_gt5": 0.06825628611843416,
+      "certified_pair_gerr_mean": 2.7140424251556396,
+      "uncertified_pair_gerr_mean": 17.151248931884766,
+      "grad_interval_coverage": 0.9608662613981763,
+      "grad_interval_width": 22.79582405090332
+    },
+    "BeladiFerrite_w0_128_128": {
+      "n_spurious": 22350,
+      "spurious_flagged_vox": 0.5610738255033557,
+      "spurious_flagged_pair_crc": 0.8733333333333333,
+      "certified_pair_frac": 0.8212702634245187,
+      "certified_boundary_pair_frac": 0.1379729856193655,
+      "certified_pair_err_gt5": 0.06365896911985813,
+      "certified_pair_gerr_mean": 2.4897873401641846,
+      "uncertified_pair_gerr_mean": 16.70049285888672,
+      "grad_interval_coverage": 0.9628451114488349,
+      "grad_interval_width": 21.155927658081055
+    },
+    "BeladiFerrite_w0_192_0": {
+      "n_spurious": 24235,
+      "spurious_flagged_vox": 0.6108520734474933,
+      "spurious_flagged_pair_crc": 0.894037548999381,
+      "certified_pair_frac": 0.7890229229989868,
+      "certified_boundary_pair_frac": 0.11364824821335193,
+      "certified_pair_err_gt5": 0.06633762029921818,
+      "certified_pair_gerr_mean": 2.630976915359497,
+      "uncertified_pair_gerr_mean": 16.473283767700195,
+      "grad_interval_coverage": 0.9604203605200946,
+      "grad_interval_width": 23.574161529541016
+    },
+    "BeladiFerrite_w0_192_64": {
+      "n_spurious": 27409,
+      "spurious_flagged_vox": 0.6113685285855011,
+      "spurious_flagged_pair_crc": 0.9052865846984567,
+      "certified_pair_frac": 0.7660840932117527,
+      "certified_boundary_pair_frac": 0.10482486483716401,
+      "certified_pair_err_gt5": 0.07304926434121342,
+      "certified_pair_gerr_mean": 2.8337371349334717,
+      "uncertified_pair_gerr_mean": 16.807485580444336,
+      "grad_interval_coverage": 0.9565866683552854,
+      "grad_interval_width": 25.34324836730957
+    },
+    "BeladiFerrite_w0_192_128": {
+      "n_spurious": 25334,
+      "spurious_flagged_vox": 0.6288387147706639,
+      "spurious_flagged_pair_crc": 0.9195547485592485,
+      "certified_pair_frac": 0.7645379517055049,
+      "certified_boundary_pair_frac": 0.0914116219495753,
+      "certified_pair_err_gt5": 0.06840347038644976,
+      "certified_pair_gerr_mean": 2.706315040588379,
+      "uncertified_pair_gerr_mean": 16.335697174072266,
+      "grad_interval_coverage": 0.9621142561634582,
+      "grad_interval_width": 26.526657104492188
+    },
+    "AA6014_IA_interior_w0_0_0": {
+      "n_spurious": 7039,
+      "spurious_flagged_vox": 0.4945304730785623,
+      "spurious_flagged_pair_crc": 0.8258275323199318,
+      "certified_pair_frac": 0.9457518518120344,
+      "certified_boundary_pair_frac": 0.27832219747587233,
+      "certified_pair_err_gt5": 0.012987234429527912,
+      "certified_pair_gerr_mean": 0.7732253670692444,
+      "uncertified_pair_gerr_mean": 18.053482055664062,
+      "grad_interval_coverage": 0.1953836395497597,
+      "grad_interval_width": 8.894387245178223
+    },
+    "AA6014_IA_interior_w0_0_64": {
+      "n_spurious": 7071,
+      "spurious_flagged_vox": 0.5282138311412813,
+      "spurious_flagged_pair_crc": 0.8500919247631169,
+      "certified_pair_frac": 0.933569849349581,
+      "certified_boundary_pair_frac": 0.24564537740062528,
+      "certified_pair_err_gt5": 0.012377421496131693,
+      "certified_pair_gerr_mean": 0.7568684220314026,
+      "uncertified_pair_gerr_mean": 15.546731948852539,
+      "grad_interval_coverage": 0.2355526329320138,
+      "grad_interval_width": 9.952132225036621
+    },
+    "AA6014_IA_interior_w0_0_128": {
+      "n_spurious": 7107,
+      "spurious_flagged_vox": 0.48839172646686363,
+      "spurious_flagged_pair_crc": 0.8262276628675953,
+      "certified_pair_frac": 0.9458957386861511,
+      "certified_boundary_pair_frac": 0.2825458748735732,
+      "certified_pair_err_gt5": 0.012775491123855565,
+      "certified_pair_gerr_mean": 0.788754403591156,
+      "uncertified_pair_gerr_mean": 18.46495246887207,
+      "grad_interval_coverage": 0.2066353010959975,
+      "grad_interval_width": 9.31904411315918
+    },
+    "AA6014_IA_interior_w0_0_192": {
+      "n_spurious": 7198,
+      "spurious_flagged_vox": 0.5027785495971103,
+      "spurious_flagged_pair_crc": 0.8332870241733815,
+      "certified_pair_frac": 0.9410699022132386,
+      "certified_boundary_pair_frac": 0.2752467729688686,
+      "certified_pair_err_gt5": 0.01229899174545143,
+      "certified_pair_gerr_mean": 0.7666383385658264,
+      "uncertified_pair_gerr_mean": 16.302879333496094,
+      "grad_interval_coverage": 0.21518463366251472,
+      "grad_interval_width": 9.239458084106445
+    },
+    "AA6014_IA_interior_w0_0_256": {
+      "n_spurious": 5551,
+      "spurious_flagged_vox": 0.477751756440281,
+      "spurious_flagged_pair_crc": 0.8009367681498829,
+      "certified_pair_frac": 0.9556618330994511,
+      "certified_boundary_pair_frac": 0.3145326147556216,
+      "certified_pair_err_gt5": 0.010678248834703747,
+      "certified_pair_gerr_mean": 0.7378763556480408,
+      "uncertified_pair_gerr_mean": 16.542457580566406,
+      "grad_interval_coverage": 0.17129592292100154,
+      "grad_interval_width": 7.553840637207031
+    },
+    "AA6014_IA_interior_w0_0_320": {
+      "n_spurious": 5689,
+      "spurious_flagged_vox": 0.4375109861135525,
+      "spurious_flagged_pair_crc": 0.78625417472315,
+      "certified_pair_frac": 0.9594630554980633,
+      "certified_boundary_pair_frac": 0.32471910112359553,
+      "certified_pair_err_gt5": 0.011410561703319793,
+      "certified_pair_gerr_mean": 0.6991952061653137,
+      "uncertified_pair_gerr_mean": 16.447933197021484,
+      "grad_interval_coverage": 0.17177063201722437,
+      "grad_interval_width": 6.825462818145752
+    },
+    "AA6014_NoIA_w0_0_0": {
+      "n_spurious": 6497,
+      "spurious_flagged_vox": 0.45821148222256425,
+      "spurious_flagged_pair_crc": 0.817762044020317,
+      "certified_pair_frac": 0.9505255809660075,
+      "certified_boundary_pair_frac": 0.2938592786552918,
+      "certified_pair_err_gt5": 0.01565947322260427,
+      "certified_pair_gerr_mean": 1.156684398651123,
+      "uncertified_pair_gerr_mean": 17.70965003967285,
+      "grad_interval_coverage": 0.19918999376918284,
+      "grad_interval_width": 8.361069679260254
+    },
+    "AA6014_NoIA_w0_0_64": {
+      "n_spurious": 6211,
+      "spurious_flagged_vox": 0.47319272258895506,
+      "spurious_flagged_pair_crc": 0.8109805184350346,
+      "certified_pair_frac": 0.9476470463244869,
+      "certified_boundary_pair_frac": 0.2966643009226402,
+      "certified_pair_err_gt5": 0.015189467952208591,
+      "certified_pair_gerr_mean": 1.1526007652282715,
+      "uncertified_pair_gerr_mean": 15.797673225402832,
+      "grad_interval_coverage": 0.20324371579391506,
+      "grad_interval_width": 7.836400985717773
+    },
+    "AA6014_NoIA_w0_0_128": {
+      "n_spurious": 3394,
+      "spurious_flagged_vox": 0.5241602828520919,
+      "spurious_flagged_pair_crc": 0.8344136711844431,
+      "certified_pair_frac": 0.9608445259519223,
+      "certified_boundary_pair_frac": 0.2650389763200471,
+      "certified_pair_err_gt5": 0.01574638265735226,
+      "certified_pair_gerr_mean": 0.9969165921211243,
+      "uncertified_pair_gerr_mean": 11.451915740966797,
+      "grad_interval_coverage": 0.16399385175607567,
+      "grad_interval_width": 4.366113662719727
+    },
+    "SmallIN100_w0_0_0": {
+      "n_spurious": 27981,
+      "spurious_flagged_vox": 0.6585540187984704,
+      "spurious_flagged_pair_crc": 0.9089024695328973,
+      "certified_pair_frac": 0.7700020851314293,
+      "certified_boundary_pair_frac": 0.09764513749868296,
+      "certified_pair_err_gt5": 0.08834447936983475,
+      "certified_pair_gerr_mean": 4.544277191162109,
+      "uncertified_pair_gerr_mean": 19.535743713378906,
+      "grad_interval_coverage": 0.5216365378372172,
+      "grad_interval_width": 27.470142364501953
+    },
+    "Al1050_w0_0_0": {
+      "n_spurious": 9138,
+      "spurious_flagged_vox": 0.4646530969577588,
+      "spurious_flagged_pair_crc": 0.7931713722915299,
+      "certified_pair_frac": 0.9295178481423524,
+      "certified_boundary_pair_frac": 0.29490251606578805,
+      "certified_pair_err_gt5": 0.022291745921791516,
+      "certified_pair_gerr_mean": 0.7254470586776733,
+      "uncertified_pair_gerr_mean": 14.558090209960938,
+      "grad_interval_coverage": 0.9893863785700903,
+      "grad_interval_width": 8.657740592956543
+    },
+    "Ti64BisQue_w0_0_0": {
+      "n_spurious": 14134,
+      "spurious_flagged_vox": 0.6554407810952314,
+      "spurious_flagged_pair_crc": 0.9153813499363238,
+      "certified_pair_frac": 0.825903411009794,
+      "certified_boundary_pair_frac": 0.134100411181369,
+      "certified_pair_err_gt5": 0.04719765896544674,
+      "certified_pair_gerr_mean": 2.3724937438964844,
+      "uncertified_pair_gerr_mean": 17.313446044921875,
+      "grad_interval_coverage": 0.5008258400878082,
+      "grad_interval_width": 20.32221794128418
+    }
+  },
+  "sv_report": {
+    "BeladiFerrite_w0_0_0": {
+      "sv_true": 0.053414732481659496,
+      "sv_min": 0.03300894889956995,
+      "sv_max": 0.09329939286617758,
+      "covered": true
+    },
+    "BeladiFerrite_w0_0_64": {
+      "sv_true": 0.05281787566405262,
+      "sv_min": 0.03421847331140906,
+      "sv_max": 0.09059970275739944,
+      "covered": true
+    },
+    "BeladiFerrite_w0_0_128": {
+      "sv_true": 0.04803906842904124,
+      "sv_min": 0.028498924867189475,
+      "sv_max": 0.09306816025803187,
+      "covered": true
+    },
+    "BeladiFerrite_w0_64_0": {
+      "sv_true": 0.07485216923855299,
+      "sv_min": 0.04768134960789274,
+      "sv_max": 0.13386984568682014,
+      "covered": true
+    },
+    "BeladiFerrite_w0_64_64": {
+      "sv_true": 0.0728204844421958,
+      "sv_min": 0.04421483683278522,
+      "sv_max": 0.12916416329370098,
+      "covered": true
+    },
+    "BeladiFerrite_w0_64_128": {
+      "sv_true": 0.0817674076650645,
+      "sv_min": 0.051665665317480396,
+      "sv_max": 0.15429144004553505,
+      "covered": true
+    },
+    "BeladiFerrite_w0_128_0": {
+      "sv_true": 0.09208591576018214,
+      "sv_min": 0.05203721856817607,
+      "sv_max": 0.170420408550468,
+      "covered": true
+    },
+    "BeladiFerrite_w0_128_64": {
+      "sv_true": 0.09470062294459904,
+      "sv_min": 0.05500371553250696,
+      "sv_max": 0.16401309132304578,
+      "covered": true
+    },
+    "BeladiFerrite_w0_128_128": {
+      "sv_true": 0.08841188654186694,
+      "sv_min": 0.051167625853781935,
+      "sv_max": 0.1529830982797875,
+      "covered": true
+    },
+    "BeladiFerrite_w0_192_0": {
+      "sv_true": 0.09634889640779155,
+      "sv_min": 0.05259257209714141,
+      "sv_max": 0.17547788072350115,
+      "covered": true
+    },
+    "BeladiFerrite_w0_192_64": {
+      "sv_true": 0.10747573045788009,
+      "sv_min": 0.057489960156842906,
+      "sv_max": 0.19366225018972932,
+      "covered": true
+    },
+    "BeladiFerrite_w0_192_128": {
+      "sv_true": 0.1047543005312421,
+      "sv_min": 0.05914613900834809,
+      "sv_max": 0.1932373355679231,
+      "covered": true
+    },
+    "AA6014_IA_interior_w0_0_0": {
+      "sv_true": 0.03455168360199037,
+      "sv_min": 0.02505475128423968,
+      "sv_max": 0.05308257781928855,
+      "covered": true
+    },
+    "AA6014_IA_interior_w0_0_64": {
+      "sv_true": 0.03409042537018456,
+      "sv_min": 0.02773977114942179,
+      "sv_max": 0.06122209046591059,
+      "covered": true
+    },
+    "AA6014_IA_interior_w0_0_128": {
+      "sv_true": 0.03551039119187203,
+      "sv_min": 0.02609157496582044,
+      "sv_max": 0.05372198740253525,
+      "covered": true
+    },
+    "AA6014_IA_interior_w0_0_192": {
+      "sv_true": 0.034741906909325174,
+      "sv_min": 0.025706635529070702,
+      "sv_max": 0.055789982283781604,
+      "covered": true
+    },
+    "AA6014_IA_interior_w0_0_256": {
+      "sv_true": 0.028195333533357365,
+      "sv_min": 0.020656172788543054,
+      "sv_max": 0.043650210327280926,
+      "covered": true
+    },
+    "AA6014_IA_interior_w0_0_320": {
+      "sv_true": 0.028934097017404348,
+      "sv_min": 0.02282596660056572,
+      "sv_max": 0.04398296810041976,
+      "covered": true
+    },
+    "AA6014_NoIA_w0_0_0": {
+      "sv_true": 0.030472811502011643,
+      "sv_min": 0.024256383884392163,
+      "sv_max": 0.04884335985272447,
+      "covered": true
+    },
+    "AA6014_NoIA_w0_0_64": {
+      "sv_true": 0.029624661831904882,
+      "sv_min": 0.023238684156682655,
+      "sv_max": 0.05010343965262464,
+      "covered": true
+    },
+    "AA6014_NoIA_w0_0_128": {
+      "sv_true": 0.02034343753705094,
+      "sv_min": 0.01834268663794807,
+      "sv_max": 0.03947407422044817,
+      "covered": true
+    },
+    "SmallIN100_w0_0_0": {
+      "sv_true": 0.0927331822872801,
+      "sv_min": 0.048957505446752314,
+      "sv_max": 0.1871488278114534,
+      "covered": true
+    },
+    "Al1050_w0_0_0": {
+      "sv_true": 0.05219141067429389,
+      "sv_min": 0.03325907726123576,
+      "sv_max": 0.07019867287861208,
+      "covered": true
+    },
+    "Ti64BisQue_w0_0_0": {
+      "sv_true": 0.09307013660511004,
+      "sv_min": 0.053916724639514295,
+      "sv_max": 0.1603311567164179,
+      "covered": true
+    }
+  }
+}

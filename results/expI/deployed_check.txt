@@ -1,0 +1,13 @@
+_audit/expG_sa_freeze.json: file sha256 d987a74d185419ed, stored internal sha256 011a86707b8fa558
+_audit/expH_sa_freeze.json: file sha256 bfc0f8b7d0aab70c, stored internal sha256 52d8965d7869a369
+1. pre-registered calibration, max diff over stored keys: 0.0
+   amended calibration,     max diff over stored keys: 0.0 (stored internal sha 52d8965d7869a369 vs recomputed 52d8965d7869a369)
+   d_lo: cubic 0.02251, cubic group 0.02251, hexagonal group 0.07017
+2. fresh calibration -> pd* (density-conditioned) vs sa* (pre-registered) on the blind windows, and vs stored rows
+   max |pd - sa| = 0.00e+00;  max |sa - stored blind rows| = 0.00e+00
+   confirm ta_visible_189_200_200 a=.10: deployed pd risk 0.0909 cert 0.0976 | pre-specified script risk 0.0909 cert 0.0976 | sa risk 0.1357
+   confirm ta_visible_189_200_200 a=.05: deployed pd risk 0.0455 cert 0.0488 | pre-specified script risk 0.0455 cert 0.0488 | sa risk 0.0709
+   confirm beta_visible_189_8_200 a=.10: deployed pd risk 0.0644 cert 0.0989 | pre-specified script risk 0.0644 cert 0.0989 | sa risk 0.1146
+   confirm beta_visible_189_8_200 a=.05: deployed pd risk 0.0361 cert 0.0487 | pre-specified script risk 0.0361 cert 0.0487 | sa risk 0.0581
+3. frozen (pre-rule) calibration -> pd* fields: [nan, nan] (expected nan)
+all consistency checks passed

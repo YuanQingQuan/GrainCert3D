@@ -1,0 +1,1170 @@
+{
+  "source_doi": "10.17632/c5x7ckcfsp.1",
+  "archive_bytes": 669661609,
+  "fixed_rows": [
+    16,
+    127
+  ],
+  "fixed_columns": [
+    16,
+    431
+  ],
+  "nominal_step_xy_um": 0.1,
+  "source_layers": [
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139
+  ],
+  "data_member_range_bytes": 83232768,
+  "rows": [
+    {
+      "member": "R3_mid_redo 76.ctf",
+      "zip_crc32": 3165561519,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "f657bb66960bba3179af7f2edfc06aa1749a2f205bbfe379e0422aedade5f81a",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9388307005494505,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_76_bcaea2af.npz",
+      "cache_sha256": "8a0bd7d3cc64f50ea6a6930c20707ce2956983b4e6869fbff296d990f4e9fb02"
+    },
+    {
+      "member": "R3_mid_redo 77.ctf",
+      "zip_crc32": 2190913605,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "5e98a356effe524016ba5e246d75603093bf04e86b368b55a95b28b7fdf58450",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.929429945054945,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_77_8296b045.npz",
+      "cache_sha256": "7149eb59a87ea7334e47f11f3f7b7eb1746e890c092ffb5dc0764866a9140432"
+    },
+    {
+      "member": "R3_mid_redo 78.ctf",
+      "zip_crc32": 1492072006,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "1827d336f308397555c9ba3f4780c3e1b8da0bd132b4e3875ddfb860b9635d9b",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9391097184065934,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_78_58ef3646.npz",
+      "cache_sha256": "244b4b0a21849c92830c372f090f206abfb63c223162804693a1dd02c037ba67"
+    },
+    {
+      "member": "R3_mid_redo 79.ctf",
+      "zip_crc32": 964208435,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "4257a829ce3e867535d52dc7949ddc29d226bbb8ffd4346cd268b5fd7203ff19",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9258027129120879,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_79_3978a733.npz",
+      "cache_sha256": "10bbb6fcf334182b8ffbfcaea2a22270936bf2702961b0ad6c532edf35129315"
+    },
+    {
+      "member": "R3_mid_redo 80.ctf",
+      "zip_crc32": 2958748926,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "ab191a658901272e5498428290414829e53a3b56d2034819e4fb77795fd32f40",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9322201236263736,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_80_b05aecfe.npz",
+      "cache_sha256": "bfebc9fb0715bf46c68f614aa24b5811d46357d6606192b29f2602cde7965458"
+    },
+    {
+      "member": "R3_mid_redo 81.ctf",
+      "zip_crc32": 3311038178,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "69e9f30fda510089a5be75c0dcefe335634b17b9fc1bb9c2a6cca45ebe76bd7c",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9314259958791209,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_81_c55a6ee2.npz",
+      "cache_sha256": "b754b355adb35ad12639fe471228a8812521318c8950e74765ee4a0210bb24d3"
+    },
+    {
+      "member": "R3_mid_redo 82.ctf",
+      "zip_crc32": 1928815303,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "6a9f662eb3777a06e87c08fb559745f0fd28a886e1221a50ddbc43808b83e61d",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9337439903846154,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_82_72f762c7.npz",
+      "cache_sha256": "a3592ea2a7542dd655ca2bfcf4138642013998742bd88b78380aa625ff25948e"
+    },
+    {
+      "member": "R3_mid_redo 83.ctf",
+      "zip_crc32": 1795758920,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "22607c95b37b9babaaaf112f01e96ba936171ad4073480cdeddff144fa9892cc",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.932864010989011,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_83_6b091b48.npz",
+      "cache_sha256": "72ed1850b6f0139898fcb99ab7df80b21bc6429a6ba1fbfb807f2c74139cf143"
+    },
+    {
+      "member": "R3_mid_redo 84.ctf",
+      "zip_crc32": 3208605042,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "0c92912f7619a1c2a7b4fc758142c9583de7069ff2a27bb2f4ae54c806228ec9",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9302240728021978,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_84_bf3f6d72.npz",
+      "cache_sha256": "a210a3ee3bdad4cad9925c071d238a8b39d15ab30c164842ce9f2d08a945bbe1"
+    },
+    {
+      "member": "R3_mid_redo 85.ctf",
+      "zip_crc32": 1970528301,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "23a3d02b3453ec3e85c3058642cd8202af6cc463e8dd683b0f1383b600b8eb52",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9295157967032966,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_85_7573e02d.npz",
+      "cache_sha256": "1351a5b3ef562fba0326b246d604194b42a7f61fbea6e6374c50d43f66f0b943"
+    },
+    {
+      "member": "R3_mid_redo 86.ctf",
+      "zip_crc32": 2557010475,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "993d282d22136e759649eb52925afddd4acf85bc289be8862e4d636316f31e1e",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9286572802197802,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_86_9868e22b.npz",
+      "cache_sha256": "d60c3222e836b22d335ec44930b13719f46a5348ed8f80c62ff41cb391d67270"
+    },
+    {
+      "member": "R3_mid_redo 87.ctf",
+      "zip_crc32": 1445528267,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "22f7adf165756f3401f748be1efeff031402d294b15edda398ccecf300721dba",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9297518887362637,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_87_562902cb.npz",
+      "cache_sha256": "1f9450c42472c9c834afc9ab5f8785b47feaed7018428835f0d51b29740d585e"
+    },
+    {
+      "member": "R3_mid_redo 88.ctf",
+      "zip_crc32": 3113780812,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "6b2e43737d572d19025f415319239a40bd4e663c46f2465d745185a4bebb03fe",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9273909684065934,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_88_b998864c.npz",
+      "cache_sha256": "6df6b7e04ab3d6ff40001902cbbf2ab90ebea181b257cf9542942f1efd40f0e4"
+    },
+    {
+      "member": "R3_mid_redo 89.ctf",
+      "zip_crc32": 3488770935,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "84bb5bfea4195c46e7d8e9d49f5460d5d9c1c3e5f00099b02e79edcdfd9e560c",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9251802884615384,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_89_cff26b77.npz",
+      "cache_sha256": "53b22ad942c8ec1a976c67709e1442667d40b8d149b22dd776d4db2cf1950b9e"
+    },
+    {
+      "member": "R3_mid_redo 90.ctf",
+      "zip_crc32": 2474011511,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "1a484507635f125f9d4d26d72e942e40a4574e8a7c6618569ee9f3f84366842c",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.922604739010989,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_90_93766b77.npz",
+      "cache_sha256": "7cc33f67c02800228a4d5610f12d5d824c6c716d8c7f1bbaeb66cf0f3479478c"
+    },
+    {
+      "member": "R3_mid_redo 91.ctf",
+      "zip_crc32": 52828374,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "a3d8ecee757315a34f0ac4dc35c4f9fc2b4c9edf8f68cb34b7539611514e6aeb",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9279490041208791,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_91_032618d6.npz",
+      "cache_sha256": "23f2a7ad8be15405af2ac21f7f8e07416c67e106724e6d90a72b5659f0a5e684"
+    },
+    {
+      "member": "R3_mid_redo 92.ctf",
+      "zip_crc32": 987430131,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "a48d41da8b81b946fc2cea9ea3095363554cb975f78989b6bf7ec01e2ca57eeb",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.924085679945055,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_92_3adafcf3.npz",
+      "cache_sha256": "dcf7c24edc35b43bf98f72502a65d10c663735af8476b2cff17112618a15f760"
+    },
+    {
+      "member": "R3_mid_redo 93.ctf",
+      "zip_crc32": 646822619,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "cee66a94278eca56059ab5c165c052ad934b09782dcf8e27751b9c1b160f4e4f",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9288933722527473,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_93_268dbadb.npz",
+      "cache_sha256": "1c9533b0306ae86708ffd9435bcbb08e24bc66f8421b39e3747435b2679c4fb1"
+    },
+    {
+      "member": "R3_mid_redo 94.ctf",
+      "zip_crc32": 3388385315,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "d732617967dd7c6b92fc67f49590edbf618b2479090b63d03b5ab468c365b09a",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9269187843406593,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_94_c9f6a823.npz",
+      "cache_sha256": "c6594376875e7f081eedf79aedf0ce6b22af979b9447c9c87cb4480fe754bf36"
+    },
+    {
+      "member": "R3_mid_redo 95.ctf",
+      "zip_crc32": 1251035157,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "35a778ee784a85ae708aa1ddaf35052f982b277610d977ed806d523147681c64",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9322630494505495,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_95_4a914815.npz",
+      "cache_sha256": "2329dcab458654a1158b46f493f0d815aecb702d664e27eff93541f1972cd83a"
+    },
+    {
+      "member": "R3_mid_redo 96.ctf",
+      "zip_crc32": 297380963,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "758c478f1528af8f982099a3766fa499528af75bac79a99a1c4e808b975e0f2f",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9301382211538461,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_96_11b9ac63.npz",
+      "cache_sha256": "984984f35968a00b0a3da29e70b344ab466d53b1da61d11fc4e3da58dca1c358"
+    },
+    {
+      "member": "R3_mid_redo 97.ctf",
+      "zip_crc32": 1388398129,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "81f0ca64cc3a91a4d5cde4347937d4ef9cf918e3345dee7daeeca9a67cfdb0ba",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9314903846153846,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_97_52c14631.npz",
+      "cache_sha256": "32c3ee2aad4a3776ce7036fdd22aed10f1c66b89c9e669fd04accd82969b9288"
+    },
+    {
+      "member": "R3_mid_redo 98.ctf",
+      "zip_crc32": 3251003859,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "22c700bbb1ad8d6b418cbea023204a315902ab8fed7dabfa3478fd7b7e98155f",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9340015453296703,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_98_c1c661d3.npz",
+      "cache_sha256": "8e84ff0d6b2391606bf83236671f56816e2cfcd1a2c52798ebf042d03cec049c"
+    },
+    {
+      "member": "R3_mid_redo 99.ctf",
+      "zip_crc32": 4048131875,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "acaddc09c5a8e62f879d698f8138c1db175eb22c9c3d738eda8e278aeb101ddc",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9323489010989011,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_99_f1499723.npz",
+      "cache_sha256": "9cdad5bb601378e3a0d30b5ad33515aeafec9c279ef7d890b13341e3f6a742fb"
+    },
+    {
+      "member": "R3_mid_redo 100.ctf",
+      "zip_crc32": 834244983,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "3ce0b1b625580bb98b5b9d990321cd7f59b9ef58e39ec87216cbd3073a3c6c07",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9323059752747253,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_100_31b99177.npz",
+      "cache_sha256": "ef08f01165ef13d298da301520bd4459720b6a80c367baf7a70e973e21297a49"
+    },
+    {
+      "member": "R3_mid_redo 101.ctf",
+      "zip_crc32": 40630392,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "700837f45eb47c9e984579466d0852a9fbc5727b24a0dacb806013cb2c6ea4f6",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9309538118131868,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_101_026bf878.npz",
+      "cache_sha256": "2cf3ca095c65b4a0e05751068629550912499df10f9c5069195c7b0aafb7c1ef"
+    },
+    {
+      "member": "R3_mid_redo 102.ctf",
+      "zip_crc32": 4174970403,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "93d69477ef72e8a01366b95f2468603409e6f945d229b004ca5b6fd3ae5ce307",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9317479395604396,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_102_f8d8fe23.npz",
+      "cache_sha256": "24eff51f0fae7fbaf6285f520c259f8d99a7892c910dd7e7930b13e2524d7fbb"
+    },
+    {
+      "member": "R3_mid_redo 103.ctf",
+      "zip_crc32": 2788753836,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "18dd852adc7ceb14b29c6dca2b1fc387a200fc50206eb5fce24094c58bd034b2",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9324991414835165,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_103_a63901ac.npz",
+      "cache_sha256": "151887b3599b121a8fd79437798b6f089c7bf7066f11f967424182e2dfba0758"
+    },
+    {
+      "member": "R3_mid_redo 104.ctf",
+      "zip_crc32": 3401092490,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "a8555c3ad71e82ad287cbefe43b79794ccb010f16691148208745316bb985a7a",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9297304258241759,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_104_cab88d8a.npz",
+      "cache_sha256": "3709b7dd3446d7f195c116d9b79c9eced233c25627be92511274703af6adf2b3"
+    },
+    {
+      "member": "R3_mid_redo 105.ctf",
+      "zip_crc32": 2817808398,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "0dd9867162144be3e64256cde37adfac4b757a070c96a8d8adbe557a85d92c06",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9317050137362637,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_105_a7f4580e.npz",
+      "cache_sha256": "efdc8a5a205ef8e96768cc99b0bff0c574a64de25442de3f6d4b97a39b9e4d90"
+    },
+    {
+      "member": "R3_mid_redo 106.ctf",
+      "zip_crc32": 2213069178,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "433cb1910a49530193ce2e2cbfe2a6bc71ab6b3487c64d7b581bcc586dc78330",
+      "native_step_xy_um": [
+        0.1002,
+        0.1002
+      ],
+      "native_grid_xy": [
+        440,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9288933722527473,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_106_83e8c17a.npz",
+      "cache_sha256": "a263f046be73f01d06bbcf5f96b3bbfbb07a40a8314661ffb41a3146f7717ef5"
+    },
+    {
+      "member": "R3_mid_redo 107.ctf",
+      "zip_crc32": 1873694498,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "640ae68310851adb3ac09c98c2be85ad9d617d36388cd2a0db54433832f5c760",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9256524725274725,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_107_6fae4f22.npz",
+      "cache_sha256": "84b4af9d84bd58ef70319012243410659b6c549d8d095f723a66086357be67b9"
+    },
+    {
+      "member": "R3_mid_redo 108.ctf",
+      "zip_crc32": 1982292487,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "6658992c8359b65b793a504619789f03ff164dadfd55e0211595480e665887bf",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9252661401098901,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_108_76276207.npz",
+      "cache_sha256": "b792a3e015b18ec4d8a553ed3d76e002d20bf961b6079decc30b22b17839ff3c"
+    },
+    {
+      "member": "R3_mid_redo 109.ctf",
+      "zip_crc32": 3861380739,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "279e063c449c81352f016a6e255f667ff618cde7ae69faa26fdb46bb3d9fe2ab",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9210808722527473,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_109_e627fe83.npz",
+      "cache_sha256": "43a7d82822c74d886729f1077e8364462e7f7d2fb50f3cb8763bbb5758160a3f"
+    },
+    {
+      "member": "R3_mid_redo 110.ctf",
+      "zip_crc32": 946571125,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "6a50ad58900ac1e95333e19e999a5f62672eeb8d6ac047520881e8ddce4b97bf",
+      "native_step_xy_um": [
+        0.1002,
+        0.1002
+      ],
+      "native_grid_xy": [
+        440,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9317264766483516,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_110_386b8775.npz",
+      "cache_sha256": "442951418c6414c800ba6e8b6adb114ce6e2ec1654d3d34cf1a7103716e8fb6d"
+    },
+    {
+      "member": "R3_mid_redo 111.ctf",
+      "zip_crc32": 3298959335,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "fa7d680f883488cb0e68c9b7b04abc1091ff8d91fe33ca4e19bdd57275a644a2",
+      "native_step_xy_um": [
+        0.1002,
+        0.1002
+      ],
+      "native_grid_xy": [
+        440,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9223257211538461,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_111_c4a21fe7.npz",
+      "cache_sha256": "5f21b176af5bad1c43a7c9f48c30a438e59f879d2e893d704f5963fa6be289cb"
+    },
+    {
+      "member": "R3_mid_redo 112.ctf",
+      "zip_crc32": 1929397330,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "5e0eba3ec55093aa171f8ea9a7d7f3307c203aa07d5ef1ceb19a5ebcac57c590",
+      "native_step_xy_um": [
+        0.1002,
+        0.1002
+      ],
+      "native_grid_xy": [
+        440,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9197930975274725,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_112_73004452.npz",
+      "cache_sha256": "96e7e856019fdcc6d0b5f977944cfc04616adf078ce4f6e093fd0e6b875c35dc"
+    },
+    {
+      "member": "R3_mid_redo 113.ctf",
+      "zip_crc32": 1874971132,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "e321137076dace192db1b16c9e7b69c02015d6567ea89e349bcd099d5ea3d29b",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9151141826923077,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_113_6fc1c9fc.npz",
+      "cache_sha256": "5a1e10078fa5d74bdf5f567d78ceede2fe6db462573c0a8cde20ec35e5c2c4ab"
+    },
+    {
+      "member": "R3_mid_redo 114.ctf",
+      "zip_crc32": 4060839594,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "f7940d42e36860d355775c8bde60a2c6dacb5b541f2cca468de729bb3e267a67",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9266183035714286,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_114_f20b7eaa.npz",
+      "cache_sha256": "cf1f793b3febb96d1fb5595e6ecb8643d90d2893cc37f23681817246e421a566"
+    },
+    {
+      "member": "R3_mid_redo 115.ctf",
+      "zip_crc32": 350351745,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "092747bb7b6d9a26699447b8dc8c5b972bbb621a3cab03fd5222f6dff3065a67",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9251373626373627,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_115_14e1f181.npz",
+      "cache_sha256": "f6bcbe0f7fb153b9babfb0528b54c2549656d2a4b01b3b9f184543c040dedeb3"
+    },
+    {
+      "member": "R3_mid_redo 116.ctf",
+      "zip_crc32": 1556266799,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "7a7fbc04c250e5e815ee6a18ad6892c568ea2b8dfee51a6c01f5593f30071ee7",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9176038804945055,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_116_5cc2bf2f.npz",
+      "cache_sha256": "bde25fd4d06717500f8b69d8b841a679646484fa2e9ff36e3481ac550a5daa2b"
+    },
+    {
+      "member": "R3_mid_redo 117.ctf",
+      "zip_crc32": 698765637,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "b2adbcd737828c8c4b177b17cdd74b723f2ef5f358b3a45a6a880b467cc12ffd",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9166809752747253,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_117_29a65145.npz",
+      "cache_sha256": "eca573f6ae731edf867344b019d4665bc55c19699b62449f31488e89ce061614"
+    },
+    {
+      "member": "R3_mid_redo 118.ctf",
+      "zip_crc32": 3018396743,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "38b185ed389880bb6a65404f0182de2343784608d497294065b3f287ff31ec3c",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9110576923076923,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_118_b3e91447.npz",
+      "cache_sha256": "0f8f196f2c12c721ed1e97b05019a63ac6379dd82dbe30144710d64d4001b38f"
+    },
+    {
+      "member": "R3_mid_redo 119.ctf",
+      "zip_crc32": 3429574199,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "d9d90f7f8d46c04890982a230a0e794ffab2f8aaea07def9f62680345f1ce25f",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        440,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9186770260989011,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_119_cc6b2637.npz",
+      "cache_sha256": "8e6df53bfa505ebcceeba33a4da107e92a1476b8163691254d247e73b3d94eb3"
+    },
+    {
+      "member": "R3_mid_redo 120.ctf",
+      "zip_crc32": 1997603855,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "4119f79106d88525abcbdede56e8a25a342acc0d5e3ea4a78def210676e5b3cc",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9173033997252747,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_120_7711040f.npz",
+      "cache_sha256": "b51207e490a96d8bff369479e259253fbc0a0bc32e56aa20b8af5fed22015edc"
+    },
+    {
+      "member": "R3_mid_redo 121.ctf",
+      "zip_crc32": 563114130,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "12c8c2b149514806357fcd43bab23c6860d4683c863612a873a057d6817c6d41",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9180546016483516,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_121_21907092.npz",
+      "cache_sha256": "f589404d4e694d9e6186682241b7f2cc89b53be472b27ade1eecc5d939d53f7b"
+    },
+    {
+      "member": "R3_mid_redo 122.ctf",
+      "zip_crc32": 139121384,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "fdd99052c45da6bafb82007062da04f7130ac9bc6ff28c9400fe67a33e602fab",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9076880151098901,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_122_084ad2e8.npz",
+      "cache_sha256": "0e78a0ec3becb4ab5979366684010dadd64f49de22fb8545dbba64b612f196de"
+    },
+    {
+      "member": "R3_mid_redo 123.ctf",
+      "zip_crc32": 3253944173,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "255485b8243ed2dd9c4e06d9cbb7c09a5f97bd9752479fb274a24e753ddee32f",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9071943681318682,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_123_c1f33f6d.npz",
+      "cache_sha256": "a90f1d538fbd08404a3585a75586b65fe57544e174495e2fd23b806a88006e81"
+    },
+    {
+      "member": "R3_mid_redo 124.ctf",
+      "zip_crc32": 1106769735,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "5d23fee7604488b4d29dd9eb294550d4d2d097dbbbb331d7d6496d304e631a59",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9195784684065934,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_124_41f7f747.npz",
+      "cache_sha256": "5ce8eac9edf1f73829678285ad43238fcc58549c5ecd89e62d0f8b20aea8c9e1"
+    },
+    {
+      "member": "R3_mid_redo 125.ctf",
+      "zip_crc32": 3824372265,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "22d1067e5f5e84a0d2c23692dd34c00fc7323b85a49a94c758af8be7ea227d13",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9114654876373627,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_125_e3f34a29.npz",
+      "cache_sha256": "3dd0b7fb1e9b1b9ebc52ce30d6af0c4af212e9aca4a2e86d9ced3f6a5757d56a"
+    },
+    {
+      "member": "R3_mid_redo 126.ctf",
+      "zip_crc32": 1745195790,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "d68e7767722837e829f8692c556fb1b2c63f536037e7664273424c44be99040c",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9230769230769231,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_126_6805930e.npz",
+      "cache_sha256": "3a1691c6aacf64c3a0e4df00429b6df722f74b8b39df94c0111919d60a96b744"
+    },
+    {
+      "member": "R3_mid_redo 127.ctf",
+      "zip_crc32": 3738283967,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "7bc8501cda0e1e8acffa42fb832a0743ab51cd43799e6617963f6c9181d9a5e6",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9229696085164835,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_127_ded1afbf.npz",
+      "cache_sha256": "f2bb0c683da70e9a26d5c147d1581e0c422ba1f280723193cfd554203003546f"
+    },
+    {
+      "member": "R3_mid_redo 128.ctf",
+      "zip_crc32": 4197098041,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "7f91c340f9ac3e16800a140c87a7fff10f1ac2ce0add533ca7258c8da8c6b49d",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9252017513736264,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_128_fa2aa239.npz",
+      "cache_sha256": "f6abd02f1179ec8c5cc28e476307714b2ead3c80e44cf685182849c68b38ed87"
+    },
+    {
+      "member": "R3_mid_redo 129.ctf",
+      "zip_crc32": 1966913429,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "8007ce8b7041f873c5d37c67b88cb234a0d3a4e5e27b67fc6b3d9af86992f7cf",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9241071428571429,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_129_753cb795.npz",
+      "cache_sha256": "adb51e1d5f0b5d85595aefd2f05103a695b51a3503ec23b85616e37059574aee"
+    },
+    {
+      "member": "R3_mid_redo 130.ctf",
+      "zip_crc32": 2588119007,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "42349156c548567391431be7eeded35fb7f665a61c4b82e80913adb639231773",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9231198489010989,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_130_9a438fdf.npz",
+      "cache_sha256": "3b728d549fc1b31e113e6fcff1948d110620452a07c7d00ed852cce045cdedcb"
+    },
+    {
+      "member": "R3_mid_redo 131.ctf",
+      "zip_crc32": 4132685492,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "cd12ccfa6d7593f2adc9abde11cfecd024c684afdb3cbbe85ef8c47303398658",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9290865384615384,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_131_f653c6b4.npz",
+      "cache_sha256": "a0484df5e968befe6a2d74fd605e022d76b11dda3098de6970f51f15efd15fcf"
+    },
+    {
+      "member": "R3_mid_redo 132.ctf",
+      "zip_crc32": 3048357633,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "d027183bf5da6ccd1b94b039e03f2dc6958e52b8d527b44d4fc34bccccb7dbe1",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9226905906593407,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_132_b5b23f01.npz",
+      "cache_sha256": "42b9c112322eae99beddf9cfcdc96bdccd26b9a4a68e679066e80432f8e60fb9"
+    },
+    {
+      "member": "R3_mid_redo 133.ctf",
+      "zip_crc32": 162118275,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "8bf3c7b44fa82aef056a21b4b56cd14ee760fba5304b875f2893388811855691",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9233559409340659,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_133_09a9ba83.npz",
+      "cache_sha256": "bacf27cff1f4768b0c92fca83bac3d3726e96d705f0eb8cb0e870e0933d5490c"
+    },
+    {
+      "member": "R3_mid_redo 134.ctf",
+      "zip_crc32": 3706871234,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "5878ce32be66781bc7d4e9c365fc12c8283500f0c3ffbb36b85a4f2a11e55270",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9345381181318682,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_134_dcf25dc2.npz",
+      "cache_sha256": "37d12b8d149918fd08181dce101a269fbd9edee07db549abece586339a2d7ac2"
+    },
+    {
+      "member": "R3_mid_redo 135.ctf",
+      "zip_crc32": 3759704345,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "88bb986cc654b645fd9051b4f5a27b93c74460dac8abcbdd42f9487acba55ecf",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9272621909340659,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_135_e0188919.npz",
+      "cache_sha256": "9e6c00112ac27b52310b93c1d9425dea1cfc37ceb2775518b6de69c69c0ab71e"
+    },
+    {
+      "member": "R3_mid_redo 136.ctf",
+      "zip_crc32": 1048909035,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "52ab25c44112d2ca42532cd650b08b190336a42366761c8100ad85e3ac953994",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9246437156593407,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_136_3e8514eb.npz",
+      "cache_sha256": "11bb59e00c6e45b85e17267d0b6a03edabe8f1c3593b9670ca307733bbb88038"
+    },
+    {
+      "member": "R3_mid_redo 137.ctf",
+      "zip_crc32": 3708938873,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "182024561df2d0493d67d17e2c48ac48d460b9260599d0358559d6a6408b04b7",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9296231112637363,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_137_dd11ea79.npz",
+      "cache_sha256": "cc8ea7b0837dddb4f57a471ff459917da8e5b06ac60110748b9ad6e206536616"
+    },
+    {
+      "member": "R3_mid_redo 138.ctf",
+      "zip_crc32": 160132572,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "18df615d379f1022fe67dcc983029dc0c535fffe49d039c9e65a98c2b84873ea",
+      "native_step_xy_um": [
+        0.1,
+        0.1
+      ],
+      "native_grid_xy": [
+        441,
+        400
+      ],
+      "HCP_indexed_fraction": 0.9345595810439561,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_138_098b6ddc.npz",
+      "cache_sha256": "7425d18e925284affc1bf532f4540bbecc8f55dae072f03e63ec9a24b880bd67"
+    },
+    {
+      "member": "R3_mid_redo 139.ctf",
+      "zip_crc32": 1013261439,
+      "read_bytes": 1300512,
+      "fixed_prefix_sha256": "8fdb7f957cbdc02752b8e62091a2307cdd317489de83e2046a5b475aab0490d5",
+      "native_step_xy_um": [
+        0.1001,
+        0.1001
+      ],
+      "native_grid_xy": [
+        441,
+        399
+      ],
+      "HCP_indexed_fraction": 0.9232271634615384,
+      "cache": "data\\raw\\ti64_r3_hcp\\layer_139_3c65247f.npz",
+      "cache_sha256": "47d9bf92d48987ee9fab3d79d2fa2be276c1a37dbbb0b0da2999d8c966de43fd"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+======================================================================================================================
+PAIR CERTIFICATE (nested LOSO).  risk = P(certified AND |m_recon - m_true| > 5 deg) inside the stratum
+
+pooled      score=frozen alpha=0.10 | windows violating alpha: B= 5/13 I= 8/13 | max risk B=0.3249 I=0.1518 | mean certified B=0.193 I=1.000 | spurious flagged=0.927
+   PureIron     tau(B,I)=(0.447,0.635) | risk B max=0.3249 I max=0.0299 | cert B=0.531 I=0.998 | P(err|cert) B=0.564 | spurious flagged=0.551 | AUROC(B,I)=(0.680,0.866)
+   E309L        tau(B,I)=(0.440,0.669) | risk B max=0.2265 I max=0.0241 | cert B=0.336 I=1.000 | P(err|cert) B=0.625 | spurious flagged=0.684 | AUROC(B,I)=(0.637,0.838)
+   NIST_IN718   tau(B,I)=(0.345,0.999) | risk B max=0.0157 I max=0.1518 | cert B=0.030 I=1.000 | P(err|cert) B=0.430 | spurious flagged=0.981 | AUROC(B,I)=(0.648,0.768)
+
+sa          score=frozen alpha=0.10 | windows violating alpha: B= 1/13 I= 8/13 | max risk B=0.1102 I=0.1518 | mean certified B=0.153 I=0.971 | spurious flagged=0.895
+   PureIron     tau(B,I)=(0.306,0.286) | risk B max=0.0926 I max=0.0190 | cert B=0.165 I=0.924 | P(err|cert) B=0.476 | spurious flagged=0.883 | AUROC(B,I)=(0.680,0.866)
+   E309L        tau(B,I)=(0.376,0.292) | risk B max=0.1102 I max=0.0154 | cert B=0.169 I=0.923 | P(err|cert) B=0.562 | spurious flagged=0.844 | AUROC(B,I)=(0.637,0.838)
+   NIST_IN718   tau(B,I)=(0.425,0.999) | risk B max=0.0733 I max=0.1518 | cert B=0.145 I=1.000 | P(err|cert) B=0.462 | spurious flagged=0.899 | AUROC(B,I)=(0.648,0.768)
+
+sa+density  score=frozen alpha=0.10 | windows violating alpha: B= 1/13 I= 0/13 | max risk B=0.1102 I=0.0763 | mean certified B=0.153 I=0.843 | spurious flagged=0.895
+   PureIron     tau(B,I)=(0.306,0.286) | risk B max=0.0926 I max=0.0190 | cert B=0.165 I=0.924 | P(err|cert) B=0.476 | spurious flagged=0.883 | AUROC(B,I)=(0.680,0.866)
+   E309L        tau(B,I)=(0.376,0.292) | risk B max=0.1102 I max=0.0154 | cert B=0.169 I=0.923 | P(err|cert) B=0.562 | spurious flagged=0.844 | AUROC(B,I)=(0.637,0.838)
+   NIST_IN718   tau(B,I)=(0.425,0.459) | risk B max=0.0733 I max=0.0763 | cert B=0.145 I=0.792 | P(err|cert) B=0.462 | spurious flagged=0.899 | AUROC(B,I)=(0.648,0.768)
+
+sa+density+window score=frozen alpha=0.10 | windows violating alpha: B= 0/13 I= 0/13 | max risk B=0.0973 I=0.0797 | mean certified B=0.152 I=0.843 | spurious flagged=0.894
+   PureIron     tau(B,I)=(0.297,0.273) | risk B max=0.0814 I max=0.0192 | cert B=0.163 I=0.925 | P(err|cert) B=0.475 | spurious flagged=0.883 | AUROC(B,I)=(0.680,0.866)
+   E309L        tau(B,I)=(0.383,0.295) | risk B max=0.0973 I max=0.0153 | cert B=0.167 I=0.923 | P(err|cert) B=0.558 | spurious flagged=0.844 | AUROC(B,I)=(0.637,0.838)
+   NIST_IN718   tau(B,I)=(0.424,0.464) | risk B max=0.0721 I max=0.0797 | cert B=0.145 I=0.793 | P(err|cert) B=0.465 | spurious flagged=0.898 | AUROC(B,I)=(0.648,0.768)
+
+pooled      score=frozen alpha=0.05 | windows violating alpha: B= 5/13 I= 8/13 | max risk B=0.2366 I=0.1518 | mean certified B=0.128 I=0.984 | spurious flagged=0.958
+   PureIron     tau(B,I)=(0.404,0.401) | risk B max=0.2366 I max=0.0232 | cert B=0.394 I=0.956 | P(err|cert) B=0.532 | spurious flagged=0.687 | AUROC(B,I)=(0.680,0.866)
+   E309L        tau(B,I)=(0.393,0.415) | risk B max=0.1353 I max=0.0191 | cert B=0.207 I=0.959 | P(err|cert) B=0.580 | spurious flagged=0.809 | AUROC(B,I)=(0.637,0.838)
+   NIST_IN718   tau(B,I)=(0.291,0.999) | risk B max=0.0052 I max=0.1518 | cert B=0.008 I=1.000 | P(err|cert) B=0.411 | spurious flagged=0.995 | AUROC(B,I)=(0.648,0.768)
+
+sa          score=frozen alpha=0.05 | windows violating alpha: B= 1/13 I= 8/13 | max risk B=0.0562 I=0.1518 | mean certified B=0.083 I=0.930 | spurious flagged=0.947
+   PureIron     tau(B,I)=(0.261,0.076) | risk B max=0.0460 I max=0.0090 | cert B=0.091 I=0.816 | P(err|cert) B=0.449 | spurious flagged=0.939 | AUROC(B,I)=(0.680,0.866)
+   E309L        tau(B,I)=(0.325,0.076) | risk B max=0.0562 I max=0.0088 | cert B=0.090 I=0.820 | P(err|cert) B=0.515 | spurious flagged=0.920 | AUROC(B,I)=(0.637,0.838)
+   NIST_IN718   tau(B,I)=(0.388,0.999) | risk B max=0.0386 I max=0.1518 | cert B=0.078 I=1.000 | P(err|cert) B=0.440 | spurious flagged=0.949 | AUROC(B,I)=(0.648,0.768)
+
+sa+density  score=frozen alpha=0.05 | windows violating alpha: B= 1/13 I= 0/13 | max risk B=0.0562 I=0.0339 | mean certified B=0.083 I=0.659 | spurious flagged=0.947
+   PureIron     tau(B,I)=(0.261,0.076) | risk B max=0.0460 I max=0.0090 | cert B=0.091 I=0.816 | P(err|cert) B=0.449 | spurious flagged=0.939 | AUROC(B,I)=(0.680,0.866)
+   E309L        tau(B,I)=(0.325,0.076) | risk B max=0.0562 I max=0.0088 | cert B=0.090 I=0.820 | P(err|cert) B=0.515 | spurious flagged=0.920 | AUROC(B,I)=(0.637,0.838)
+   NIST_IN718   tau(B,I)=(0.388,0.192) | risk B max=0.0386 I max=0.0339 | cert B=0.078 I=0.561 | P(err|cert) B=0.440 | spurious flagged=0.949 | AUROC(B,I)=(0.648,0.768)
+
+sa+density+window score=frozen alpha=0.05 | windows violating alpha: B= 0/13 I= 0/13 | max risk B=0.0478 I=0.0316 | mean certified B=0.082 I=0.661 | spurious flagged=0.947
+   PureIron     tau(B,I)=(0.257,0.061) | risk B max=0.0432 I max=0.0097 | cert B=0.090 I=0.818 | P(err|cert) B=0.451 | spurious flagged=0.939 | AUROC(B,I)=(0.680,0.866)
+   E309L        tau(B,I)=(0.335,0.081) | risk B max=0.0478 I max=0.0086 | cert B=0.088 I=0.820 | P(err|cert) B=0.513 | spurious flagged=0.921 | AUROC(B,I)=(0.637,0.838)
+   NIST_IN718   tau(B,I)=(0.385,0.194) | risk B max=0.0378 I max=0.0316 | cert B=0.078 I=0.562 | P(err|cert) B=0.444 | spurious flagged=0.949 | AUROC(B,I)=(0.648,0.768)
+
+======================================================================================================================
+VOXEL CERTIFICATE (nested LOSO).  risk = P(certified AND wrong) = 1 - coverage; frozen gated swap rule
+
+pooled      alpha=0.10 | windows with coverage < 1-alpha:  8/13 | min coverage=0.8016 mean=0.8773 | mean singleton=0.9946
+   PureIron     tau=0.544 coverage min=0.9162 mean=0.9317 | singleton=0.9867
+   E309L        tau=0.528 coverage min=0.9592 mean=0.9623 | singleton=0.9850
+   NIST_IN718   tau=0.999 coverage min=0.8016 mean=0.8357 | singleton=1.0000
+
+sa          alpha=0.10 | windows with coverage < 1-alpha:  8/13 | min coverage=0.8389 mean=0.9016 | mean singleton=0.9412
+   PureIron     tau=0.241 coverage min=0.9433 mean=0.9556 | singleton=0.9303
+   E309L        tau=0.316 coverage min=0.9732 mean=0.9752 | singleton=0.9490
+   NIST_IN718   tau=0.645 coverage min=0.8389 mean=0.8629 | singleton=0.9434
+
+sa+sqrt     alpha=0.10 | windows with coverage < 1-alpha:  0/13 | min coverage=0.9433 mean=0.9674 | mean singleton=0.7266
+   PureIron     tau=0.241 coverage min=0.9433 mean=0.9556 | singleton=0.9303
+   E309L        tau=0.316 coverage min=0.9732 mean=0.9752 | singleton=0.9490
+   NIST_IN718   tau=0.174 coverage min=0.9615 mean=0.9699 | singleton=0.5946
+
+sa+density  alpha=0.10 | windows with coverage < 1-alpha:  0/13 | min coverage=0.9433 mean=0.9774 | mean singleton=0.6323
+   PureIron     tau=0.241 coverage min=0.9433 mean=0.9556 | singleton=0.9303
+   E309L        tau=0.316 coverage min=0.9732 mean=0.9752 | singleton=0.9490
+   NIST_IN718   tau=0.068 coverage min=0.9791 mean=0.9861 | singleton=0.4414
+
+pooled      alpha=0.05 | windows with coverage < 1-alpha: 10/13 | min coverage=0.9012 mean=0.9318 | mean singleton=0.8688
+   PureIron     tau=0.304 coverage min=0.9357 mean=0.9488 | singleton=0.9485
+   E309L        tau=0.279 coverage min=0.9763 mean=0.9783 | singleton=0.9379
+   NIST_IN718   tau=0.430 coverage min=0.9012 mean=0.9138 | singleton=0.8217
+
+sa          alpha=0.05 | windows with coverage < 1-alpha:  0/13 | min coverage=0.9509 mean=0.9686 | mean singleton=0.7342
+   PureIron     tau=0.076 coverage min=0.9728 mean=0.9795 | singleton=0.8439
+   E309L        tau=0.161 coverage min=0.9861 mean=0.9874 | singleton=0.8895
+   NIST_IN718   tau=0.231 coverage min=0.9509 mean=0.9598 | singleton=0.6543
+
+sa+sqrt     alpha=0.05 | windows with coverage < 1-alpha:  0/13 | min coverage=0.9728 mean=0.9836 | mean singleton=0.6185
+   PureIron     tau=0.076 coverage min=0.9728 mean=0.9795 | singleton=0.8439
+   E309L        tau=0.161 coverage min=0.9861 mean=0.9874 | singleton=0.8895
+   NIST_IN718   tau=0.081 coverage min=0.9771 mean=0.9841 | singleton=0.4662
+
+sa+density  alpha=0.05 | windows with coverage < 1-alpha:  0/13 | min coverage=0.9728 mean=0.9879 | mean singleton=0.5530
+   PureIron     tau=0.076 coverage min=0.9728 mean=0.9795 | singleton=0.8439
+   E309L        tau=0.161 coverage min=0.9861 mean=0.9874 | singleton=0.8895
+   NIST_IN718   tau=0.035 coverage min=0.9849 mean=0.9911 | singleton=0.3598

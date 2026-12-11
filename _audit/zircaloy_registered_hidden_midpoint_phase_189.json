@@ -1,0 +1,77 @@
+{
+  "source_doi": "10.5281/zenodo.3785085",
+  "survey_sha256": "eb53fe4f371be2a7e4b2b5cc0b05daa4bc57ac065048d0ec86b824e302d40deb",
+  "keep": [
+    2,
+    6,
+    10,
+    14,
+    18,
+    22,
+    26,
+    30,
+    34,
+    38,
+    42,
+    46,
+    50,
+    54,
+    58
+  ],
+  "raw_ctf_layers": [
+    191,
+    195,
+    199,
+    203,
+    207,
+    211,
+    215,
+    219,
+    223,
+    227,
+    231,
+    235,
+    239,
+    243,
+    247
+  ],
+  "phase_ids": {
+    "unknown": 0,
+    "alpha": 1,
+    "beta": 2
+  },
+  "range_bytes_in_this_run": 32839361,
+  "role": "hidden_midpoint",
+  "windows": [
+    {
+      "origin_yx": [
+        8,
+        200
+      ],
+      "phase_volume": "data\\processed\\Zircaloy4Nb_phase_hidden_midpoint_189_8_200.npz",
+      "phase_volume_sha256": "58347509b1e597e5a77ef29a8161c4eacdd9dfa235d24c91a968819732ce514e",
+      "orientation_volume": "data\\processed\\Zircaloy4Nb_beta_visible_189_8_200.npz",
+      "orientation_volume_sha256": "d8ebc58cd8a94a4534f54b674df26418dc155289ca78da6745625f54828dec21",
+      "counts_0_1_2": [
+        3572,
+        8280,
+        49588
+      ]
+    },
+    {
+      "origin_yx": [
+        200,
+        200
+      ],
+      "phase_volume": "data\\processed\\Zircaloy4Nb_phase_hidden_midpoint_189_200_200.npz",
+      "phase_volume_sha256": "85e1361c69c339cca1581f5ea2dafea3dc07989c77eb2385fadd84a6be1cfcfe",
+      "orientation_volume": "data\\processed\\Zircaloy4Nb_beta_visible_189_200_200.npz",
+      "orientation_volume_sha256": "5001dd12385cd69bc1f4cf527e4317749e7b3a84f2e7351899f881a2478498ea",
+      "counts_0_1_2": [
+        2731,
+        8945,
+        49764
+      ]
+    }
+  ]
+}

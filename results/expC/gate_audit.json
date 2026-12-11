@@ -1,0 +1,56 @@
+{
+  "generated": "2026-12-03",
+  "protocol": "_audit/protocol_shell_cert_v1.json",
+  "gate_A": {
+    "status": "PASS_core",
+    "loso_r2": 0.7373,
+    "threshold": 0.65,
+    "external_beats_naive": "6/6 evaluable (clean data)",
+    "literal_7of9": "unreachable - Zircaloy/Al6016 excluded by frozen window criteria",
+    "law": "angle = 0.40214 * Pz * gb_contrast",
+    "beladi_window_corr": 0.985,
+    "contamination_incident": "first scan corrupted by concurrent file race; quarantined, rerun, refit; c robust (unchanged 0.402)"
+  },
+  "gate_B1": {
+    "status": "CLOSED_bounded",
+    "note": "closeout bounds show limited swap upside; consistent with protocol failure-tolerance; point recovery near physical transport ceiling"
+  },
+  "gate_B2": {
+    "status": "PASS_4of4",
+    "coverage_mean": 0.9413,
+    "coverage_min": 0.8704,
+    "set_size": 1.18,
+    "auroc_mean": 0.8679,
+    "auroc_min_Ti64": 0.6905,
+    "sv_interval": "PASS 0.958 >= 0.80 (24 windows)",
+    "warning": "HCP discrimination weak (Ti64 AUROC 0.69)",
+    "selfsup_note": "zero-3D-data self-calibration matches cross-specimen coverage with higher efficiency",
+    "c2_interval": "PASS 0.925 coverage over 120 window-offset pairs, width 0.089",
+    "downstream_properties": "Sv 0.958 + C2 0.925 -- property interval propagation complete"
+  },
+  "gate_B3": {
+    "status": "FAIL_negative_result",
+    "improvement_frac": 0.0033,
+    "wins": "12/19",
+    "interpretation": "uniform slicing near-optimal at these microstructure scales; adaptive value conditional on z-heterogeneity (corr 0.225, weak)",
+    "heterogeneity_boundary": "top-half hetero benefit +0.059 vs bottom -0.015"
+  },
+  "gate_C": {
+    "status": "PASS",
+    "download_bytes": 0,
+    "table": "results/expC/unified_beladi_benchmark.json"
+  },
+  "crc_note": "split-conformal lacks marginal guarantee for singleton/full design; CRC is the rigorous basis",
+  "rogsg_framing": "ROGSH sample-symmetry quotient is deliberate (authors' 2024 Acta); paper must frame as representation-space evaluation blindness, not author error",
+  "nist_sensitivity": {
+    "publisher": {
+      "base": 0.818,
+      "coverage": 0.877
+    },
+    "reseg_2deg": {
+      "base": 0.649,
+      "coverage": 0.711
+    },
+    "interpretation": "scope boundary: strong intragranular gradients require scale-consistent segmentation"
+  }
+}

@@ -1,0 +1,55 @@
+
+=== PureIron: shape (89, 196, 194), valid 0.556, grains 253 ===
+  even -> odd: n= 44  label agreement zero-shift 0.9539  best-shift 0.9555 (gain +0.0016)  mean misorientation zero-shift 3.22 deg, best-shift 3.14  | best shifts [((0, 0), 37), ((-1, 0), 6), ((3, 2), 1)]  nonzero shift in 16% of transitions
+  odd -> even: n= 44  label agreement zero-shift 0.9544  best-shift 0.9548 (gain +0.0004)  mean misorientation zero-shift 3.01 deg, best-shift 2.99  | best shifts [((0, 0), 40), ((-1, 0), 2), ((1, 0), 2)]  nonzero shift in 9% of transitions
+  zero-shift consecutive agreement: transitions starting at even z 0.9539, at odd z 0.9544; skip-one (z vs z+2) agreement 0.9125
+
+=== E309L: shape (120, 108, 131), valid 0.865, grains 94 ===
+  even -> odd: n= 60  label agreement zero-shift 0.9503  best-shift 0.9559 (gain +0.0056)  mean misorientation zero-shift 2.04 deg, best-shift 2.06  | best shifts [((0, -1), 19), ((0, -2), 15), ((0, -3), 15)]  nonzero shift in 90% of transitions
+  odd -> even: n= 59  label agreement zero-shift 0.9471  best-shift 0.9526 (gain +0.0055)  mean misorientation zero-shift 2.03 deg, best-shift 2.25  | best shifts [((0, -3), 18), ((0, -1), 18), ((0, 0), 9)]  nonzero shift in 85% of transitions
+  zero-shift consecutive agreement: transitions starting at even z 0.9503, at odd z 0.9471; skip-one (z vs z+2) agreement 0.8992
+
+=== NIST_IN718: shape (128, 128, 128), valid 1.000, grains 7128 ===
+  even -> odd: n= 64  label agreement zero-shift 0.8322  best-shift 0.8325 (gain +0.0003)  mean misorientation zero-shift 6.34 deg, best-shift 6.33  | best shifts [((0, 0), 61), ((1, 0), 3)]  nonzero shift in 5% of transitions
+  odd -> even: n= 63  label agreement zero-shift 0.8289  best-shift 0.8289 (gain +0.0000)  mean misorientation zero-shift 6.55 deg, best-shift 6.55  | best shifts [((0, 0), 63)]  nonzero shift in 0% of transitions
+  zero-shift consecutive agreement: transitions starting at even z 0.8322, at odd z 0.8289; skip-one (z vs z+2) agreement 0.7227
+
+=== BeladiFerrite: shape (68, 267, 234), valid 1.000, grains 2275 ===
+  even -> odd: n= 34  label agreement zero-shift 0.9018  best-shift 0.9051 (gain +0.0033)  mean misorientation zero-shift 6.70 deg, best-shift 6.27  | best shifts [((0, 0), 26), ((-1, 0), 6), ((1, 0), 2)]  nonzero shift in 24% of transitions
+  odd -> even: n= 33  label agreement zero-shift 0.8979  best-shift 0.9012 (gain +0.0032)  mean misorientation zero-shift 6.32 deg, best-shift 5.89  | best shifts [((0, 0), 19), ((-1, 0), 9), ((1, 0), 5)]  nonzero shift in 42% of transitions
+  zero-shift consecutive agreement: transitions starting at even z 0.9018, at odd z 0.8979; skip-one (z vs z+2) agreement 0.8118
+
+=== SmallIN100: shape (64, 80, 80), valid 1.000, grains 404 ===
+  even -> odd: n= 32  label agreement zero-shift 0.8923  best-shift 0.8971 (gain +0.0048)  mean misorientation zero-shift 13.05 deg, best-shift 12.11  | best shifts [((0, 0), 20), ((1, 0), 6), ((-1, 0), 5)]  nonzero shift in 38% of transitions
+  odd -> even: n= 31  label agreement zero-shift 0.8861  best-shift 0.8917 (gain +0.0056)  mean misorientation zero-shift 12.26 deg, best-shift 11.58  | best shifts [((0, 0), 17), ((1, 0), 7), ((-1, 0), 4)]  nonzero shift in 45% of transitions
+  zero-shift consecutive agreement: transitions starting at even z 0.8923, at odd z 0.8861; skip-one (z vs z+2) agreement 0.7926
+
+=== AA6014_IA_interior: shape (64, 64, 384), valid 0.989, grains 117 ===
+  even -> odd: n= 32  label agreement zero-shift 0.9637  best-shift 0.9639 (gain +0.0002)  mean misorientation zero-shift 2.54 deg, best-shift 2.51  | best shifts [((0, 0), 29), ((-1, 0), 1), ((0, 1), 1)]  nonzero shift in 9% of transitions
+  odd -> even: n= 31  label agreement zero-shift 0.9633  best-shift 0.9635 (gain +0.0002)  mean misorientation zero-shift 2.60 deg, best-shift 2.54  | best shifts [((0, 0), 27), ((-1, 0), 3), ((1, 0), 1)]  nonzero shift in 13% of transitions
+  zero-shift consecutive agreement: transitions starting at even z 0.9637, at odd z 0.9633; skip-one (z vs z+2) agreement 0.9234
+
+=== AA6014_NoIA: shape (64, 64, 384), valid 0.768, grains 156 ===
+  even -> odd: n= 32  label agreement zero-shift 0.9708  best-shift 0.9719 (gain +0.0010)  mean misorientation zero-shift 2.86 deg, best-shift 2.75  | best shifts [((0, 0), 30), ((-2, 1), 1), ((1, 0), 1)]  nonzero shift in 6% of transitions
+  odd -> even: n= 31  label agreement zero-shift 0.9718  best-shift 0.9721 (gain +0.0002)  mean misorientation zero-shift 2.56 deg, best-shift 2.51  | best shifts [((0, 0), 30), ((-1, 0), 1)]  nonzero shift in 3% of transitions
+  zero-shift consecutive agreement: transitions starting at even z 0.9708, at odd z 0.9718; skip-one (z vs z+2) agreement 0.9389
+
+=== Ti64BisQue: shape (64, 64, 64), valid 1.000, grains 170 ===
+  even -> odd: n= 32  label agreement zero-shift 0.8624  best-shift 0.8626 (gain +0.0003)  mean misorientation zero-shift 5.61 deg, best-shift 5.59  | best shifts [((0, 0), 29), ((1, 0), 2), ((-1, 0), 1)]  nonzero shift in 9% of transitions
+  odd -> even: n= 31  label agreement zero-shift 0.8735  best-shift 0.8740 (gain +0.0004)  mean misorientation zero-shift 5.28 deg, best-shift 5.35  | best shifts [((0, 0), 27), ((1, 0), 4)]  nonzero shift in 13% of transitions
+  zero-shift consecutive agreement: transitions starting at even z 0.8624, at odd z 0.8735; skip-one (z vs z+2) agreement 0.7528
+
+=== Al1050: shape (64, 103, 109), valid 0.999, grains 105 ===
+  even -> odd: n= 32  label agreement zero-shift 0.9512  best-shift 0.9512 (gain +0.0000)  mean misorientation zero-shift 1.80 deg, best-shift 1.80  | best shifts [((0, 0), 32)]  nonzero shift in 0% of transitions
+  odd -> even: n= 31  label agreement zero-shift 0.9495  best-shift 0.9495 (gain +0.0000)  mean misorientation zero-shift 1.76 deg, best-shift 1.76  | best shifts [((0, 0), 31)]  nonzero shift in 0% of transitions
+  zero-shift consecutive agreement: transitions starting at even z 0.9512, at odd z 0.9495; skip-one (z vs z+2) agreement 0.9099
+
+=== Zircaloy_beta_189_200_200: shape (64, 64, 64), valid 0.808, grains 26 ===
+  even -> odd: n= 32  label agreement zero-shift 0.9915  best-shift 0.9928 (gain +0.0013)  mean misorientation zero-shift 7.82 deg, best-shift 8.30  | best shifts [((0, 0), 11), ((-3, -3), 8), ((-1, 0), 4)]  nonzero shift in 66% of transitions
+  odd -> even: n= 31  label agreement zero-shift 0.9952  best-shift 0.9959 (gain +0.0008)  mean misorientation zero-shift 6.59 deg, best-shift 7.22  | best shifts [((0, 0), 9), ((-3, -3), 9), ((-1, 0), 4)]  nonzero shift in 71% of transitions
+  zero-shift consecutive agreement: transitions starting at even z 0.9915, at odd z 0.9952; skip-one (z vs z+2) agreement 0.9851
+
+=== Zircaloy_beta_189_8_200: shape (64, 64, 64), valid 0.807, grains 20 ===
+  even -> odd: n= 32  label agreement zero-shift 0.9845  best-shift 0.9855 (gain +0.0011)  mean misorientation zero-shift 7.44 deg, best-shift 8.99  | best shifts [((-3, -3), 16), ((0, 0), 7), ((1, 0), 2)]  nonzero shift in 78% of transitions
+  odd -> even: n= 31  label agreement zero-shift 0.9924  best-shift 0.9943 (gain +0.0018)  mean misorientation zero-shift 7.00 deg, best-shift 8.50  | best shifts [((-3, -3), 15), ((0, 0), 3), ((1, 0), 2)]  nonzero shift in 90% of transitions
+  zero-shift consecutive agreement: transitions starting at even z 0.9845, at odd z 0.9924; skip-one (z vs z+2) agreement 0.9746

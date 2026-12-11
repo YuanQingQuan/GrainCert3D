@@ -1,0 +1,36 @@
+
+=== OOF fold holdout=PureIron ===
+C:\Users\13519\AppData\Roaming\Python\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+  [ep 01/14] loss=0.4366 (11.6s)
+  [ep 04/14] loss=0.4039 (47.8s)
+  [ep 08/14] loss=0.3863 (122.6s)
+  [ep 12/14] loss=0.3769 (163.6s)
+  trained in 187s
+  PureIron_w0_128_64: {'n_pairs': 329948, 'n_vox': 158246, 'acc_base': 0.9563148617744446, 'acc_symm': 0.955208957195282}
+  PureIron_w0_64_0: {'n_pairs': 315120, 'n_vox': 156228, 'acc_base': 0.9071677327156067, 'acc_symm': 0.9083327054977417}
+  PureIron_w0_64_64: {'n_pairs': 377297, 'n_vox': 188988, 'acc_base': 0.9081952571868896, 'acc_symm': 0.9098831415176392}
+
+=== OOF fold holdout=E309L ===
+  [ep 01/14] loss=0.4472 (26.3s)
+  [ep 04/14] loss=0.4128 (108.2s)
+  [ep 08/14] loss=0.3899 (370.6s)
+  [ep 12/14] loss=0.3786 (499.0s)
+  trained in 522s
+  E309L_w0_0_0: {'n_pairs': 343995, 'n_vox': 172058, 'acc_base': 0.9523416757583618, 'acc_symm': 0.9497901797294617}
+  E309L_w0_0_64: {'n_pairs': 363313, 'n_vox': 181988, 'acc_base': 0.9585961699485779, 'acc_symm': 0.9574092626571655}
+
+=== OOF fold holdout=NIST_IN718 ===
+  [ep 01/14] loss=0.2233 (5.2s)
+  [ep 04/14] loss=0.1743 (20.5s)
+  [ep 08/14] loss=0.1553 (40.7s)
+  [ep 12/14] loss=0.1449 (61.2s)
+  trained in 72s
+  NIST_IN718_w0_0_0: {'n_pairs': 379008, 'n_vox': 192512, 'acc_base': 0.8177775740623474, 'acc_symm': 0.7985579967498779}
+  NIST_IN718_w0_0_64: {'n_pairs': 379008, 'n_vox': 192512, 'acc_base': 0.8418072462081909, 'acc_symm': 0.8174139857292175}
+  NIST_IN718_w0_64_0: {'n_pairs': 379008, 'n_vox': 192512, 'acc_base': 0.8583828806877136, 'acc_symm': 0.8392048478126526}
+  NIST_IN718_w0_64_64: {'n_pairs': 379008, 'n_vox': 192512, 'acc_base': 0.8555206656455994, 'acc_symm': 0.8261043429374695}
+  NIST_IN718_w64_0_0: {'n_pairs': 379008, 'n_vox': 192512, 'acc_base': 0.8370387554168701, 'acc_symm': 0.8200891613960266}
+  NIST_IN718_w64_0_64: {'n_pairs': 379008, 'n_vox': 192512, 'acc_base': 0.8188061118125916, 'acc_symm': 0.8048485517501831}
+  NIST_IN718_w64_64_0: {'n_pairs': 379008, 'n_vox': 192512, 'acc_base': 0.8018201589584351, 'acc_symm': 0.784704327583313}
+  NIST_IN718_w64_64_64: {'n_pairs': 379008, 'n_vox': 192512, 'acc_base': 0.8610528111457825, 'acc_symm': 0.839038610458374}

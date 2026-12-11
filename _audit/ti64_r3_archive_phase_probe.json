@@ -1,0 +1,50 @@
+{
+  "source_doi": "10.17632/c5x7ckcfsp.1",
+  "archive_metadata": {
+    "id": "c1442ed1-80fa-49ae-97a6-ab8631c19fbd",
+    "sha256_hash": "35a96065797d43deca62556dd4ab1b0f2a6bf8f22869d01778527dcb13ad0400",
+    "content_type": "application/x-zip-compressed",
+    "size": 669661609,
+    "created_date": "2021-07-06T16:56:25.653Z",
+    "download_url": "https://data.mendeley.com/public-files/datasets/c5x7ckcfsp/files/a352a325-dbb1-4ced-8177-464f9bb62e84/file_downloaded",
+    "view_url": "https://data.mendeley.com/public-files/datasets/c5x7ckcfsp/files/a352a325-dbb1-4ced-8177-464f9bb62e84/file_viewed",
+    "download_expiry_time": "2126-11-28T21:53:17.991646183Z"
+  },
+  "layer_count": 201,
+  "phase_header_samples": [
+    {
+      "name": "R3_mid_redo 6.ctf",
+      "prefix_bytes": 262144,
+      "method": 9,
+      "phase_counts_in_prefix": {
+        "1": 11238,
+        "0": 2413
+      },
+      "source_crc32": 1961538875,
+      "header": "Channel Text File\r\nPrj\t\r\nAuthor\t\r\nJobMode\tGrid\r\nXCells\t441\r\nYCells\t400\r\nXStep\t0.0999\r\nYStep\t0.0999\r\nAcqE1\t0.0000\r\nAcqE2\t0.0000\r\nAcqE3\t0.0000\r\nEuler angles refer to Sample Coordinate system (CS0)!\tMag\t6851.0000\tCoverage\t77\tDevice\t0\tKV\t15.0000\tTiltAngle\t69.9938\tTiltAxis\t0\tDetectorOrientationE1\t1.9417\tDetectorOrientationE2\t92.9078\tDetectorOrientationE3\t3.4659\tWorkingDistance\t4.0835\tInsertionDistance\t175.0\r\nPhases\t1\r\n2.954;2.954;4.729\t90.000;90.000;120.000\tTi-Hex\t9\t0\t\t\t[Titanhex v3.cry]\r\n"
+    },
+    {
+      "name": "R3_mid_redo 106.ctf",
+      "prefix_bytes": 262144,
+      "method": 9,
+      "phase_counts_in_prefix": {
+        "0": 765,
+        "1": 12162
+      },
+      "source_crc32": 2213069178,
+      "header": "Channel Text File\r\nPrj\t\r\nAuthor\t\r\nJobMode\tGrid\r\nXCells\t440\r\nYCells\t400\r\nXStep\t0.1002\r\nYStep\t0.1002\r\nAcqE1\t0.0000\r\nAcqE2\t0.0000\r\nAcqE3\t0.0000\r\nEuler angles refer to Sample Coordinate system (CS0)!\tMag\t6851.0000\tCoverage\t87\tDevice\t0\tKV\t15.0000\tTiltAngle\t69.9952\tTiltAxis\t0\tDetectorOrientationE1\t1.9417\tDetectorOrientationE2\t92.9078\tDetectorOrientationE3\t3.4659\tWorkingDistance\t4.0835\tInsertionDistance\t175.0\r\nPhases\t1\r\n2.954;2.954;4.729\t90.000;90.000;120.000\tTi-Hex\t9\t0\t\t\t[Titanhex v3.cry]\r\n"
+    },
+    {
+      "name": "R3_mid_redo 206.ctf",
+      "prefix_bytes": 262144,
+      "method": 9,
+      "phase_counts_in_prefix": {
+        "1": 12101,
+        "0": 777
+      },
+      "source_crc32": 1008804557,
+      "header": "Channel Text File\r\nPrj\t\r\nAuthor\t\r\nJobMode\tGrid\r\nXCells\t441\r\nYCells\t400\r\nXStep\t0.1002\r\nYStep\t0.1002\r\nAcqE1\t0.0000\r\nAcqE2\t0.0000\r\nAcqE3\t0.0000\r\nEuler angles refer to Sample Coordinate system (CS0)!\tMag\t6851.0000\tCoverage\t80\tDevice\t0\tKV\t15.0000\tTiltAngle\t69.9952\tTiltAxis\t0\tDetectorOrientationE1\t1.9417\tDetectorOrientationE2\t92.9078\tDetectorOrientationE3\t3.4659\tWorkingDistance\t4.0835\tInsertionDistance\t175.0\r\nPhases\t1\r\n2.954;2.954;4.729\t90.000;90.000;120.000\tTi-Hex\t9\t0\t\t\t[Titanhex v3.cry]\r\n"
+    }
+  ],
+  "archive_bytes": 669661609
+}

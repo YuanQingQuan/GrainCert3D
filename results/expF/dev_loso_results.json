@@ -1,0 +1,419 @@
+{
+  "loso": {
+    "PureIron": {
+      "acc_base": 0.923892617225647,
+      "acc_symm": 0.9239505926767985,
+      "ang_base": 3.4424226681391397,
+      "ang_symm": 3.3732128143310547,
+      "strict_f1_base": 0.35468432776491055,
+      "strict_f1_symm": 0.36893250294617214,
+      "auroc_win": 0.9177279919700086,
+      "auroc_c1": 0.9180186683787906
+    },
+    "E309L": {
+      "acc_base": 0.9554689228534698,
+      "acc_symm": 0.9556572139263153,
+      "ang_base": 1.2528297305107117,
+      "ang_symm": 1.1739356517791748,
+      "strict_f1_base": 0.37988960504895297,
+      "strict_f1_symm": 0.4165156437885297,
+      "auroc_win": 0.9390860726875858,
+      "auroc_c1": 0.9404560143811513
+    },
+    "NIST_IN718": {
+      "acc_base": 0.8365257754921913,
+      "acc_symm": 0.8111357912421227,
+      "ang_base": 6.093682885169983,
+      "ang_symm": 6.747188329696655,
+      "strict_f1_base": 0.3660765312527218,
+      "strict_f1_symm": 0.3453816269729066,
+      "auroc_win": 0.8408397859825721,
+      "auroc_c1": 0.814265764550743
+    }
+  },
+  "pair_loso_10": {
+    "PureIron_w0_128_64": {
+      "n_spurious": 6012,
+      "spurious_flagged_vox": 0.18446440452428475,
+      "spurious_flagged_pair_crc": 0.5397538256819694,
+      "certified_pair_frac": 0.9767511361310798,
+      "certified_boundary_pair_frac": 0.5360478539196138,
+      "certified_pair_err_gt5": 0.026077037174993184,
+      "certified_pair_gerr_mean": 1.0263519287109375,
+      "uncertified_pair_gerr_mean": 18.736188888549805,
+      "grad_interval_coverage": 0.1667018577651595,
+      "grad_interval_width": 6.680000305175781
+    },
+    "PureIron_w0_64_0": {
+      "n_spurious": 6864,
+      "spurious_flagged_vox": 0.25990675990675993,
+      "spurious_flagged_pair_crc": 0.6268939393939394,
+      "certified_pair_frac": 0.965234634920844,
+      "certified_boundary_pair_frac": 0.4425486793907846,
+      "certified_pair_err_gt5": 0.029686988096538167,
+      "certified_pair_gerr_mean": 1.309648036956787,
+      "uncertified_pair_gerr_mean": 19.220396041870117,
+      "grad_interval_coverage": 0.25509753671214647,
+      "grad_interval_width": 11.006936073303223
+    },
+    "PureIron_w0_64_64": {
+      "n_spurious": 8582,
+      "spurious_flagged_vox": 0.24796084828711257,
+      "spurious_flagged_pair_crc": 0.6109298531810766,
+      "certified_pair_frac": 0.9645558877213217,
+      "certified_boundary_pair_frac": 0.4586786284497833,
+      "certified_pair_err_gt5": 0.03730495133830244,
+      "certified_pair_gerr_mean": 1.7013806104660034,
+      "uncertified_pair_gerr_mean": 19.800283432006836,
+      "grad_interval_coverage": 0.2787354367677581,
+      "grad_interval_width": 13.178141593933105
+    },
+    "E309L_w0_0_0": {
+      "n_spurious": 4727,
+      "spurious_flagged_vox": 0.30399830759466895,
+      "spurious_flagged_pair_crc": 0.751427966998096,
+      "certified_pair_frac": 0.9583167511122463,
+      "certified_boundary_pair_frac": 0.2499163599866176,
+      "certified_pair_err_gt5": 0.024554422306312003,
+      "certified_pair_gerr_mean": 0.6355414986610413,
+      "uncertified_pair_gerr_mean": 8.834542274475098,
+      "grad_interval_coverage": 0.258038169797984,
+      "grad_interval_width": 5.207953453063965
+    },
+    "E309L_w0_0_64": {
+      "n_spurious": 4100,
+      "spurious_flagged_vox": 0.3224390243902439,
+      "spurious_flagged_pair_crc": 0.7180487804878048,
+      "certified_pair_frac": 0.9660188987007143,
+      "certified_boundary_pair_frac": 0.29967341606792947,
+      "certified_pair_err_gt5": 0.026244770696687306,
+      "certified_pair_gerr_mean": 0.5975788831710815,
+      "uncertified_pair_gerr_mean": 8.27011775970459,
+      "grad_interval_coverage": 0.22313965914843353,
+      "grad_interval_width": 4.06790828704834
+    },
+    "NIST_IN718_w0_0_0": {
+      "n_spurious": 24528,
+      "spurious_flagged_vox": 0.6802429876060013,
+      "spurious_flagged_pair_crc": 0.8755300065231572,
+      "certified_pair_frac": 0.7443589581222559,
+      "certified_boundary_pair_frac": 0.1714510183114764,
+      "certified_pair_err_gt5": 0.10773151659943711,
+      "certified_pair_gerr_mean": 4.120028018951416,
+      "uncertified_pair_gerr_mean": 16.138957977294922,
+      "grad_interval_coverage": 0.6070056568726782,
+      "grad_interval_width": 26.416851043701172
+    },
+    "NIST_IN718_w0_0_64": {
+      "n_spurious": 23280,
+      "spurious_flagged_vox": 0.6656357388316151,
+      "spurious_flagged_pair_crc": 0.8775343642611684,
+      "certified_pair_frac": 0.7459605074299224,
+      "certified_boundary_pair_frac": 0.1591733930944212,
+      "certified_pair_err_gt5": 0.1169263418516226,
+      "certified_pair_gerr_mean": 4.097662925720215,
+      "uncertified_pair_gerr_mean": 16.133892059326172,
+      "grad_interval_coverage": 0.6021508780817292,
+      "grad_interval_width": 25.594411849975586
+    },
+    "NIST_IN718_w0_64_0": {
+      "n_spurious": 24026,
+      "spurious_flagged_vox": 0.6174560892366603,
+      "spurious_flagged_pair_crc": 0.8535336718554899,
+      "certified_pair_frac": 0.746543608578183,
+      "certified_boundary_pair_frac": 0.1916870327774583,
+      "certified_pair_err_gt5": 0.1087734055261428,
+      "certified_pair_gerr_mean": 4.257144927978516,
+      "uncertified_pair_gerr_mean": 16.127456665039062,
+      "grad_interval_coverage": 0.6336066784869976,
+      "grad_interval_width": 28.09070587158203
+    },
+    "NIST_IN718_w0_64_64": {
+      "n_spurious": 23229,
+      "spurious_flagged_vox": 0.6337336949502776,
+      "spurious_flagged_pair_crc": 0.8562142149898834,
+      "certified_pair_frac": 0.756939167510976,
+      "certified_boundary_pair_frac": 0.1959409594095941,
+      "certified_pair_err_gt5": 0.12141756655953934,
+      "certified_pair_gerr_mean": 4.090075492858887,
+      "uncertified_pair_gerr_mean": 15.6834716796875,
+      "grad_interval_coverage": 0.6243298294495103,
+      "grad_interval_width": 25.068376541137695
+    },
+    "NIST_IN718_w64_0_0": {
+      "n_spurious": 22046,
+      "spurious_flagged_vox": 0.6792161843418307,
+      "spurious_flagged_pair_crc": 0.88015966615259,
+      "certified_pair_frac": 0.7658308004052685,
+      "certified_boundary_pair_frac": 0.1686168683226791,
+      "certified_pair_err_gt5": 0.10901755691527479,
+      "certified_pair_gerr_mean": 3.733311176300049,
+      "uncertified_pair_gerr_mean": 14.848454475402832,
+      "grad_interval_coverage": 0.5789693093549476,
+      "grad_interval_width": 22.79485321044922
+    },
+    "NIST_IN718_w64_0_64": {
+      "n_spurious": 26519,
+      "spurious_flagged_vox": 0.6858101738376259,
+      "spurious_flagged_pair_crc": 0.8904558995437234,
+      "certified_pair_frac": 0.7291851359338062,
+      "certified_boundary_pair_frac": 0.15213100658550407,
+      "certified_pair_err_gt5": 0.11726436224295954,
+      "certified_pair_gerr_mean": 4.242412090301514,
+      "uncertified_pair_gerr_mean": 15.278815269470215,
+      "grad_interval_coverage": 0.6420075565687268,
+      "grad_interval_width": 26.235261917114258
+    },
+    "NIST_IN718_w64_64_0": {
+      "n_spurious": 28130,
+      "spurious_flagged_vox": 0.6983291859225027,
+      "spurious_flagged_pair_crc": 0.8935655883398507,
+      "certified_pair_frac": 0.7085760722728808,
+      "certified_boundary_pair_frac": 0.14119362220417805,
+      "certified_pair_err_gt5": 0.12328899745304517,
+      "certified_pair_gerr_mean": 4.5226006507873535,
+      "uncertified_pair_gerr_mean": 15.96900463104248,
+      "grad_interval_coverage": 0.657461056231003,
+      "grad_interval_width": 28.510705947875977
+    },
+    "NIST_IN718_w64_64_64": {
+      "n_spurious": 20649,
+      "spurious_flagged_vox": 0.63712528451741,
+      "spurious_flagged_pair_crc": 0.866531066879752,
+      "certified_pair_frac": 0.8001150371496116,
+      "certified_boundary_pair_frac": 0.16969847375604913,
+      "certified_pair_err_gt5": 0.10478153338829349,
+      "certified_pair_gerr_mean": 3.806478500366211,
+      "uncertified_pair_gerr_mean": 16.515565872192383,
+      "grad_interval_coverage": 0.5422339370145222,
+      "grad_interval_width": 22.66718864440918
+    }
+  },
+  "pair_loso_05": {
+    "PureIron_w0_128_64": {
+      "n_spurious": 6012,
+      "spurious_flagged_vox": 0.18446440452428475,
+      "spurious_flagged_pair_crc": 0.6884564204923487,
+      "certified_pair_frac": 0.9598171795363221,
+      "certified_boundary_pair_frac": 0.3808374435932417,
+      "certified_pair_err_gt5": 0.021291285498167344,
+      "certified_pair_gerr_mean": 0.8464823961257935,
+      "uncertified_pair_gerr_mean": 15.569269180297852,
+      "grad_interval_coverage": 0.1667018577651595,
+      "grad_interval_width": 6.680000305175781
+    },
+    "PureIron_w0_64_0": {
+      "n_spurious": 6864,
+      "spurious_flagged_vox": 0.25990675990675993,
+      "spurious_flagged_pair_crc": 0.7564102564102564,
+      "certified_pair_frac": 0.9392050807370758,
+      "certified_boundary_pair_frac": 0.3094274146905726,
+      "certified_pair_err_gt5": 0.024677155743857017,
+      "certified_pair_gerr_mean": 1.1035410165786743,
+      "uncertified_pair_gerr_mean": 14.735942840576172,
+      "grad_interval_coverage": 0.25509753671214647,
+      "grad_interval_width": 11.006936073303223
+    },
+    "PureIron_w0_64_64": {
+      "n_spurious": 8582,
+      "spurious_flagged_vox": 0.24796084828711257,
+      "spurious_flagged_pair_crc": 0.7594966208343044,
+      "certified_pair_frac": 0.934718092818419,
+      "certified_boundary_pair_frac": 0.30875085531817836,
+      "certified_pair_err_gt5": 0.03173545349250048,
+      "certified_pair_gerr_mean": 1.4829261302947998,
+      "uncertified_pair_gerr_mean": 14.655855178833008,
+      "grad_interval_coverage": 0.2787354367677581,
+      "grad_interval_width": 13.178141593933105
+    },
+    "E309L_w0_0_0": {
+      "n_spurious": 4727,
+      "spurious_flagged_vox": 0.30399830759466895,
+      "spurious_flagged_pair_crc": 0.8627036175163951,
+      "certified_pair_frac": 0.92869149940898,
+      "certified_boundary_pair_frac": 0.14163042266086762,
+      "certified_pair_err_gt5": 0.01945339882825492,
+      "certified_pair_gerr_mean": 0.525995671749115,
+      "uncertified_pair_gerr_mean": 6.854928970336914,
+      "grad_interval_coverage": 0.258038169797984,
+      "grad_interval_width": 5.207953453063965
+    },
+    "E309L_w0_0_64": {
+      "n_spurious": 4100,
+      "spurious_flagged_vox": 0.3224390243902439,
+      "spurious_flagged_pair_crc": 0.817560975609756,
+      "certified_pair_frac": 0.9441841498396986,
+      "certified_boundary_pair_frac": 0.19111691704768125,
+      "certified_pair_err_gt5": 0.022071110078544558,
+      "certified_pair_gerr_mean": 0.5190639495849609,
+      "uncertified_pair_gerr_mean": 6.5968403816223145,
+      "grad_interval_coverage": 0.22313965914843353,
+      "grad_interval_width": 4.06790828704834
+    },
+    "NIST_IN718_w0_0_0": {
+      "n_spurious": 24528,
+      "spurious_flagged_vox": 0.6802429876060013,
+      "spurious_flagged_pair_crc": 0.943900848010437,
+      "certified_pair_frac": 0.6835211921648092,
+      "certified_boundary_pair_frac": 0.08247215003726759,
+      "certified_pair_err_gt5": 0.0883424689261175,
+      "certified_pair_gerr_mean": 3.476982593536377,
+      "uncertified_pair_gerr_mean": 15.217347145080566,
+      "grad_interval_coverage": 0.6070056568726782,
+      "grad_interval_width": 26.416851043701172
+    },
+    "NIST_IN718_w0_0_64": {
+      "n_spurious": 23280,
+      "spurious_flagged_vox": 0.6656357388316151,
+      "spurious_flagged_pair_crc": 0.9454037800687285,
+      "certified_pair_frac": 0.6851834262073624,
+      "certified_boundary_pair_frac": 0.07720683021636951,
+      "certified_pair_err_gt5": 0.09795525434171512,
+      "certified_pair_gerr_mean": 3.4788320064544678,
+      "uncertified_pair_gerr_mean": 15.157088279724121,
+      "grad_interval_coverage": 0.6021508780817292,
+      "grad_interval_width": 25.594411849975586
+    },
+    "NIST_IN718_w0_64_0": {
+      "n_spurious": 24026,
+      "spurious_flagged_vox": 0.6174560892366603,
+      "spurious_flagged_pair_crc": 0.9368600682593856,
+      "certified_pair_frac": 0.678563513171226,
+      "certified_boundary_pair_frac": 0.0886105520414031,
+      "certified_pair_err_gt5": 0.08738981495522609,
+      "certified_pair_gerr_mean": 3.547934055328369,
+      "uncertified_pair_gerr_mean": 15.114191055297852,
+      "grad_interval_coverage": 0.6336066784869976,
+      "grad_interval_width": 28.09070587158203
+    },
+    "NIST_IN718_w0_64_64": {
+      "n_spurious": 23229,
+      "spurious_flagged_vox": 0.6337336949502776,
+      "spurious_flagged_pair_crc": 0.9362865383787508,
+      "certified_pair_frac": 0.6917716776426883,
+      "certified_boundary_pair_frac": 0.09572732569430957,
+      "certified_pair_err_gt5": 0.10186241117980678,
+      "certified_pair_gerr_mean": 3.484203815460205,
+      "uncertified_pair_gerr_mean": 14.59211254119873,
+      "grad_interval_coverage": 0.6243298294495103,
+      "grad_interval_width": 25.068376541137695
+    },
+    "NIST_IN718_w64_0_0": {
+      "n_spurious": 22046,
+      "spurious_flagged_vox": 0.6792161843418307,
+      "spurious_flagged_pair_crc": 0.9454776376666969,
+      "certified_pair_frac": 0.7077950861195542,
+      "certified_boundary_pair_frac": 0.08235085934216638,
+      "certified_pair_err_gt5": 0.09133676284201894,
+      "certified_pair_gerr_mean": 3.2055251598358154,
+      "uncertified_pair_gerr_mean": 13.91927433013916,
+      "grad_interval_coverage": 0.5789693093549476,
+      "grad_interval_width": 22.79485321044922
+    },
+    "NIST_IN718_w64_0_64": {
+      "n_spurious": 26519,
+      "spurious_flagged_vox": 0.6858101738376259,
+      "spurious_flagged_pair_crc": 0.9502997850597684,
+      "certified_pair_frac": 0.6657748649105032,
+      "certified_boundary_pair_frac": 0.0711703437359545,
+      "certified_pair_err_gt5": 0.09768005896946111,
+      "certified_pair_gerr_mean": 3.6679725646972656,
+      "uncertified_pair_gerr_mean": 14.329233169555664,
+      "grad_interval_coverage": 0.6420075565687268,
+      "grad_interval_width": 26.235261917114258
+    },
+    "NIST_IN718_w64_64_0": {
+      "n_spurious": 28130,
+      "spurious_flagged_vox": 0.6983291859225027,
+      "spurious_flagged_pair_crc": 0.9531105581230004,
+      "certified_pair_frac": 0.6455378250591016,
+      "certified_boundary_pair_frac": 0.06529120838562043,
+      "certified_pair_err_gt5": 0.10302700846875715,
+      "certified_pair_gerr_mean": 3.8689539432525635,
+      "uncertified_pair_gerr_mean": 15.123759269714355,
+      "grad_interval_coverage": 0.657461056231003,
+      "grad_interval_width": 28.510705947875977
+    },
+    "NIST_IN718_w64_64_64": {
+      "n_spurious": 20649,
+      "spurious_flagged_vox": 0.63712528451741,
+      "spurious_flagged_pair_crc": 0.9372366700566613,
+      "certified_pair_frac": 0.747430133400878,
+      "certified_boundary_pair_frac": 0.0816230301526244,
+      "certified_pair_err_gt5": 0.08893258307975797,
+      "certified_pair_gerr_mean": 3.2594261169433594,
+      "uncertified_pair_gerr_mean": 15.483400344848633,
+      "grad_interval_coverage": 0.5422339370145222,
+      "grad_interval_width": 22.66718864440918
+    }
+  },
+  "freeze": {
+    "version": "expF_symmshell3d_v2",
+    "model_ckpt": "data\\processed\\symmshell_dev\\frozen_symmshell3d.pt",
+    "model_sha256": "3eace71f134c46e1b7a2fcee63a8000278d21df20c1a91ed1dd27ea246ca26f7",
+    "n_params": 152259,
+    "dim": 48,
+    "n_blocks": 4,
+    "topk": 4,
+    "swap_margin": 0.4,
+    "alpha": 0.1,
+    "tau_vox_crc": 0.5150452261306533,
+    "qhat_split": 0.4503088593482971,
+    "tau_pair_crc_10": {
+      "boundary": 0.56,
+      "interior": 0.5
+    },
+    "tau_pair_crc_05": {
+      "boundary": 0.606,
+      "interior": 0.559
+    },
+    "dev_loso": {
+      "PureIron": {
+        "acc_base": 0.923892617225647,
+        "acc_symm": 0.9239505926767985,
+        "ang_base": 3.4424226681391397,
+        "ang_symm": 3.3732128143310547,
+        "strict_f1_base": 0.35468432776491055,
+        "strict_f1_symm": 0.36893250294617214,
+        "auroc_win": 0.9177279919700086,
+        "auroc_c1": 0.9180186683787906
+      },
+      "E309L": {
+        "acc_base": 0.9554689228534698,
+        "acc_symm": 0.9556572139263153,
+        "ang_base": 1.2528297305107117,
+        "ang_symm": 1.1739356517791748,
+        "strict_f1_base": 0.37988960504895297,
+        "strict_f1_symm": 0.4165156437885297,
+        "auroc_win": 0.9390860726875858,
+        "auroc_c1": 0.9404560143811513
+      },
+      "NIST_IN718": {
+        "acc_base": 0.8365257754921913,
+        "acc_symm": 0.8111357912421227,
+        "ang_base": 6.093682885169983,
+        "ang_symm": 6.747188329696655,
+        "strict_f1_base": 0.3660765312527218,
+        "strict_f1_symm": 0.3453816269729066,
+        "auroc_win": 0.8408397859825721,
+        "auroc_c1": 0.814265764550743
+      }
+    },
+    "dev_pair_loso_10": {
+      "spurious_flagged_vox": 0.5089475910728457,
+      "spurious_flagged_pair_crc": 0.7877368341760386,
+      "certified_pair_err_gt5": 0.08100534231916523,
+      "certified_pair_frac": 0.8329528150760853,
+      "grad_interval_coverage": 0.4668828894039689,
+      "grad_interval_width": 18.886099595289963
+    },
+    "dev_pair_loso_05": {
+      "spurious_flagged_vox": 0.5089475910728457,
+      "spurious_flagged_pair_crc": 0.8794772135758837,
+      "certified_pair_err_gt5": 0.06736575126186037,
+      "certified_pair_frac": 0.7855533631551245,
+      "grad_interval_coverage": 0.4668828894039689,
+      "grad_interval_width": 18.886099595289963
+    }
+  }
+}

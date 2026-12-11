@@ -1,0 +1,101 @@
+{
+ "total_bytes": 855181573,
+ "entries": [
+  {
+   "name": "3D-EBSD and DCT datasets of a fully recrystallized/DCT_Pure Iron/DCT-PureIron.h5",
+   "method": 8,
+   "csize": 285550875,
+   "usize": 2031438742,
+   "offset": 569628331,
+   "crc": 41570960
+  },
+  {
+   "name": "3D-EBSD and DCT datasets of a fully recrystallized/DCT_Pure Iron/DCT-PureIron-InputForD3d.dream3d",
+   "method": 8,
+   "csize": 25297426,
+   "usize": 1239427693,
+   "offset": 544330762,
+   "crc": 1124920974
+  },
+  {
+   "name": "3D-EBSD and DCT datasets of a fully recrystallized/DCT_E309L/DCT-E309L.h5",
+   "method": 8,
+   "csize": 486388676,
+   "usize": 605173028,
+   "offset": 57937648,
+   "crc": 2316971673
+  },
+  {
+   "name": "3D-EBSD and DCT datasets of a fully recrystallized/3D-EBSD_Pure Iron/PureIron.h5ebsd",
+   "method": 8,
+   "csize": 34187145,
+   "usize": 193770349,
+   "offset": 22477554,
+   "crc": 1291405313
+  },
+  {
+   "name": "3D-EBSD and DCT datasets of a fully recrystallized/3D-EBSD_E309L/E309L.h5ebsd",
+   "method": 8,
+   "csize": 22472038,
+   "usize": 83895295,
+   "offset": 0,
+   "crc": 3053934446
+  },
+  {
+   "name": "3D-EBSD and DCT datasets of a fully recrystallized/DCT_E309L/DCT-E309L-InputForD3d.dream3d",
+   "method": 8,
+   "csize": 1262797,
+   "usize": 42485654,
+   "offset": 56674715,
+   "crc": 1247088048
+  },
+  {
+   "name": "3D-EBSD and DCT datasets of a fully recrystallized/3D-EBSD_E309L/3D-EBSD-E309L-Pipeline.json",
+   "method": 8,
+   "csize": 5255,
+   "usize": 71169,
+   "offset": 22472161,
+   "crc": 2347441435
+  },
+  {
+   "name": "3D-EBSD and DCT datasets of a fully recrystallized/3D-EBSD_Pure Iron/3D-EBSD-PureIron-Pipeline.json",
+   "method": 8,
+   "csize": 5040,
+   "usize": 59102,
+   "offset": 56664829,
+   "crc": 3270957857
+  },
+  {
+   "name": "3D-EBSD and DCT datasets of a fully recrystallized/DCT_Pure Iron/DCT-PureIron-Pipeline.json",
+   "method": 8,
+   "csize": 4182,
+   "usize": 53720,
+   "offset": 544326443,
+   "crc": 1919162515
+  },
+  {
+   "name": "3D-EBSD and DCT datasets of a fully recrystallized/DCT_E309L/DCT-E309L-Pipeline.json",
+   "method": 8,
+   "csize": 3936,
+   "usize": 44675,
+   "offset": 56670014,
+   "crc": 1238274641
+  },
+  {
+   "name": "3D-EBSD and DCT datasets of a fully recrystallized/DCT_Pure Iron/DCT-PureIron.xmf",
+   "method": 8,
+   "csize": 518,
+   "usize": 2240,
+   "offset": 855179332,
+   "crc": 1285563541
+  },
+  {
+   "name": "3D-EBSD and DCT datasets of a fully recrystallized/DCT_E309L/DCT-E309L.xmf",
+   "method": 8,
+   "csize": 515,
+   "usize": 2208,
+   "offset": 56674080,
+   "crc": 1384480905
+  }
+ ]
+}

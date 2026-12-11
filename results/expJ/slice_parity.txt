@@ -1,0 +1,55 @@
+
+=== PureIron (89 slices): per-slice in-plane boundary fraction (orientation >= 5 deg | labels differ), first 24 slices ===
+  z mod 4:          0     1     2     3     0     1     2     3     0     1     2     3     0     1     2     3     0     1     2     3     0     1     2     3
+  orientation %:  2.16  2.24  2.12  2.25  2.22  2.58  2.52  2.83  2.61  2.78  2.79  2.76  2.66  2.85  2.62  2.88  2.74  3.01  2.84  2.98  2.85  3.06  3.10  3.15
+  labels %:      3.18  2.90  2.63  2.79  3.18  3.82  3.24  3.28  3.08  3.23  3.11  3.86  4.79  3.08  2.97  2.98  3.22  3.26  3.17  3.12  3.11  3.20  3.30  3.24
+  z mod 4 == 0: mean orientation-boundary 3.17%  label-boundary 3.41%  valid 0.551  (n=23)
+  z mod 4 == 1: mean orientation-boundary 3.24%  label-boundary 3.33%  valid 0.558  (n=22)
+  z mod 4 == 2: mean orientation-boundary 3.21%  label-boundary 3.30%  valid 0.555  (n=22)
+  z mod 4 == 3: mean orientation-boundary 3.24%  label-boundary 3.29%  valid 0.562  (n=22)
+  label agreement z vs z+2, z even: 0.9134
+  label agreement z vs z+2, z odd: 0.9116
+
+=== E309L (120 slices): per-slice in-plane boundary fraction (orientation >= 5 deg | labels differ), first 24 slices ===
+  z mod 4:          0     1     2     3     0     1     2     3     0     1     2     3     0     1     2     3     0     1     2     3     0     1     2     3
+  orientation %:  3.46  3.28  3.25  3.31  3.03  2.91  2.88  3.07  2.98  2.84  2.68  2.58  2.45  2.31  2.42  2.46  2.26  2.34  2.41  2.56  2.47  2.27  1.86  1.72
+  labels %:      3.49  3.31  3.31  3.30  2.97  2.83  2.93  2.95  2.88  2.79  2.80  2.62  2.50  2.33  2.37  2.30  2.24  2.30  2.50  2.50  2.40  2.18  1.75  1.71
+  z mod 4 == 0: mean orientation-boundary 2.88%  label-boundary 2.61%  valid 0.864  (n=30)
+  z mod 4 == 1: mean orientation-boundary 2.78%  label-boundary 2.54%  valid 0.863  (n=30)
+  z mod 4 == 2: mean orientation-boundary 2.84%  label-boundary 2.59%  valid 0.867  (n=30)
+  z mod 4 == 3: mean orientation-boundary 2.81%  label-boundary 2.59%  valid 0.865  (n=30)
+  label agreement z vs z+2, z even: 0.8990
+  label agreement z vs z+2, z odd: 0.8994
+
+=== NIST_IN718 (128 slices): per-slice in-plane boundary fraction (orientation >= 5 deg | labels differ), first 24 slices ===
+  z mod 4:          0     1     2     3     0     1     2     3     0     1     2     3     0     1     2     3     0     1     2     3     0     1     2     3
+  orientation %: 19.00 18.65 18.31 18.44 18.67 19.12 18.78 18.42 18.45 18.28 18.25 18.66 18.30 18.45 18.49 18.43 18.89 18.57 18.54 19.24 18.96 19.25 19.29 19.09
+  labels %:     17.95 17.75 17.47 17.46 17.46 17.99 17.46 17.15 17.19 16.84 16.80 17.23 16.84 17.06 16.98 16.85 17.36 16.90 16.82 17.27 17.13 17.17 17.48 17.35
+  z mod 4 == 0: mean orientation-boundary 18.59%  label-boundary 17.04%  valid 1.000  (n=32)
+  z mod 4 == 1: mean orientation-boundary 18.56%  label-boundary 16.98%  valid 1.000  (n=32)
+  z mod 4 == 2: mean orientation-boundary 18.53%  label-boundary 16.98%  valid 1.000  (n=32)
+  z mod 4 == 3: mean orientation-boundary 18.58%  label-boundary 17.03%  valid 1.000  (n=32)
+  label agreement z vs z+2, z even: 0.7229
+  label agreement z vs z+2, z odd: 0.7226
+
+=== AA6014_IA_interior (64 slices): per-slice in-plane boundary fraction (orientation >= 5 deg | labels differ), first 24 slices ===
+  z mod 4:          0     1     2     3     0     1     2     3     0     1     2     3     0     1     2     3     0     1     2     3     0     1     2     3
+  orientation %:  3.11  3.08  3.10  3.13  3.04  3.06  3.11  3.08  3.07  3.08  3.18  3.05  3.02  3.09  2.98  2.96  3.15  3.24  3.26  3.35  3.23  3.08  2.99  2.98
+  labels %:      3.17  3.03  2.92  2.90  2.82  2.91  2.98  2.98  2.98  2.99  3.10  2.87  2.90  3.01  2.93  2.98  3.14  3.21  3.17  3.15  3.08  2.99  2.96  2.98
+  z mod 4 == 0: mean orientation-boundary 3.15%  label-boundary 3.06%  valid 0.989  (n=16)
+  z mod 4 == 1: mean orientation-boundary 3.18%  label-boundary 3.10%  valid 0.989  (n=16)
+  z mod 4 == 2: mean orientation-boundary 3.18%  label-boundary 3.10%  valid 0.989  (n=16)
+  z mod 4 == 3: mean orientation-boundary 3.16%  label-boundary 3.08%  valid 0.989  (n=16)
+  label agreement z vs z+2, z even: 0.9239
+  label agreement z vs z+2, z odd: 0.9230
+
+=== Al1050 (64 slices): per-slice in-plane boundary fraction (orientation >= 5 deg | labels differ), first 24 slices ===
+  z mod 4:          0     1     2     3     0     1     2     3     0     1     2     3     0     1     2     3     0     1     2     3     0     1     2     3
+  orientation %:  4.26  4.19  4.26  4.64  4.32  4.19  4.20  4.27  4.29  4.01  3.99  3.94  4.24  4.30  4.47  4.38  4.30  4.31  4.21  4.34  4.33  4.35  4.48  4.53
+  labels %:      4.26  4.19  4.26  4.67  4.33  4.19  4.20  4.27  4.29  4.01  3.99  3.94  4.24  4.30  4.47  4.38  4.30  4.31  4.21  4.34  4.33  4.35  4.48  4.53
+  z mod 4 == 0: mean orientation-boundary 4.42%  label-boundary 4.43%  valid 0.999  (n=16)
+  z mod 4 == 1: mean orientation-boundary 4.36%  label-boundary 4.37%  valid 0.999  (n=16)
+  z mod 4 == 2: mean orientation-boundary 4.41%  label-boundary 4.42%  valid 0.999  (n=16)
+  z mod 4 == 3: mean orientation-boundary 4.39%  label-boundary 4.40%  valid 0.999  (n=16)
+  label agreement z vs z+2, z even: 0.9101
+  label agreement z vs z+2, z odd: 0.9098

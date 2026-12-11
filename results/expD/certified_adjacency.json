@@ -1,0 +1,242 @@
+{
+  "AA6014_IA_interior_w0_0_0": {
+    "acc_check": 0.9707,
+    "adj_precision_naive": 0.9792,
+    "adj_recall_naive": 0.8785,
+    "adj_precision_cert": 0.9783,
+    "adj_recall_cert": 0.8411,
+    "hallucinated_naive": 2,
+    "hallucinated_cert": 2,
+    "n_true_contacts": 107
+  },
+  "AA6014_IA_interior_w0_0_128": {
+    "acc_check": 0.9713,
+    "adj_precision_naive": 0.9619,
+    "adj_recall_naive": 1.0,
+    "adj_precision_cert": 0.9615,
+    "adj_recall_cert": 0.9901,
+    "hallucinated_naive": 4,
+    "hallucinated_cert": 4,
+    "n_true_contacts": 101
+  },
+  "AA6014_IA_interior_w0_0_192": {
+    "acc_check": 0.9684,
+    "adj_precision_naive": 0.9608,
+    "adj_recall_naive": 1.0,
+    "adj_precision_cert": 0.9691,
+    "adj_recall_cert": 0.9592,
+    "hallucinated_naive": 4,
+    "hallucinated_cert": 3,
+    "n_true_contacts": 98
+  },
+  "AA6014_IA_interior_w0_0_256": {
+    "acc_check": 0.9765,
+    "adj_precision_naive": 0.9833,
+    "adj_recall_naive": 0.9365,
+    "adj_precision_cert": 1.0,
+    "adj_recall_cert": 0.9048,
+    "hallucinated_naive": 1,
+    "hallucinated_cert": 0,
+    "n_true_contacts": 63
+  },
+  "AA6014_IA_interior_w0_0_320": {
+    "acc_check": 0.9717,
+    "adj_precision_naive": 0.9815,
+    "adj_recall_naive": 0.7794,
+    "adj_precision_cert": 0.9815,
+    "adj_recall_cert": 0.7794,
+    "hallucinated_naive": 1,
+    "hallucinated_cert": 1,
+    "n_true_contacts": 68
+  },
+  "AA6014_IA_interior_w0_0_64": {
+    "acc_check": 0.9661,
+    "adj_precision_naive": 0.9492,
+    "adj_recall_naive": 0.9032,
+    "adj_precision_cert": 0.9652,
+    "adj_recall_cert": 0.8952,
+    "hallucinated_naive": 6,
+    "hallucinated_cert": 4,
+    "n_true_contacts": 124
+  },
+  "AA6014_NoIA_w0_0_0": {
+    "acc_check": 0.9651,
+    "adj_precision_naive": 0.9589,
+    "adj_recall_naive": 0.4965,
+    "adj_precision_cert": 0.9589,
+    "adj_recall_cert": 0.4965,
+    "hallucinated_naive": 3,
+    "hallucinated_cert": 3,
+    "n_true_contacts": 141
+  },
+  "AA6014_NoIA_w0_0_128": {
+    "acc_check": 0.9631,
+    "adj_precision_naive": 1.0,
+    "adj_recall_naive": 0.4118,
+    "adj_precision_cert": 1.0,
+    "adj_recall_cert": 0.4118,
+    "hallucinated_naive": 0,
+    "hallucinated_cert": 0,
+    "n_true_contacts": 85
+  },
+  "AA6014_NoIA_w0_0_64": {
+    "acc_check": 0.966,
+    "adj_precision_naive": 0.9863,
+    "adj_recall_naive": 0.6372,
+    "adj_precision_cert": 1.0,
+    "adj_recall_cert": 0.6283,
+    "hallucinated_naive": 1,
+    "hallucinated_cert": 0,
+    "n_true_contacts": 113
+  },
+  "Al1050_w0_0_0": {
+    "acc_check": 0.9513,
+    "adj_precision_naive": 0.9605,
+    "adj_recall_naive": 0.7487,
+    "adj_precision_cert": 0.9848,
+    "adj_recall_cert": 0.6667,
+    "hallucinated_naive": 6,
+    "hallucinated_cert": 2,
+    "n_true_contacts": 195
+  },
+  "BeladiFerrite_w0_0_0": {
+    "acc_check": 0.8971,
+    "adj_precision_naive": 0.8977,
+    "adj_recall_naive": 0.5064,
+    "adj_precision_cert": 0.9487,
+    "adj_recall_cert": 0.4744,
+    "hallucinated_naive": 9,
+    "hallucinated_cert": 4,
+    "n_true_contacts": 156
+  },
+  "BeladiFerrite_w0_0_128": {
+    "acc_check": 0.9185,
+    "adj_precision_naive": 0.8987,
+    "adj_recall_naive": 0.6201,
+    "adj_precision_cert": 0.9549,
+    "adj_recall_cert": 0.5546,
+    "hallucinated_naive": 16,
+    "hallucinated_cert": 6,
+    "n_true_contacts": 229
+  },
+  "BeladiFerrite_w0_0_64": {
+    "acc_check": 0.9155,
+    "adj_precision_naive": 0.9365,
+    "adj_recall_naive": 0.6146,
+    "adj_precision_cert": 0.9478,
+    "adj_recall_cert": 0.5677,
+    "hallucinated_naive": 8,
+    "hallucinated_cert": 6,
+    "n_true_contacts": 192
+  },
+  "BeladiFerrite_w0_128_0": {
+    "acc_check": 0.8501,
+    "adj_precision_naive": 0.8588,
+    "adj_recall_naive": 0.5511,
+    "adj_precision_cert": 0.9198,
+    "adj_recall_cert": 0.4594,
+    "hallucinated_naive": 86,
+    "hallucinated_cert": 38,
+    "n_true_contacts": 949
+  },
+  "BeladiFerrite_w0_128_128": {
+    "acc_check": 0.8697,
+    "adj_precision_naive": 0.903,
+    "adj_recall_naive": 0.7014,
+    "adj_precision_cert": 0.9623,
+    "adj_recall_cert": 0.6301,
+    "hallucinated_naive": 55,
+    "hallucinated_cert": 18,
+    "n_true_contacts": 730
+  },
+  "BeladiFerrite_w0_128_64": {
+    "acc_check": 0.8521,
+    "adj_precision_naive": 0.9003,
+    "adj_recall_naive": 0.6955,
+    "adj_precision_cert": 0.9484,
+    "adj_recall_cert": 0.6102,
+    "hallucinated_naive": 65,
+    "hallucinated_cert": 28,
+    "n_true_contacts": 844
+  },
+  "BeladiFerrite_w0_192_0": {
+    "acc_check": 0.8491,
+    "adj_precision_naive": 0.8782,
+    "adj_recall_naive": 0.5875,
+    "adj_precision_cert": 0.9381,
+    "adj_recall_cert": 0.497,
+    "hallucinated_naive": 82,
+    "hallucinated_cert": 33,
+    "n_true_contacts": 1006
+  },
+  "BeladiFerrite_w0_192_128": {
+    "acc_check": 0.8384,
+    "adj_precision_naive": 0.8857,
+    "adj_recall_naive": 0.6494,
+    "adj_precision_cert": 0.9389,
+    "adj_recall_cert": 0.5455,
+    "hallucinated_naive": 92,
+    "hallucinated_cert": 39,
+    "n_true_contacts": 1098
+  },
+  "BeladiFerrite_w0_192_64": {
+    "acc_check": 0.8368,
+    "adj_precision_naive": 0.8501,
+    "adj_recall_naive": 0.6434,
+    "adj_precision_cert": 0.9256,
+    "adj_recall_cert": 0.5315,
+    "hallucinated_naive": 146,
+    "hallucinated_cert": 55,
+    "n_true_contacts": 1287
+  },
+  "BeladiFerrite_w0_64_0": {
+    "acc_check": 0.8652,
+    "adj_precision_naive": 0.8455,
+    "adj_recall_naive": 0.5879,
+    "adj_precision_cert": 0.9085,
+    "adj_recall_cert": 0.5234,
+    "hallucinated_naive": 55,
+    "hallucinated_cert": 27,
+    "n_true_contacts": 512
+  },
+  "BeladiFerrite_w0_64_128": {
+    "acc_check": 0.8587,
+    "adj_precision_naive": 0.8893,
+    "adj_recall_naive": 0.6195,
+    "adj_precision_cert": 0.9419,
+    "adj_recall_cert": 0.5206,
+    "hallucinated_naive": 60,
+    "hallucinated_cert": 25,
+    "n_true_contacts": 778
+  },
+  "BeladiFerrite_w0_64_64": {
+    "acc_check": 0.8875,
+    "adj_precision_naive": 0.9242,
+    "adj_recall_naive": 0.6817,
+    "adj_precision_cert": 0.9656,
+    "adj_recall_cert": 0.6043,
+    "hallucinated_naive": 26,
+    "hallucinated_cert": 10,
+    "n_true_contacts": 465
+  },
+  "SmallIN100_w0_0_0": {
+    "acc_check": 0.8073,
+    "adj_precision_naive": 0.8318,
+    "adj_recall_naive": 0.588,
+    "adj_precision_cert": 0.8728,
+    "adj_recall_cert": 0.4625,
+    "hallucinated_naive": 127,
+    "hallucinated_cert": 72,
+    "n_true_contacts": 1068
+  },
+  "Ti64BisQue_w0_0_0": {
+    "acc_check": 0.829,
+    "adj_precision_naive": 0.8889,
+    "adj_recall_naive": 0.9013,
+    "adj_precision_cert": 0.9307,
+    "adj_recall_cert": 0.7288,
+    "hallucinated_naive": 81,
+    "hallucinated_cert": 39,
+    "n_true_contacts": 719
+  }
+}

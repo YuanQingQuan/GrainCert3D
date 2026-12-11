@@ -1,0 +1,56 @@
+[A1] synthetic exactness suite
+{
+ "low_tilt": {
+  "max_wrong_frac": 0.015625,
+  "mean_wrong_frac": 0.00405241935483871
+ },
+ "mid_tilt": {
+  "max_wrong_frac": 0.010625,
+  "mean_wrong_frac": 0.0015927419354838713
+ },
+ "inplane": {
+  "max_wrong_frac": 0.009375,
+  "mean_wrong_frac": 0.001814516129032258
+ }
+}
+[A2] dev specimen scan
+  PureIron w0_64_0
+  PureIron w0_64_64
+  PureIron w0_128_64
+  E309L w0_0_0
+  E309L w0_0_64
+  NIST_IN718 w0_0_0
+  NIST_IN718 w0_0_64
+  NIST_IN718 w0_64_0
+  NIST_IN718 w0_64_64
+  NIST_IN718 w64_0_0
+  NIST_IN718 w64_0_64
+  NIST_IN718 w64_64_0
+  NIST_IN718 w64_64_64
+[A2] fit nested laws
+{
+ "M1": {
+  "loso_r2": -3.3860827701760625,
+  "coef_all": [
+   0.2268180475904439,
+   0.05821144572485879
+  ],
+  "loso_mae": 0.11980061294102581
+ },
+ "M2": {
+  "loso_r2": -4.72519321212225,
+  "coef_all": [
+   0.14794745098743214,
+   0.03961817106854005,
+   -0.1862057293484226,
+   0.09628064727845546
+  ],
+  "loso_mae": 0.09824434207019923
+ },
+ "M0": {
+  "loso_r2": -44.41298106441177,
+  "loso_mae": 0.36562808661146445
+ }
+}
+[A3] sensitivity stubs
+done

@@ -1,0 +1,182 @@
+{
+ "Ti64Cal_x237": {
+  "hex": {
+   "2d": {
+    "present": 141,
+    "lost": 2,
+    "hidden_lost_frac": 0.002269988364361702,
+    "n_hidden_valid": 192512
+   },
+   "trk": {
+    "present": 141,
+    "lost": 5,
+    "hidden_lost_frac": 0.01183822307180851,
+    "n_hidden_valid": 192512
+   }
+  },
+  "cubic": {
+   "2d": {
+    "present": 141,
+    "lost": 0,
+    "hidden_lost_frac": 0.0,
+    "n_hidden_valid": 192512
+   },
+   "trk": {
+    "present": 141,
+    "lost": 0,
+    "hidden_lost_frac": 0.0,
+    "n_hidden_valid": 192512
+   }
+  }
+ },
+ "Ti64Cal_x37": {
+  "hex": {
+   "2d": {
+    "present": 164,
+    "lost": 1,
+    "hidden_lost_frac": 0.0014544547872340425,
+    "n_hidden_valid": 192512
+   },
+   "trk": {
+    "present": 164,
+    "lost": 6,
+    "hidden_lost_frac": 0.02868912067819149,
+    "n_hidden_valid": 192512
+   }
+  },
+  "cubic": {
+   "2d": {
+    "present": 164,
+    "lost": 0,
+    "hidden_lost_frac": 0.0,
+    "n_hidden_valid": 192512
+   },
+   "trk": {
+    "present": 164,
+    "lost": 0,
+    "hidden_lost_frac": 0.0,
+    "n_hidden_valid": 192512
+   }
+  }
+ },
+ "Ti64Cal_y285": {
+  "hex": {
+   "2d": {
+    "present": 160,
+    "lost": 8,
+    "hidden_lost_frac": 0.013973154920212765,
+    "n_hidden_valid": 192512
+   },
+   "trk": {
+    "present": 160,
+    "lost": 14,
+    "hidden_lost_frac": 0.053747298869680854,
+    "n_hidden_valid": 192512
+   }
+  },
+  "cubic": {
+   "2d": {
+    "present": 160,
+    "lost": 0,
+    "hidden_lost_frac": 0.0,
+    "n_hidden_valid": 192512
+   },
+   "trk": {
+    "present": 160,
+    "lost": 1,
+    "hidden_lost_frac": 0.0005350315824468085,
+    "n_hidden_valid": 192512
+   }
+  }
+ },
+ "Ti64Cal_y285x37": {
+  "hex": {
+   "2d": {
+    "present": 162,
+    "lost": 1,
+    "hidden_lost_frac": 0.0032361619015957447,
+    "n_hidden_valid": 192512
+   },
+   "trk": {
+    "present": 162,
+    "lost": 5,
+    "hidden_lost_frac": 0.011422664561170214,
+    "n_hidden_valid": 192512
+   }
+  },
+  "cubic": {
+   "2d": {
+    "present": 162,
+    "lost": 0,
+    "hidden_lost_frac": 0.0,
+    "n_hidden_valid": 192512
+   },
+   "trk": {
+    "present": 162,
+    "lost": 0,
+    "hidden_lost_frac": 0.0,
+    "n_hidden_valid": 192512
+   }
+  }
+ },
+ "Ti64Cal_y40": {
+  "hex": {
+   "2d": {
+    "present": 153,
+    "lost": 6,
+    "hidden_lost_frac": 0.004789311835106383,
+    "n_hidden_valid": 192512
+   },
+   "trk": {
+    "present": 153,
+    "lost": 9,
+    "hidden_lost_frac": 0.014902967087765957,
+    "n_hidden_valid": 192512
+   }
+  },
+  "cubic": {
+   "2d": {
+    "present": 153,
+    "lost": 1,
+    "hidden_lost_frac": 9.869514627659574e-05,
+    "n_hidden_valid": 192512
+   },
+   "trk": {
+    "present": 153,
+    "lost": 1,
+    "hidden_lost_frac": 9.869514627659574e-05,
+    "n_hidden_valid": 192512
+   }
+  }
+ },
+ "Ti64BisQue_w0_0_0": {
+  "hex": {
+   "2d": {
+    "present": 166,
+    "lost": 11,
+    "hidden_lost_frac": 0.020902593085106384,
+    "n_hidden_valid": 192512
+   },
+   "trk": {
+    "present": 166,
+    "lost": 21,
+    "hidden_lost_frac": 0.038195021609042555,
+    "n_hidden_valid": 192512
+   }
+  },
+  "cubic": {
+   "2d": {
+    "present": 166,
+    "lost": 0,
+    "hidden_lost_frac": 0.0,
+    "n_hidden_valid": 192512
+   },
+   "trk": {
+    "present": 166,
+    "lost": 1,
+    "hidden_lost_frac": 0.0012674534574468085,
+    "n_hidden_valid": 192512
+   }
+  }
+ }
+}

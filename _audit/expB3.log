@@ -1,0 +1,26 @@
+[adaptive] BeladiFerrite
+  BeladiFerrite_w0_0_0: adaptive=6.549 uniform=6.663 (41s) picks=[19, 43, 10, 52, 26, 5]
+  BeladiFerrite_w0_0_64: adaptive=6.625 uniform=5.526 (46s) picks=[45, 21, 53, 38, 9, 58]
+  BeladiFerrite_w0_0_128: adaptive=5.631 uniform=6.316 (41s) picks=[13, 44, 21, 7, 53, 17]
+  BeladiFerrite_w0_64_0: adaptive=7.788 uniform=7.913 (46s) picks=[48, 15, 55, 22, 8, 41]
+  BeladiFerrite_w0_64_64: adaptive=7.677 uniform=7.936 (40s) picks=[49, 15, 40, 56, 8, 24]
+  BeladiFerrite_w0_64_128: adaptive=9.719 uniform=9.086 (28s) picks=[16, 49, 23, 9, 40, 58]
+  BeladiFerrite_w0_128_0: adaptive=9.857 uniform=10.227 (23s) picks=[15, 49, 22, 8, 56, 42]
+  BeladiFerrite_w0_128_64: adaptive=10.312 uniform=10.521 (24s) picks=[47, 17, 39, 9, 25, 54]
+  BeladiFerrite_w0_128_128: adaptive=9.187 uniform=9.445 (28s) picks=[48, 17, 41, 8, 24, 54]
+  BeladiFerrite_w0_192_0: adaptive=11.920 uniform=11.662 (47s) picks=[15, 45, 24, 7, 54, 38]
+  BeladiFerrite_w0_192_64: adaptive=11.369 uniform=11.876 (62s) picks=[15, 48, 23, 41, 7, 56]
+  BeladiFerrite_w0_192_128: adaptive=11.845 uniform=12.402 (53s) picks=[47, 15, 40, 23, 7, 54]
+[adaptive] BeladiFerrite: mean adaptive=9.040 uniform=9.131
+[adaptive] SmallIN100
+  SmallIN100_w0_0_0: adaptive=13.934 uniform=13.236 (64s) picks=[48, 15, 23, 41, 7, 55]
+[adaptive] SmallIN100: mean adaptive=13.934 uniform=13.236
+[adaptive] AA6014_IA_interior
+  AA6014_IA_interior_w0_0_0: adaptive=2.218 uniform=2.199 (20s) picks=[47, 15, 23, 40, 55, 6]
+  AA6014_IA_interior_w0_0_64: adaptive=2.749 uniform=2.788 (37s) picks=[16, 49, 41, 23, 9, 56]
+  AA6014_IA_interior_w0_0_128: adaptive=2.481 uniform=2.409 (42s) picks=[17, 47, 25, 54, 9, 39]
+  AA6014_IA_interior_w0_0_192: adaptive=2.325 uniform=2.320 (38s) picks=[48, 15, 23, 55, 7, 41]
+  AA6014_IA_interior_w0_0_256: adaptive=1.847 uniform=1.886 (37s) picks=[47, 15, 55, 23, 40, 7]
+  AA6014_IA_interior_w0_0_320: adaptive=1.685 uniform=1.752 (39s) picks=[48, 17, 41, 55, 9, 25]
+[adaptive] AA6014_IA_interior: mean adaptive=2.218 uniform=2.226
+[adaptive] summary: {"n_windows": 19, "adaptive_mean": 7.14298509296618, "uniform_mean": 7.166575143211766, "improvement_frac": 0.0032916769550558425, "wins": 12}

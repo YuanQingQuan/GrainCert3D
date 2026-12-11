@@ -1,0 +1,123 @@
+[lgbm] held-out=PureIron done at 87s
+[lgbm] held-out=E309L done at 171s
+[lgbm] held-out=NIST_IN718 done at 210s
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+
+================================================================================================================
+score=pagree alpha=0.10 scheme=pooled      | windows violating: B=5/13 I=8/13 | max risk B=0.3249 I=0.1516 | mean cert B=0.193 I=0.999 | spurious flagged=0.927
+   PureIron     tau(B,I)=(0.447,0.635) risk B max=0.3249 I max=0.0299 | cert B=0.531 I=0.998 | P(err|cert) B=0.565 | spurious flagged=0.551 | AUROC(B,I)=(0.680,0.866)
+   E309L        tau(B,I)=(0.440,0.669) risk B max=0.2265 I max=0.0241 | cert B=0.336 I=1.000 | P(err|cert) B=0.625 | spurious flagged=0.684 | AUROC(B,I)=(0.637,0.838)
+   NIST_IN718   tau(B,I)=(0.345,0.800) risk B max=0.0157 I max=0.1516 | cert B=0.030 I=1.000 | P(err|cert) B=0.431 | spurious flagged=0.981 | AUROC(B,I)=(0.648,0.768)
+
+================================================================================================================
+score=pagree alpha=0.10 scheme=sa          | windows violating: B=1/13 I=8/13 | max risk B=0.1102 I=0.1518 | mean cert B=0.153 I=0.971 | spurious flagged=0.895
+   PureIron     tau(B,I)=(0.307,0.286) risk B max=0.0936 I max=0.0190 | cert B=0.166 I=0.924 | P(err|cert) B=0.475 | spurious flagged=0.882 | AUROC(B,I)=(0.680,0.866)
+   E309L        tau(B,I)=(0.376,0.292) risk B max=0.1102 I max=0.0154 | cert B=0.169 I=0.923 | P(err|cert) B=0.559 | spurious flagged=0.844 | AUROC(B,I)=(0.637,0.838)
+   NIST_IN718   tau(B,I)=(0.425,0.999) risk B max=0.0733 I max=0.1518 | cert B=0.145 I=1.000 | P(err|cert) B=0.464 | spurious flagged=0.899 | AUROC(B,I)=(0.648,0.768)
+
+================================================================================================================
+score=pagree alpha=0.10 scheme=sa+density  | windows violating: B=1/13 I=0/13 | max risk B=0.1102 I=0.0767 | mean cert B=0.153 I=0.844 | spurious flagged=0.895
+   PureIron     tau(B,I)=(0.307,0.286) risk B max=0.0936 I max=0.0190 | cert B=0.166 I=0.924 | P(err|cert) B=0.475 | spurious flagged=0.882 | AUROC(B,I)=(0.680,0.866)
+   E309L        tau(B,I)=(0.376,0.292) risk B max=0.1102 I max=0.0154 | cert B=0.169 I=0.923 | P(err|cert) B=0.559 | spurious flagged=0.844 | AUROC(B,I)=(0.637,0.838)
+   NIST_IN718   tau(B,I)=(0.425,0.461) risk B max=0.0733 I max=0.0767 | cert B=0.145 I=0.794 | P(err|cert) B=0.464 | spurious flagged=0.899 | AUROC(B,I)=(0.648,0.768)
+
+================================================================================================================
+score=pagree alpha=0.05 scheme=pooled      | windows violating: B=5/13 I=8/13 | max risk B=0.2366 I=0.1516 | mean cert B=0.128 I=0.983 | spurious flagged=0.958
+   PureIron     tau(B,I)=(0.404,0.401) risk B max=0.2366 I max=0.0232 | cert B=0.394 I=0.956 | P(err|cert) B=0.533 | spurious flagged=0.687 | AUROC(B,I)=(0.680,0.866)
+   E309L        tau(B,I)=(0.393,0.415) risk B max=0.1353 I max=0.0191 | cert B=0.207 I=0.959 | P(err|cert) B=0.578 | spurious flagged=0.809 | AUROC(B,I)=(0.637,0.838)
+   NIST_IN718   tau(B,I)=(0.291,0.800) risk B max=0.0052 I max=0.1516 | cert B=0.008 I=1.000 | P(err|cert) B=0.411 | spurious flagged=0.995 | AUROC(B,I)=(0.648,0.768)
+
+================================================================================================================
+score=pagree alpha=0.05 scheme=sa          | windows violating: B=2/13 I=8/13 | max risk B=0.0562 I=0.1518 | mean cert B=0.084 I=0.930 | spurious flagged=0.946
+   PureIron     tau(B,I)=(0.265,0.076) risk B max=0.0502 I max=0.0090 | cert B=0.097 I=0.816 | P(err|cert) B=0.450 | spurious flagged=0.935 | AUROC(B,I)=(0.680,0.866)
+   E309L        tau(B,I)=(0.325,0.076) risk B max=0.0562 I max=0.0088 | cert B=0.090 I=0.820 | P(err|cert) B=0.511 | spurious flagged=0.920 | AUROC(B,I)=(0.637,0.838)
+   NIST_IN718   tau(B,I)=(0.388,0.999) risk B max=0.0386 I max=0.1518 | cert B=0.078 I=1.000 | P(err|cert) B=0.443 | spurious flagged=0.949 | AUROC(B,I)=(0.648,0.768)
+
+================================================================================================================
+score=pagree alpha=0.05 scheme=sa+density  | windows violating: B=2/13 I=0/13 | max risk B=0.0562 I=0.0340 | mean cert B=0.084 I=0.660 | spurious flagged=0.946
+   PureIron     tau(B,I)=(0.265,0.076) risk B max=0.0502 I max=0.0090 | cert B=0.097 I=0.816 | P(err|cert) B=0.450 | spurious flagged=0.935 | AUROC(B,I)=(0.680,0.866)
+   E309L        tau(B,I)=(0.325,0.076) risk B max=0.0562 I max=0.0088 | cert B=0.090 I=0.820 | P(err|cert) B=0.511 | spurious flagged=0.920 | AUROC(B,I)=(0.637,0.838)
+   NIST_IN718   tau(B,I)=(0.388,0.193) risk B max=0.0386 I max=0.0340 | cert B=0.078 I=0.562 | P(err|cert) B=0.443 | spurious flagged=0.949 | AUROC(B,I)=(0.648,0.768)
+
+================================================================================================================
+score=lgbm   alpha=0.10 scheme=pooled      | windows violating: B=0/13 I=8/13 | max risk B=0.0799 I=0.1518 | mean cert B=0.045 I=1.000 | spurious flagged=0.988
+   PureIron     tau(B,I)=(0.447,0.635) risk B max=0.0799 I max=0.0303 | cert B=0.139 I=1.000 | P(err|cert) B=0.404 | spurious flagged=0.916 | AUROC(B,I)=(0.701,0.895)
+   E309L        tau(B,I)=(0.440,0.669) risk B max=0.0414 I max=0.0241 | cert B=0.059 I=1.000 | P(err|cert) B=0.440 | spurious flagged=0.977 | AUROC(B,I)=(0.673,0.865)
+   NIST_IN718   tau(B,I)=(0.345,0.800) risk B max=0.0038 I max=0.1518 | cert B=0.007 I=1.000 | P(err|cert) B=0.367 | spurious flagged=0.997 | AUROC(B,I)=(0.646,0.783)
+
+================================================================================================================
+score=lgbm   alpha=0.10 scheme=sa          | windows violating: B=2/13 I=8/13 | max risk B=0.1159 I=0.1518 | mean cert B=0.160 I=0.973 | spurious flagged=0.889
+   PureIron     tau(B,I)=(0.495,0.096) risk B max=0.1148 I max=0.0178 | cert B=0.183 I=0.927 | P(err|cert) B=0.432 | spurious flagged=0.882 | AUROC(B,I)=(0.701,0.895)
+   E309L        tau(B,I)=(0.608,0.094) risk B max=0.1159 I max=0.0147 | cert B=0.173 I=0.935 | P(err|cert) B=0.521 | spurious flagged=0.870 | AUROC(B,I)=(0.673,0.865)
+   NIST_IN718   tau(B,I)=(0.720,0.999) risk B max=0.0873 I max=0.1518 | cert B=0.149 I=1.000 | P(err|cert) B=0.485 | spurious flagged=0.891 | AUROC(B,I)=(0.646,0.783)
+
+================================================================================================================
+score=lgbm   alpha=0.10 scheme=sa+density  | windows violating: B=2/13 I=0/13 | max risk B=0.1159 I=0.0930 | mean cert B=0.160 I=0.880 | spurious flagged=0.889
+   PureIron     tau(B,I)=(0.495,0.096) risk B max=0.1148 I max=0.0178 | cert B=0.183 I=0.927 | P(err|cert) B=0.432 | spurious flagged=0.882 | AUROC(B,I)=(0.701,0.895)
+   E309L        tau(B,I)=(0.608,0.094) risk B max=0.1159 I max=0.0147 | cert B=0.173 I=0.935 | P(err|cert) B=0.521 | spurious flagged=0.870 | AUROC(B,I)=(0.673,0.865)
+   NIST_IN718   tau(B,I)=(0.720,0.153) risk B max=0.0873 I max=0.0930 | cert B=0.149 I=0.849 | P(err|cert) B=0.485 | spurious flagged=0.891 | AUROC(B,I)=(0.646,0.783)
+
+================================================================================================================
+score=lgbm   alpha=0.05 scheme=pooled      | windows violating: B=1/13 I=8/13 | max risk B=0.0576 I=0.1518 | mean cert B=0.034 I=1.000 | spurious flagged=0.992
+   PureIron     tau(B,I)=(0.404,0.401) risk B max=0.0576 I max=0.0298 | cert B=0.105 I=0.999 | P(err|cert) B=0.376 | spurious flagged=0.941 | AUROC(B,I)=(0.701,0.895)
+   E309L        tau(B,I)=(0.393,0.415) risk B max=0.0340 I max=0.0241 | cert B=0.047 I=1.000 | P(err|cert) B=0.451 | spurious flagged=0.984 | AUROC(B,I)=(0.673,0.865)
+   NIST_IN718   tau(B,I)=(0.291,0.800) risk B max=0.0022 I max=0.1518 | cert B=0.004 I=1.000 | P(err|cert) B=0.348 | spurious flagged=0.998 | AUROC(B,I)=(0.646,0.783)
+
+================================================================================================================
+score=lgbm   alpha=0.05 scheme=sa          | windows violating: B=1/13 I=8/13 | max risk B=0.0667 I=0.1518 | mean cert B=0.085 I=0.938 | spurious flagged=0.944
+   PureIron     tau(B,I)=(0.376,0.041) risk B max=0.0426 I max=0.0103 | cert B=0.084 I=0.841 | P(err|cert) B=0.346 | spurious flagged=0.956 | AUROC(B,I)=(0.701,0.895)E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+E:\01-学术研究\AI材料\scripts\expG_pair_score.py:127: RuntimeWarning: All-NaN slice encountered
+  worst = np.nanmax(ups, axis=0)
+
+   E309L        tau(B,I)=(0.523,0.042) risk B max=0.0667 I max=0.0085 | cert B=0.097 I=0.836 | P(err|cert) B=0.473 | spurious flagged=0.943 | AUROC(B,I)=(0.673,0.865)
+   NIST_IN718   tau(B,I)=(0.661,0.999) risk B max=0.0488 I max=0.1518 | cert B=0.083 I=1.000 | P(err|cert) B=0.463 | spurious flagged=0.942 | AUROC(B,I)=(0.646,0.783)
+
+================================================================================================================
+score=lgbm   alpha=0.05 scheme=sa+density  | windows violating: B=1/13 I=0/13 | max risk B=0.0667 I=0.0354 | mean cert B=0.085 I=0.701 | spurious flagged=0.944
+   PureIron     tau(B,I)=(0.376,0.041) risk B max=0.0426 I max=0.0103 | cert B=0.084 I=0.841 | P(err|cert) B=0.346 | spurious flagged=0.956 | AUROC(B,I)=(0.701,0.895)
+   E309L        tau(B,I)=(0.523,0.042) risk B max=0.0667 I max=0.0085 | cert B=0.097 I=0.836 | P(err|cert) B=0.473 | spurious flagged=0.943 | AUROC(B,I)=(0.673,0.865)
+   NIST_IN718   tau(B,I)=(0.661,0.080) risk B max=0.0488 I max=0.0354 | cert B=0.083 I=0.614 | P(err|cert) B=0.463 | spurious flagged=0.942 | AUROC(B,I)=(0.646,0.783)

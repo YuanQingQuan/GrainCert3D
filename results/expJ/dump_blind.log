@@ -1,0 +1,25 @@
+[blind] BeladiFerrite_w0_0_0: pairs 379008 predicted-boundary 18689 strict error 0.779 tolerance-aware error 0.326 | voxels 192512 strict error 0.1058 tolerance-aware 0.0561 shell 0.130 | base fields reproduced
+[blind] BeladiFerrite_w0_0_64: pairs 379008 predicted-boundary 18416 strict error 0.778 tolerance-aware error 0.312 | voxels 192512 strict error 0.0838 tolerance-aware 0.0322 shell 0.129 | base fields reproduced
+[blind] BeladiFerrite_w0_0_128: pairs 379008 predicted-boundary 15597 strict error 0.805 tolerance-aware error 0.377 | voxels 192512 strict error 0.0798 tolerance-aware 0.0354 shell 0.109 | base fields reproduced
+[blind] BeladiFerrite_w0_64_0: pairs 379008 predicted-boundary 27035 strict error 0.796 tolerance-aware error 0.340 | voxels 192512 strict error 0.1328 tolerance-aware 0.0589 shell 0.186 | base fields reproduced
+[blind] BeladiFerrite_w0_64_64: pairs 379008 predicted-boundary 25862 strict error 0.788 tolerance-aware error 0.319 | voxels 192512 strict error 0.1112 tolerance-aware 0.0408 shell 0.176 | base fields reproduced
+[blind] BeladiFerrite_w0_64_128: pairs 379008 predicted-boundary 29765 strict error 0.793 tolerance-aware error 0.337 | voxels 192512 strict error 0.1402 tolerance-aware 0.0650 shell 0.197 | base fields reproduced
+[blind] BeladiFerrite_w0_128_0: pairs 379008 predicted-boundary 32353 strict error 0.811 tolerance-aware error 0.367 | voxels 192512 strict error 0.1489 tolerance-aware 0.0624 shell 0.215 | base fields reproduced
+[blind] BeladiFerrite_w0_128_64: pairs 379008 predicted-boundary 34010 strict error 0.807 tolerance-aware error 0.350 | voxels 192512 strict error 0.1469 tolerance-aware 0.0571 shell 0.225 | base fields reproduced
+[blind] BeladiFerrite_w0_128_128: pairs 379008 predicted-boundary 32057 strict error 0.787 tolerance-aware error 0.323 | voxels 192512 strict error 0.1295 tolerance-aware 0.0452 shell 0.215 | base fields reproduced
+[blind] BeladiFerrite_w0_192_0: pairs 379008 predicted-boundary 34422 strict error 0.810 tolerance-aware error 0.378 | voxels 192512 strict error 0.1500 tolerance-aware 0.0597 shell 0.227 | base fields reproduced
+[blind] BeladiFerrite_w0_192_64: pairs 379008 predicted-boundary 39027 strict error 0.807 tolerance-aware error 0.366 | voxels 192512 strict error 0.1648 tolerance-aware 0.0659 shell 0.253 | base fields reproduced
+[blind] BeladiFerrite_w0_192_128: pairs 379008 predicted-boundary 37085 strict error 0.795 tolerance-aware error 0.361 | voxels 192512 strict error 0.1619 tolerance-aware 0.0660 shell 0.245 | base fields reproduced
+[blind] AA6014_IA_interior_w0_0_0: pairs 372068 predicted-boundary 13470 strict error 0.546 tolerance-aware error 0.094 | voxels 190570 strict error 0.0286 tolerance-aware 0.0066 shell 0.095 | base fields reproduced
+[blind] AA6014_IA_interior_w0_0_64: pairs 369531 predicted-boundary 13434 strict error 0.573 tolerance-aware error 0.129 | voxels 189645 strict error 0.0332 tolerance-aware 0.0110 shell 0.093 | base fields reproduced
+[blind] AA6014_IA_interior_w0_0_128: pairs 370895 predicted-boundary 13842 strict error 0.535 tolerance-aware error 0.086 | voxels 190153 strict error 0.0279 tolerance-aware 0.0063 shell 0.099 | base fields reproduced
+[blind] AA6014_IA_interior_w0_0_192: pairs 372034 predicted-boundary 13170 strict error 0.566 tolerance-aware error 0.120 | voxels 190554 strict error 0.0308 tolerance-aware 0.0089 shell 0.095 | base fields reproduced
+[blind] AA6014_IA_interior_w0_0_256: pairs 371982 predicted-boundary 10762 strict error 0.533 tolerance-aware error 0.088 | voxels 190574 strict error 0.0224 tolerance-aware 0.0044 shell 0.081 | base fields reproduced
+[blind] AA6014_IA_interior_w0_0_320: pairs 372031 predicted-boundary 11570 strict error 0.503 tolerance-aware error 0.064 | voxels 190564 strict error 0.0282 tolerance-aware 0.0115 shell 0.082 | base fields reproduced
+[blind] AA6014_NoIA_w0_0_0: pairs 346664 predicted-boundary 11839 strict error 0.630 tolerance-aware error 0.223 | voxels 179664 strict error 0.0347 tolerance-aware 0.0114 shell 0.089 | base fields reproduced
+[blind] AA6014_NoIA_w0_0_64: pairs 329437 predicted-boundary 11272 strict error 0.633 tolerance-aware error 0.224 | voxels 170493 strict error 0.0338 tolerance-aware 0.0105 shell 0.091 | base fields reproduced
+[blind] AA6014_NoIA_w0_0_128: pairs 303176 predicted-boundary 6799 strict error 0.701 tolerance-aware error 0.319 | voxels 156460 strict error 0.0375 tolerance-aware 0.0195 shell 0.061 | base fields reproduced
+[blind] SmallIN100_w0_0_0: pairs 378873 predicted-boundary 37964 strict error 0.868 tolerance-aware error 0.478 | voxels 192478 strict error 0.1956 tolerance-aware 0.1018 shell 0.230 | base fields reproduced
+[blind] Al1050_w0_0_0: pairs 378947 predicted-boundary 18362 strict error 0.548 tolerance-aware error 0.076 | voxels 192492 strict error 0.0484 tolerance-aware 0.0142 shell 0.135 | base fields reproduced
+[blind] Ti64BisQue_w0_0_0: pairs 379008 predicted-boundary 28941 strict error 0.687 tolerance-aware error 0.218 | voxels 192512 strict error 0.2398 tolerance-aware 0.1717 shell 0.219 | base fields reproduced
+blind exit 0

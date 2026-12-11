@@ -1,0 +1,66 @@
+{
+  "BeladiFerrite": {
+    "z": 0.33786943003937386,
+    "y": 0.2780437367498428,
+    "x": 0.24675110395892602,
+    "anisotropy_ratio": 1.369272212438066,
+    "predicted_best_direction": "x",
+    "predicted_worst": "z"
+  },
+  "SmallIN100": {
+    "z": 0.3704260429638043,
+    "y": 0.30931036699016645,
+    "x": 0.32934679774587633,
+    "anisotropy_ratio": 1.1975868981319364,
+    "predicted_best_direction": "y",
+    "predicted_worst": "z"
+  },
+  "AA6014_IA_interior": {
+    "z": 0.15551917291358477,
+    "y": 0.16726580188826354,
+    "x": 0.11489574936558919,
+    "anisotropy_ratio": 1.4558049606869004,
+    "predicted_best_direction": "x",
+    "predicted_worst": "y"
+  },
+  "AA6014_NoIA": {
+    "z": 0.12447725259499852,
+    "y": 0.1659696322700657,
+    "x": 0.088674464339742,
+    "anisotropy_ratio": 1.8716733560879448,
+    "predicted_best_direction": "x",
+    "predicted_worst": "y"
+  },
+  "Zircaloy4Nb_beta": {
+    "z": 0.028883888859818952,
+    "y": 0.029480503119477336,
+    "x": 0.025139739006275804,
+    "anisotropy_ratio": 1.1726654406443089,
+    "predicted_best_direction": "x",
+    "predicted_worst": "y"
+  },
+  "Ti64BisQue": {
+    "z": 0.43350423177083336,
+    "y": 0.21839192708333333,
+    "x": 0.35229899088541666,
+    "anisotropy_ratio": 1.984982858846326,
+    "predicted_best_direction": "y",
+    "predicted_worst": "z"
+  },
+  "Al6016-T4": {
+    "z": 0.4625369549150037,
+    "y": 0.38833181818181817,
+    "x": 0.42099182389937106,
+    "anisotropy_ratio": 1.1910869345721304,
+    "predicted_best_direction": "y",
+    "predicted_worst": "z"
+  },
+  "Al1050": {
+    "z": 0.16910338266227637,
+    "y": 0.15579438087258538,
+    "x": 0.1586312735225455,
+    "anisotropy_ratio": 1.0854267125370562,
+    "predicted_best_direction": "y",
+    "predicted_worst": "z"
+  }
+}

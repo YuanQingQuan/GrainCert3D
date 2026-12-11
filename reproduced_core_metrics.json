@@ -1,0 +1,45 @@
+{
+ "expG": {
+  "n_windows": 24,
+  "n_specimens": 6,
+  "base_B_violations": 24,
+  "sa_B_violations": 0,
+  "sa_B_worst": 0.09917290064271415,
+  "sa_I_worst": 0.05785708209522189,
+  "base_int_violations": 19,
+  "int_violations": 0,
+  "int_min": 0.9061700134575296,
+  "vox_pre_violations": 2,
+  "vox_pre_min": 0.848388671875,
+  "spur_base": 0.7880428697342318,
+  "spur_10": 0.8856338157566083,
+  "spur_05": 0.9379835836364628,
+  "strict_cert": 0.14313554653162638,
+  "strict_ok": 0.06874962434403355,
+  "strict_cond_err": 0.5307570679511073
+ },
+ "expJ": {
+  "blind_n": 24,
+  "confirm_n": 2,
+  "tol10": {
+   "violations": 0,
+   "worst": 0.09435254451585713,
+   "cert": 0.33830593771214673,
+   "ok": 0.2919624772407244,
+   "cond": 0.14479493691946918
+  },
+  "tol05": {
+   "violations": 1,
+   "worst": 0.055449330783938815,
+   "cert": 0.21691422406080474,
+   "ok": 0.19091853946832152,
+   "cond": 0.13032963913615073
+  }
+ },
+ "notes": {
+  "spur_base": "frozen expF pair-certificate baseline, spike-count weighted",
+  "vox_pre": "pre-registered SA-CRC; 2/24 windows below 0.90",
+  "vox_posthoc": "0/24 only with the post-hoc window envelope (see results/expH/blind_amendment.json)",
+  "expJ_endpoint": "\u00b11-voxel tolerance endpoint (post-hoc)"
+ }
+}

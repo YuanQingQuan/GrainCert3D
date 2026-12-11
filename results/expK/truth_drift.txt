@@ -1,0 +1,55 @@
+reconstruction free (reference labels only); dev and expF blind volumes; gaps of 4 slices
+A. boundaries at the same place at z and z+4 with the same two grains: where are they in the three hidden slices?
+   volume               hidden pairs | x pairs: in place / toward -x / +x / other |     -x vs +x | y pairs: in place / toward -y / +y / other |     -y vs +y
+   PureIron                    14250 |     69.44%     13.71%   16.09%   0.76% | 46.01 vs 53.99 |     60.28%     19.74%   18.83%   1.15% | 51.17 vs 48.83
+   E309L                         564 |     34.04%     31.38%   31.74%   2.84% | 49.72 vs 50.28 |     66.97%     15.73%   17.04%   0.26% | 48.00 vs 52.00
+   NIST_IN718                  65247 |     70.00%     12.71%   12.54%   4.75% | 50.34 vs 49.66 |     69.65%     13.23%   13.16%   3.96% | 50.13 vs 49.87
+   BeladiFerrite               31440 |     53.30%     23.62%   22.38%   0.70% | 51.36 vs 48.64 |     52.59%     24.87%   22.09%   0.45% | 52.96 vs 47.04
+   SmallIN100                   5376 |     59.34%     19.44%   20.31%   0.91% | 48.90 vs 51.10 |     48.95%     26.76%   23.20%   1.10% | 53.57 vs 46.43
+   AA6014_IA_interior           6579 |     66.93%     11.11%   11.67%  10.29% | 48.77 vs 51.23 |     71.62%      9.75%    9.33%   9.30% | 51.11 vs 48.89
+   AA6014_NoIA                  3669 |     62.52%     10.33%    9.51%  17.63% | 52.06 vs 47.94 |     74.35%      6.74%    7.88%  11.03% | 46.11 vs 53.89
+   Al1050                       7830 |     69.48%     15.25%   14.57%   0.70% | 51.13 vs 48.87 |     72.77%     13.04%   13.21%   0.98% | 49.68 vs 50.32
+   Ti64BisQue                   3129 |     70.09%     14.22%   15.08%   0.61% | 48.53 vs 51.47 |     51.18%     22.88%   24.56%   1.38% | 48.23 vs 51.77
+
+A2. every boundary of a measured slice, read in the hidden slices: share displaced toward the first / second side (among displaced)
+   lag model = a reconstruction that follows the NEAREST measured slice: hidden slice 1 reads distance 1 from below, slice 3 distance 1 from above, slice 2 distance 2 from either
+   volume               |  x: lag model -x vs +x |  y: lag model -y vs +y | from below d=1,2,3 (-x vs +x) | from above d=1,2,3
+   PureIron             -x/+x   from below d=1,2,3:  46.1/ 53.9  45.8/ 54.2  45.7/ 54.3 | from above d=3,2,1 (i.e. hidden slice 1,2,3):  52.9/ 47.1  52.6/ 47.4  51.8/ 48.2
+                        -y/+y   from below d=1,2,3:  53.9/ 46.1  54.3/ 45.7  53.4/ 46.6 | from above d=3,2,1 (i.e. hidden slice 1,2,3):  46.8/ 53.2  46.3/ 53.7  46.7/ 53.3
+   E309L                -x/+x   from below d=1,2,3:  68.9/ 31.1  69.1/ 30.9  69.1/ 30.9 | from above d=3,2,1 (i.e. hidden slice 1,2,3):  32.0/ 68.0  32.0/ 68.0  31.6/ 68.4
+                        -y/+y   from below d=1,2,3:  56.5/ 43.5  56.6/ 43.4  57.0/ 43.0 | from above d=3,2,1 (i.e. hidden slice 1,2,3):  43.1/ 56.9  43.0/ 57.0  43.2/ 56.8
+   NIST_IN718           -x/+x   from below d=1,2,3:  48.0/ 52.0  48.3/ 51.7  48.2/ 51.8 | from above d=3,2,1 (i.e. hidden slice 1,2,3):  51.4/ 48.6  51.4/ 48.6  51.9/ 48.1
+                        -y/+y   from below d=1,2,3:  38.7/ 61.3  38.9/ 61.1  39.5/ 60.5 | from above d=3,2,1 (i.e. hidden slice 1,2,3):  59.9/ 40.1  60.6/ 39.4  60.8/ 39.2
+   BeladiFerrite        -x/+x   from below d=1,2,3:  49.0/ 51.0  49.0/ 51.0  49.0/ 51.0 | from above d=3,2,1 (i.e. hidden slice 1,2,3):  51.1/ 48.9  51.4/ 48.6  51.6/ 48.4
+                        -y/+y   from below d=1,2,3:  55.6/ 44.4  55.7/ 44.3  55.1/ 44.9 | from above d=3,2,1 (i.e. hidden slice 1,2,3):  44.8/ 55.2  44.8/ 55.2  45.5/ 54.5
+   SmallIN100           -x/+x   from below d=1,2,3:  50.8/ 49.2  50.7/ 49.3  50.1/ 49.9 | from above d=3,2,1 (i.e. hidden slice 1,2,3):  49.6/ 50.4  49.6/ 50.4  50.0/ 50.0
+                        -y/+y   from below d=1,2,3:  52.6/ 47.4  52.4/ 47.6  51.8/ 48.2 | from above d=3,2,1 (i.e. hidden slice 1,2,3):  48.3/ 51.7  48.1/ 51.9  47.9/ 52.1
+   AA6014_IA_interior   -x/+x   from below d=1,2,3:  47.5/ 52.5  47.0/ 53.0  46.6/ 53.4 | from above d=3,2,1 (i.e. hidden slice 1,2,3):  53.5/ 46.5  53.3/ 46.7  54.2/ 45.8
+                        -y/+y   from below d=1,2,3:  52.4/ 47.6  51.5/ 48.5  51.3/ 48.7 | from above d=3,2,1 (i.e. hidden slice 1,2,3):  48.9/ 51.1  48.9/ 51.1  48.6/ 51.4
+   AA6014_NoIA          -x/+x   from below d=1,2,3:  51.8/ 48.2  50.3/ 49.7  50.0/ 50.0 | from above d=3,2,1 (i.e. hidden slice 1,2,3):  50.7/ 49.3  50.6/ 49.4  51.1/ 48.9
+                        -y/+y   from below d=1,2,3:  52.1/ 47.9  51.9/ 48.1  52.7/ 47.3 | from above d=3,2,1 (i.e. hidden slice 1,2,3):  47.0/ 53.0  47.6/ 52.4  48.1/ 51.9
+   Al1050               -x/+x   from below d=1,2,3:  51.6/ 48.4  51.7/ 48.3  51.9/ 48.1 | from above d=3,2,1 (i.e. hidden slice 1,2,3):  46.8/ 53.2  47.2/ 52.8  47.7/ 52.3
+                        -y/+y   from below d=1,2,3:  52.8/ 47.2  54.2/ 45.8  54.8/ 45.2 | from above d=3,2,1 (i.e. hidden slice 1,2,3):  45.5/ 54.5  45.8/ 54.2  47.0/ 53.0
+   Ti64BisQue           -x/+x   from below d=1,2,3:  48.4/ 51.6  47.2/ 52.8  46.4/ 53.6 | from above d=3,2,1 (i.e. hidden slice 1,2,3):  54.0/ 46.0  53.2/ 46.8  51.4/ 48.6
+                        -y/+y   from below d=1,2,3:  46.1/ 53.9  45.7/ 54.3  45.8/ 54.2 | from above d=3,2,1 (i.e. hidden slice 1,2,3):  54.1/ 45.9  54.1/ 45.9  53.5/ 46.5
+
+B. columns that change grain between z and z+4: the reference labels in the three hidden slices
+   volume                 columns |       A A A |       A A B |       A B B |       B B B | non-monotone |  other
+   PureIron                240751 |      22.23% |      22.75% |      22.79% |      22.45% |        1.48% |   8.31%
+                        nearest-measured-slice rule on these columns: error 67.76%
+   E309L                   277101 |      23.58% |      23.99% |      24.02% |      23.65% |        0.40% |   4.36%
+                        nearest-measured-slice rule on these columns: error 71.59%
+   NIST_IN718              874065 |      18.77% |      17.80% |      17.78% |      18.62% |        1.53% |  25.49%
+                        nearest-measured-slice rule on these columns: error 54.35%
+   BeladiFerrite          1351002 |      21.54% |      22.85% |      22.88% |      21.79% |        0.64% |  10.30%
+                        nearest-measured-slice rule on these columns: error 67.27%
+   SmallIN100              142191 |      21.22% |      22.44% |      22.47% |      21.53% |        0.75% |  11.60%
+                        nearest-measured-slice rule on these columns: error 66.13%
+   AA6014_IA_interior      224556 |      21.41% |      21.59% |      21.63% |      21.44% |        0.39% |  13.54%
+                        nearest-measured-slice rule on these columns: error 64.63%
+   AA6014_NoIA             137009 |      20.36% |      20.28% |      20.27% |      20.15% |        0.23% |  18.71%
+                        nearest-measured-slice rule on these columns: error 60.91%
+   Al1050                  113755 |      23.17% |      22.23% |      22.33% |      23.48% |        1.51% |   7.26%
+                        nearest-measured-slice rule on these columns: error 67.74%
+   Ti64BisQue              106538 |      21.20% |      21.93% |      21.92% |      20.90% |        0.27% |  13.79%
+                        nearest-measured-slice rule on these columns: error 65.05%

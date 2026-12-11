@@ -1,0 +1,1469 @@
+{
+  "complete": true,
+  "scope": "local supervised training of public architecture, no released weights",
+  "code_commit": "2203058b2c6aa7d246448d7749f2fb2047c7cb12",
+  "inputs": {
+    "data\\processed\\PureIron_full.npz": "f6b3779be80fae9b40c6edca66b70518433d6ebded7dc7a5a044937358fd7653",
+    "data\\processed\\E309L_full.npz": "c5a296a331d06e7b6780cd84400b3b2730ef8dd6fe6796c02d6097aa0e131c77",
+    "data\\processed\\BeladiFerrite_full.npz": "c988e5dabe28a26a30f06fde7ec409532c9bbe298b8b79fedf7026ed32148a1b",
+    "results\\exp4\\beladi_ferrite_axis_replay.json": "fe04c85888828ac3d8c819343917cc8d01bf4fbfe8472b8a268aa71f50ca4ea6",
+    "E:\\01-\u5b66\u672f\u7814\u7a76\\AI\u6750\u6599\\scripts\\exp7_qrbsa_beladi_architecture_replay.py": "5097708fffc5b66798ad1cf60539d99e201ada8cfd79ddfc4223214ebd1dea43",
+    "data\\external\\qrbsa\\2203058b2c6aa7d246448d7749f2fb2047c7cb12\\model\\qrbsa_1d.py": "fb2e28452102f10e61ab6d963dad009d79086a20388ad633630f434551ef7caf"
+  },
+  "training_inputs": {
+    "data\\processed\\PureIron_full.npz": "f6b3779be80fae9b40c6edca66b70518433d6ebded7dc7a5a044937358fd7653",
+    "data\\processed\\E309L_full.npz": "c5a296a331d06e7b6780cd84400b3b2730ef8dd6fe6796c02d6097aa0e131c77",
+    "data\\processed\\BeladiFerrite_full.npz": "c988e5dabe28a26a30f06fde7ec409532c9bbe298b8b79fedf7026ed32148a1b",
+    "results\\exp4\\beladi_ferrite_axis_replay.json": "fe04c85888828ac3d8c819343917cc8d01bf4fbfe8472b8a268aa71f50ca4ea6",
+    "E:\\01-\u5b66\u672f\u7814\u7a76\\AI\u6750\u6599\\scripts\\exp7_qrbsa_beladi_architecture_replay.py": "e39e6f52a947786cc4a9f2000d31b2f4fd34cac65cd9a9ac93a56b90520ce9ff",
+    "data\\external\\qrbsa\\2203058b2c6aa7d246448d7749f2fb2047c7cb12\\model\\qrbsa_1d.py": "fb2e28452102f10e61ab6d963dad009d79086a20388ad633630f434551ef7caf"
+  },
+  "checkpoint_sha256": "10bdd1928eec45d4ced4825b6389d8c6c6becb920ee866dbaf257af0cc70af27",
+  "seed": 18074,
+  "steps": 384,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "training": {
+    "seconds": 83.3763864,
+    "curve": [
+      [
+        32,
+        0.04128531739115715
+      ],
+      [
+        64,
+        0.028971627354621887
+      ],
+      [
+        96,
+        0.03736888989806175
+      ],
+      [
+        128,
+        0.024801308289170265
+      ],
+      [
+        160,
+        0.022734439000487328
+      ],
+      [
+        192,
+        0.03818747401237488
+      ],
+      [
+        224,
+        0.0227010827511549
+      ],
+      [
+        256,
+        0.04002329707145691
+      ],
+      [
+        288,
+        0.007306935265660286
+      ],
+      [
+        320,
+        0.014100104570388794
+      ],
+      [
+        352,
+        0.01005556806921959
+      ],
+      [
+        384,
+        0.018680717796087265
+      ]
+    ],
+    "peak_bytes": 274582528
+  },
+  "peak_inference_bytes": 78522368,
+  "inference_and_scoring_seconds": 141.95815099999982,
+  "keep": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    48,
+    52,
+    56,
+    60
+  ],
+  "rows": [
+    {
+      "origin_zyx": [
+        2,
+        5,
+        21
+      ],
+      "hidden_count": 184320,
+      "scores": {
+        "bounded_flow": {
+          "hidden_deg": 4.5085015296936035,
+          "p90_deg": 8.938602447509766,
+          "strict_f1": 0.28866656245114897,
+          "c2_rmse_zyx": [
+            0.011065554624337615,
+            0.0017692529034543994,
+            0.0013624652343278798
+          ],
+          "predicted_instances": 48,
+          "reference_instances": 60,
+          "matched_iou_gt_half": 21,
+          "instance_f1": 0.3888888888888889,
+          "predicted_hidden_contacts": 143,
+          "reference_hidden_contacts": 184,
+          "known_identity_contacts": 54,
+          "matched_contacts": 54,
+          "contact_f1": 0.3302752293577982,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 7,
+          "interior_aspect_records": 7,
+          "reference_interior_size_records": 15,
+          "reference_interior_aspect_records": 15,
+          "log_volume_w1": 0.5060367672525012,
+          "log_aspect_w1": 0.23840722939645578
+        },
+        "nearest": {
+          "hidden_deg": 5.459529399871826,
+          "p90_deg": 14.493233680725098,
+          "strict_f1": 0.2330736687637573,
+          "c2_rmse_zyx": [
+            0.00601211924601778,
+            0.0044644941956577585,
+            0.0018333481227995113
+          ],
+          "predicted_instances": 60,
+          "reference_instances": 60,
+          "matched_iou_gt_half": 17,
+          "instance_f1": 0.2833333333333333,
+          "predicted_hidden_contacts": 180,
+          "reference_hidden_contacts": 184,
+          "known_identity_contacts": 40,
+          "matched_contacts": 40,
+          "contact_f1": 0.21978021978021978,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 19,
+          "interior_aspect_records": 19,
+          "reference_interior_size_records": 15,
+          "reference_interior_aspect_records": 15,
+          "log_volume_w1": 0.13541062194071005,
+          "log_aspect_w1": 0.24435338300885956
+        },
+        "qrbsa_1": {
+          "hidden_deg": 30.207307815551758,
+          "p90_deg": 51.39156723022461,
+          "strict_f1": 0.0683914620196169,
+          "c2_rmse_zyx": [
+            0.29210476023542015,
+            0.09623132619045982,
+            0.16677895650681163
+          ],
+          "predicted_instances": 96,
+          "reference_instances": 60,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 465,
+          "reference_hidden_contacts": 184,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 12,
+          "interior_size_records": 35,
+          "interior_aspect_records": 35,
+          "reference_interior_size_records": 15,
+          "reference_interior_aspect_records": 15,
+          "log_volume_w1": 2.1896071035865865,
+          "log_aspect_w1": 0.6548367415747418
+        },
+        "qrbsa_2": {
+          "hidden_deg": 30.34615707397461,
+          "p90_deg": 50.803924560546875,
+          "strict_f1": 0.059946006452887335,
+          "c2_rmse_zyx": [
+            0.24831610598075998,
+            0.10986894879895621,
+            0.15720373467028
+          ],
+          "predicted_instances": 61,
+          "reference_instances": 60,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 281,
+          "reference_hidden_contacts": 184,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 6,
+          "interior_size_records": 10,
+          "interior_aspect_records": 10,
+          "reference_interior_size_records": 15,
+          "reference_interior_aspect_records": 15,
+          "log_volume_w1": 2.8606983152524537,
+          "log_aspect_w1": 0.4669446104686489
+        }
+      }
+    },
+    {
+      "origin_zyx": [
+        2,
+        5,
+        85
+      ],
+      "hidden_count": 184320,
+      "scores": {
+        "bounded_flow": {
+          "hidden_deg": 4.236201286315918,
+          "p90_deg": 6.7474684715271,
+          "strict_f1": 0.31076627300192255,
+          "c2_rmse_zyx": [
+            0.027526269156371703,
+            0.0021576117243654576,
+            0.005216883043769137
+          ],
+          "predicted_instances": 72,
+          "reference_instances": 86,
+          "matched_iou_gt_half": 31,
+          "instance_f1": 0.3924050632911392,
+          "predicted_hidden_contacts": 242,
+          "reference_hidden_contacts": 287,
+          "known_identity_contacts": 93,
+          "matched_contacts": 89,
+          "contact_f1": 0.33648393194706994,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 21,
+          "interior_aspect_records": 21,
+          "reference_interior_size_records": 24,
+          "reference_interior_aspect_records": 24,
+          "log_volume_w1": 0.20748720242712168,
+          "log_aspect_w1": 0.10171640378150068
+        },
+        "nearest": {
+          "hidden_deg": 5.312315940856934,
+          "p90_deg": 19.732011795043945,
+          "strict_f1": 0.26006149073484197,
+          "c2_rmse_zyx": [
+            0.025691093927767878,
+            0.003400375753384581,
+            0.0008779574383012948
+          ],
+          "predicted_instances": 81,
+          "reference_instances": 86,
+          "matched_iou_gt_half": 23,
+          "instance_f1": 0.2754491017964072,
+          "predicted_hidden_contacts": 279,
+          "reference_hidden_contacts": 287,
+          "known_identity_contacts": 69,
+          "matched_contacts": 67,
+          "contact_f1": 0.23674911660777384,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 25,
+          "interior_aspect_records": 25,
+          "reference_interior_size_records": 24,
+          "reference_interior_aspect_records": 24,
+          "log_volume_w1": 0.7133044941558027,
+          "log_aspect_w1": 0.1317405658269572
+        },
+        "qrbsa_1": {
+          "hidden_deg": 33.268680572509766,
+          "p90_deg": 52.34687042236328,
+          "strict_f1": 0.029575455586586568,
+          "c2_rmse_zyx": [
+            0.24472687559755577,
+            0.29053374192539855,
+            0.12498521303145335
+          ],
+          "predicted_instances": 7,
+          "reference_instances": 86,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 17,
+          "reference_hidden_contacts": 287,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 1,
+          "interior_size_records": 1,
+          "interior_aspect_records": 0,
+          "reference_interior_size_records": 24,
+          "reference_interior_aspect_records": 24,
+          "log_volume_w1": 1.3740455380501055,
+          "log_aspect_w1": null
+        },
+        "qrbsa_2": {
+          "hidden_deg": 33.119937896728516,
+          "p90_deg": 51.9894905090332,
+          "strict_f1": 0.01712128701748079,
+          "c2_rmse_zyx": [
+            0.3265463321847733,
+            0.25793964115197776,
+            0.2828457031177123
+          ],
+          "predicted_instances": 2,
+          "reference_instances": 86,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 1,
+          "reference_hidden_contacts": 287,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 0,
+          "interior_aspect_records": 0,
+          "reference_interior_size_records": 24,
+          "reference_interior_aspect_records": 24,
+          "log_volume_w1": null,
+          "log_aspect_w1": null
+        }
+      }
+    },
+    {
+      "origin_zyx": [
+        2,
+        5,
+        149
+      ],
+      "hidden_count": 184320,
+      "scores": {
+        "bounded_flow": {
+          "hidden_deg": 3.4067342281341553,
+          "p90_deg": 4.398687839508057,
+          "strict_f1": 0.278056689652478,
+          "c2_rmse_zyx": [
+            0.006534521929919204,
+            0.0018252653132469075,
+            0.0025467605907693036
+          ],
+          "predicted_instances": 65,
+          "reference_instances": 72,
+          "matched_iou_gt_half": 24,
+          "instance_f1": 0.35036496350364965,
+          "predicted_hidden_contacts": 208,
+          "reference_hidden_contacts": 233,
+          "known_identity_contacts": 57,
+          "matched_contacts": 56,
+          "contact_f1": 0.25396825396825395,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 12,
+          "interior_aspect_records": 12,
+          "reference_interior_size_records": 11,
+          "reference_interior_aspect_records": 11,
+          "log_volume_w1": 0.4594800017902999,
+          "log_aspect_w1": 0.06874423397726277
+        },
+        "nearest": {
+          "hidden_deg": 4.1370320320129395,
+          "p90_deg": 6.105044841766357,
+          "strict_f1": 0.24100144288889755,
+          "c2_rmse_zyx": [
+            0.008707224856455986,
+            0.007528031687558007,
+            0.0051518637253069495
+          ],
+          "predicted_instances": 64,
+          "reference_instances": 72,
+          "matched_iou_gt_half": 22,
+          "instance_f1": 0.3235294117647059,
+          "predicted_hidden_contacts": 216,
+          "reference_hidden_contacts": 233,
+          "known_identity_contacts": 57,
+          "matched_contacts": 55,
+          "contact_f1": 0.24498886414253898,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 17,
+          "interior_aspect_records": 17,
+          "reference_interior_size_records": 11,
+          "reference_interior_aspect_records": 11,
+          "log_volume_w1": 0.28755640797865617,
+          "log_aspect_w1": 0.07181444034269278
+        },
+        "qrbsa_1": {
+          "hidden_deg": 31.533279418945312,
+          "p90_deg": 56.16407775878906,
+          "strict_f1": 0.04981213801703063,
+          "c2_rmse_zyx": [
+            0.20305607718759053,
+            0.03851082065009803,
+            0.21133415306624767
+          ],
+          "predicted_instances": 33,
+          "reference_instances": 72,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 123,
+          "reference_hidden_contacts": 233,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 6,
+          "interior_size_records": 1,
+          "interior_aspect_records": 1,
+          "reference_interior_size_records": 11,
+          "reference_interior_aspect_records": 11,
+          "log_volume_w1": 2.8886562859338074,
+          "log_aspect_w1": 0.7020725545857434
+        },
+        "qrbsa_2": {
+          "hidden_deg": 31.708946228027344,
+          "p90_deg": 56.26742172241211,
+          "strict_f1": 0.0557466125593232,
+          "c2_rmse_zyx": [
+            0.19539268248855748,
+            0.0331345924176291,
+            0.17549886598786332
+          ],
+          "predicted_instances": 28,
+          "reference_instances": 72,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 91,
+          "reference_hidden_contacts": 233,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 5,
+          "interior_size_records": 0,
+          "interior_aspect_records": 0,
+          "reference_interior_size_records": 11,
+          "reference_interior_aspect_records": 11,
+          "log_volume_w1": null,
+          "log_aspect_w1": null
+        }
+      }
+    },
+    {
+      "origin_zyx": [
+        2,
+        69,
+        21
+      ],
+      "hidden_count": 184320,
+      "scores": {
+        "bounded_flow": {
+          "hidden_deg": 5.537733554840088,
+          "p90_deg": 25.488515853881836,
+          "strict_f1": 0.31797140211912356,
+          "c2_rmse_zyx": [
+            0.009418824615717195,
+            0.0057690338875271245,
+            0.005221383100324773
+          ],
+          "predicted_instances": 101,
+          "reference_instances": 141,
+          "matched_iou_gt_half": 52,
+          "instance_f1": 0.4297520661157025,
+          "predicted_hidden_contacts": 418,
+          "reference_hidden_contacts": 574,
+          "known_identity_contacts": 205,
+          "matched_contacts": 195,
+          "contact_f1": 0.39314516129032256,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 39,
+          "interior_aspect_records": 39,
+          "reference_interior_size_records": 56,
+          "reference_interior_aspect_records": 56,
+          "log_volume_w1": 0.6140171782575939,
+          "log_aspect_w1": 0.05021999459134607
+        },
+        "nearest": {
+          "hidden_deg": 7.054875373840332,
+          "p90_deg": 34.529319763183594,
+          "strict_f1": 0.2520279893491857,
+          "c2_rmse_zyx": [
+            0.00567422877686491,
+            0.001560259057983243,
+            0.0037397828446546545
+          ],
+          "predicted_instances": 121,
+          "reference_instances": 141,
+          "matched_iou_gt_half": 40,
+          "instance_f1": 0.3053435114503817,
+          "predicted_hidden_contacts": 503,
+          "reference_hidden_contacts": 574,
+          "known_identity_contacts": 146,
+          "matched_contacts": 139,
+          "contact_f1": 0.25812441968430827,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 47,
+          "interior_aspect_records": 47,
+          "reference_interior_size_records": 56,
+          "reference_interior_aspect_records": 56,
+          "log_volume_w1": 0.5102249146963257,
+          "log_aspect_w1": 0.1185202563855703
+        },
+        "qrbsa_1": {
+          "hidden_deg": 28.102479934692383,
+          "p90_deg": 44.459266662597656,
+          "strict_f1": 0.07758364154232028,
+          "c2_rmse_zyx": [
+            0.024971424582930286,
+            0.0466208811748153,
+            0.0571070244361918
+          ],
+          "predicted_instances": 59,
+          "reference_instances": 141,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 260,
+          "reference_hidden_contacts": 574,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 3,
+          "interior_size_records": 4,
+          "interior_aspect_records": 4,
+          "reference_interior_size_records": 56,
+          "reference_interior_aspect_records": 56,
+          "log_volume_w1": 1.9945490170796905,
+          "log_aspect_w1": 0.4584038343367861
+        },
+        "qrbsa_2": {
+          "hidden_deg": 28.360557556152344,
+          "p90_deg": 44.747806549072266,
+          "strict_f1": 0.07655270568997366,
+          "c2_rmse_zyx": [
+            0.06721333325526752,
+            0.022849580680197164,
+            0.12660571015965885
+          ],
+          "predicted_instances": 82,
+          "reference_instances": 141,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 392,
+          "reference_hidden_contacts": 574,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 10,
+          "interior_size_records": 13,
+          "interior_aspect_records": 13,
+          "reference_interior_size_records": 56,
+          "reference_interior_aspect_records": 56,
+          "log_volume_w1": 2.639038060093697,
+          "log_aspect_w1": 0.3342497951708339
+        }
+      }
+    },
+    {
+      "origin_zyx": [
+        2,
+        69,
+        85
+      ],
+      "hidden_count": 184320,
+      "scores": {
+        "bounded_flow": {
+          "hidden_deg": 5.094073295593262,
+          "p90_deg": 20.238698959350586,
+          "strict_f1": 0.3301378070701019,
+          "c2_rmse_zyx": [
+            0.011505294045323668,
+            0.0073251716863610575,
+            0.003297369163805542
+          ],
+          "predicted_instances": 103,
+          "reference_instances": 113,
+          "matched_iou_gt_half": 49,
+          "instance_f1": 0.4537037037037037,
+          "predicted_hidden_contacts": 413,
+          "reference_hidden_contacts": 471,
+          "known_identity_contacts": 179,
+          "matched_contacts": 172,
+          "contact_f1": 0.3891402714932127,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 27,
+          "interior_aspect_records": 27,
+          "reference_interior_size_records": 36,
+          "reference_interior_aspect_records": 36,
+          "log_volume_w1": 0.1733914838525605,
+          "log_aspect_w1": 0.08335607456383436
+        },
+        "nearest": {
+          "hidden_deg": 6.451708793640137,
+          "p90_deg": 39.022762298583984,
+          "strict_f1": 0.2604816260044005,
+          "c2_rmse_zyx": [
+            0.011039597397856636,
+            0.0042966089908738625,
+            0.00273043400620854
+          ],
+          "predicted_instances": 108,
+          "reference_instances": 113,
+          "matched_iou_gt_half": 43,
+          "instance_f1": 0.3891402714932127,
+          "predicted_hidden_contacts": 426,
+          "reference_hidden_contacts": 471,
+          "known_identity_contacts": 162,
+          "matched_contacts": 158,
+          "contact_f1": 0.35228539576365664,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 31,
+          "interior_aspect_records": 31,
+          "reference_interior_size_records": 36,
+          "reference_interior_aspect_records": 36,
+          "log_volume_w1": 0.37292671031678154,
+          "log_aspect_w1": 0.06694541434725738
+        },
+        "qrbsa_1": {
+          "hidden_deg": 29.43355941772461,
+          "p90_deg": 48.87049865722656,
+          "strict_f1": 0.06510919984538074,
+          "c2_rmse_zyx": [
+            0.036746628759424554,
+            0.007355533721124267,
+            0.08495455007400629
+          ],
+          "predicted_instances": 49,
+          "reference_instances": 113,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 245,
+          "reference_hidden_contacts": 471,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 10,
+          "interior_size_records": 12,
+          "interior_aspect_records": 11,
+          "reference_interior_size_records": 36,
+          "reference_interior_aspect_records": 36,
+          "log_volume_w1": 1.850222059710563,
+          "log_aspect_w1": 0.5087161043226648
+        },
+        "qrbsa_2": {
+          "hidden_deg": 29.609113693237305,
+          "p90_deg": 48.763275146484375,
+          "strict_f1": 0.06507668400783731,
+          "c2_rmse_zyx": [
+            0.04047784575393022,
+            0.10752794092368873,
+            0.03424636947297106
+          ],
+          "predicted_instances": 55,
+          "reference_instances": 113,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 204,
+          "reference_hidden_contacts": 471,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 26,
+          "interior_size_records": 8,
+          "interior_aspect_records": 8,
+          "reference_interior_size_records": 36,
+          "reference_interior_aspect_records": 36,
+          "log_volume_w1": 2.190437020368829,
+          "log_aspect_w1": 0.7514596535757766
+        }
+      }
+    },
+    {
+      "origin_zyx": [
+        2,
+        69,
+        149
+      ],
+      "hidden_count": 184320,
+      "scores": {
+        "bounded_flow": {
+          "hidden_deg": 6.255698204040527,
+          "p90_deg": 32.52183532714844,
+          "strict_f1": 0.3321625689914701,
+          "c2_rmse_zyx": [
+            0.009599985291954934,
+            0.010165012106525982,
+            0.010320552510041029
+          ],
+          "predicted_instances": 153,
+          "reference_instances": 193,
+          "matched_iou_gt_half": 70,
+          "instance_f1": 0.4046242774566474,
+          "predicted_hidden_contacts": 697,
+          "reference_hidden_contacts": 871,
+          "known_identity_contacts": 324,
+          "matched_contacts": 303,
+          "contact_f1": 0.3864795918367347,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 65,
+          "interior_aspect_records": 65,
+          "reference_interior_size_records": 87,
+          "reference_interior_aspect_records": 87,
+          "log_volume_w1": 0.45641862419593826,
+          "log_aspect_w1": 0.06664726806732435
+        },
+        "nearest": {
+          "hidden_deg": 7.773923873901367,
+          "p90_deg": 40.56721115112305,
+          "strict_f1": 0.26827953663859755,
+          "c2_rmse_zyx": [
+            0.006579966390647653,
+            0.005233238401037825,
+            0.004901622433615988
+          ],
+          "predicted_instances": 197,
+          "reference_instances": 193,
+          "matched_iou_gt_half": 64,
+          "instance_f1": 0.3282051282051282,
+          "predicted_hidden_contacts": 873,
+          "reference_hidden_contacts": 871,
+          "known_identity_contacts": 301,
+          "matched_contacts": 279,
+          "contact_f1": 0.31995412844036697,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 81,
+          "interior_aspect_records": 81,
+          "reference_interior_size_records": 87,
+          "reference_interior_aspect_records": 87,
+          "log_volume_w1": 0.20722271646985713,
+          "log_aspect_w1": 0.08559722207991088
+        },
+        "qrbsa_1": {
+          "hidden_deg": 30.731298446655273,
+          "p90_deg": 51.25917053222656,
+          "strict_f1": 0.06116987964154359,
+          "c2_rmse_zyx": [
+            0.1878053644831036,
+            0.18532471635166034,
+            0.11170924897397187
+          ],
+          "predicted_instances": 38,
+          "reference_instances": 193,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 161,
+          "reference_hidden_contacts": 871,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 1,
+          "interior_size_records": 8,
+          "interior_aspect_records": 8,
+          "reference_interior_size_records": 87,
+          "reference_interior_aspect_records": 87,
+          "log_volume_w1": 2.6513991732587603,
+          "log_aspect_w1": 0.12078378232754815
+        },
+        "qrbsa_2": {
+          "hidden_deg": 30.734155654907227,
+          "p90_deg": 50.709617614746094,
+          "strict_f1": 0.06721506180442528,
+          "c2_rmse_zyx": [
+            0.1431101472076037,
+            0.16108652903554255,
+            0.07667969229838183
+          ],
+          "predicted_instances": 39,
+          "reference_instances": 193,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 167,
+          "reference_hidden_contacts": 871,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 2,
+          "interior_size_records": 5,
+          "interior_aspect_records": 5,
+          "reference_interior_size_records": 87,
+          "reference_interior_aspect_records": 87,
+          "log_volume_w1": 2.6586783198736916,
+          "log_aspect_w1": 0.298560493867975
+        }
+      }
+    },
+    {
+      "origin_zyx": [
+        2,
+        133,
+        21
+      ],
+      "hidden_count": 184320,
+      "scores": {
+        "bounded_flow": {
+          "hidden_deg": 7.258922100067139,
+          "p90_deg": 39.68281936645508,
+          "strict_f1": 0.3273652827555584,
+          "c2_rmse_zyx": [
+            0.006374219150236048,
+            0.006607791037260561,
+            0.00558886979386798
+          ],
+          "predicted_instances": 192,
+          "reference_instances": 217,
+          "matched_iou_gt_half": 95,
+          "instance_f1": 0.46454767726161367,
+          "predicted_hidden_contacts": 892,
+          "reference_hidden_contacts": 1023,
+          "known_identity_contacts": 443,
+          "matched_contacts": 418,
+          "contact_f1": 0.43655352480417753,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 59,
+          "interior_aspect_records": 59,
+          "reference_interior_size_records": 85,
+          "reference_interior_aspect_records": 85,
+          "log_volume_w1": 0.6513645189996713,
+          "log_aspect_w1": 0.07402093464914292
+        },
+        "nearest": {
+          "hidden_deg": 8.908256530761719,
+          "p90_deg": 44.579994201660156,
+          "strict_f1": 0.26570930054917224,
+          "c2_rmse_zyx": [
+            0.007638916285379572,
+            0.0044632105089854966,
+            0.0028050053162863176
+          ],
+          "predicted_instances": 210,
+          "reference_instances": 217,
+          "matched_iou_gt_half": 76,
+          "instance_f1": 0.3559718969555035,
+          "predicted_hidden_contacts": 960,
+          "reference_hidden_contacts": 1023,
+          "known_identity_contacts": 359,
+          "matched_contacts": 338,
+          "contact_f1": 0.34089762985375693,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 72,
+          "interior_aspect_records": 72,
+          "reference_interior_size_records": 85,
+          "reference_interior_aspect_records": 85,
+          "log_volume_w1": 0.3217498667703556,
+          "log_aspect_w1": 0.14656017789139628
+        },
+        "qrbsa_1": {
+          "hidden_deg": 30.289674758911133,
+          "p90_deg": 45.953006744384766,
+          "strict_f1": 0.10952120150882849,
+          "c2_rmse_zyx": [
+            0.047307608939889625,
+            0.07832568961426202,
+            0.10486676669976876
+          ],
+          "predicted_instances": 186,
+          "reference_instances": 217,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 971,
+          "reference_hidden_contacts": 1023,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 11,
+          "interior_size_records": 53,
+          "interior_aspect_records": 53,
+          "reference_interior_size_records": 85,
+          "reference_interior_aspect_records": 85,
+          "log_volume_w1": 2.149601648255292,
+          "log_aspect_w1": 0.27969355416956415
+        },
+        "qrbsa_2": {
+          "hidden_deg": 30.19667625427246,
+          "p90_deg": 46.00883102416992,
+          "strict_f1": 0.10814755526260035,
+          "c2_rmse_zyx": [
+            0.0381442635423602,
+            0.052629411610856124,
+            0.1066924650600836
+          ],
+          "predicted_instances": 184,
+          "reference_instances": 217,
+          "matched_iou_gt_half": 1,
+          "instance_f1": 0.004987531172069825,
+          "predicted_hidden_contacts": 957,
+          "reference_hidden_contacts": 1023,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 14,
+          "interior_size_records": 61,
+          "interior_aspect_records": 61,
+          "reference_interior_size_records": 85,
+          "reference_interior_aspect_records": 85,
+          "log_volume_w1": 1.8547375192843905,
+          "log_aspect_w1": 0.31604065725178576
+        }
+      }
+    },
+    {
+      "origin_zyx": [
+        2,
+        133,
+        85
+      ],
+      "hidden_count": 184320,
+      "scores": {
+        "bounded_flow": {
+          "hidden_deg": 6.711048603057861,
+          "p90_deg": 38.377593994140625,
+          "strict_f1": 0.3219678647752557,
+          "c2_rmse_zyx": [
+            0.009695111658151167,
+            0.008033908349563598,
+            0.009521960763109821
+          ],
+          "predicted_instances": 179,
+          "reference_instances": 189,
+          "matched_iou_gt_half": 88,
+          "instance_f1": 0.4782608695652174,
+          "predicted_hidden_contacts": 773,
+          "reference_hidden_contacts": 832,
+          "known_identity_contacts": 386,
+          "matched_contacts": 367,
+          "contact_f1": 0.4573208722741433,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 68,
+          "interior_aspect_records": 68,
+          "reference_interior_size_records": 63,
+          "reference_interior_aspect_records": 63,
+          "log_volume_w1": 0.23916356488440463,
+          "log_aspect_w1": 0.05006528420220288
+        },
+        "nearest": {
+          "hidden_deg": 8.30228042602539,
+          "p90_deg": 42.75560760498047,
+          "strict_f1": 0.26397685373039537,
+          "c2_rmse_zyx": [
+            0.007264531338216959,
+            0.0010900820646455188,
+            0.00144709748483828
+          ],
+          "predicted_instances": 219,
+          "reference_instances": 189,
+          "matched_iou_gt_half": 74,
+          "instance_f1": 0.3627450980392157,
+          "predicted_hidden_contacts": 935,
+          "reference_hidden_contacts": 832,
+          "known_identity_contacts": 317,
+          "matched_contacts": 305,
+          "contact_f1": 0.34521788341822296,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 95,
+          "interior_aspect_records": 95,
+          "reference_interior_size_records": 63,
+          "reference_interior_aspect_records": 63,
+          "log_volume_w1": 0.48767340545346594,
+          "log_aspect_w1": 0.1400813789399261
+        },
+        "qrbsa_1": {
+          "hidden_deg": 29.164134979248047,
+          "p90_deg": 48.070430755615234,
+          "strict_f1": 0.09884941553976621,
+          "c2_rmse_zyx": [
+            0.02966068524756391,
+            0.07777361355978898,
+            0.1356709150741476
+          ],
+          "predicted_instances": 91,
+          "reference_instances": 189,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 462,
+          "reference_hidden_contacts": 832,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 6,
+          "interior_size_records": 23,
+          "interior_aspect_records": 22,
+          "reference_interior_size_records": 63,
+          "reference_interior_aspect_records": 63,
+          "log_volume_w1": 1.8149764673820135,
+          "log_aspect_w1": 0.41711262660503284
+        },
+        "qrbsa_2": {
+          "hidden_deg": 29.190113067626953,
+          "p90_deg": 47.90803909301758,
+          "strict_f1": 0.09899470625765179,
+          "c2_rmse_zyx": [
+            0.06901577573425877,
+            0.05306364679778034,
+            0.1625788509136383
+          ],
+          "predicted_instances": 131,
+          "reference_instances": 189,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 701,
+          "reference_hidden_contacts": 832,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 14,
+          "interior_size_records": 45,
+          "interior_aspect_records": 45,
+          "reference_interior_size_records": 63,
+          "reference_interior_aspect_records": 63,
+          "log_volume_w1": 1.3595380502231034,
+          "log_aspect_w1": 0.3607459129191124
+        }
+      }
+    },
+    {
+      "origin_zyx": [
+        2,
+        133,
+        149
+      ],
+      "hidden_count": 184320,
+      "scores": {
+        "bounded_flow": {
+          "hidden_deg": 6.4659905433654785,
+          "p90_deg": 34.328102111816406,
+          "strict_f1": 0.3407736336468165,
+          "c2_rmse_zyx": [
+            0.01133243115837781,
+            0.007404966234852315,
+            0.004689215936264485
+          ],
+          "predicted_instances": 184,
+          "reference_instances": 223,
+          "matched_iou_gt_half": 97,
+          "instance_f1": 0.47665847665847666,
+          "predicted_hidden_contacts": 809,
+          "reference_hidden_contacts": 957,
+          "known_identity_contacts": 432,
+          "matched_contacts": 417,
+          "contact_f1": 0.4722536806342016,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 59,
+          "interior_aspect_records": 59,
+          "reference_interior_size_records": 77,
+          "reference_interior_aspect_records": 77,
+          "log_volume_w1": 0.5024376870633221,
+          "log_aspect_w1": 0.03446134465663777
+        },
+        "nearest": {
+          "hidden_deg": 8.195785522460938,
+          "p90_deg": 42.032432556152344,
+          "strict_f1": 0.26537446722143293,
+          "c2_rmse_zyx": [
+            0.007208718417467371,
+            0.0020254020093161086,
+            0.001473182690477588
+          ],
+          "predicted_instances": 211,
+          "reference_instances": 223,
+          "matched_iou_gt_half": 83,
+          "instance_f1": 0.3824884792626728,
+          "predicted_hidden_contacts": 920,
+          "reference_hidden_contacts": 957,
+          "known_identity_contacts": 361,
+          "matched_contacts": 346,
+          "contact_f1": 0.36867341502397444,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 82,
+          "interior_aspect_records": 82,
+          "reference_interior_size_records": 77,
+          "reference_interior_aspect_records": 77,
+          "log_volume_w1": 0.14176828128014732,
+          "log_aspect_w1": 0.08643122526906026
+        },
+        "qrbsa_1": {
+          "hidden_deg": 29.5800838470459,
+          "p90_deg": 47.58930587768555,
+          "strict_f1": 0.09465679226686198,
+          "c2_rmse_zyx": [
+            0.035741491087084826,
+            0.03388044170580588,
+            0.031111056606109078
+          ],
+          "predicted_instances": 94,
+          "reference_instances": 223,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 476,
+          "reference_hidden_contacts": 957,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 10,
+          "interior_size_records": 20,
+          "interior_aspect_records": 20,
+          "reference_interior_size_records": 77,
+          "reference_interior_aspect_records": 77,
+          "log_volume_w1": 2.4960808355134376,
+          "log_aspect_w1": 0.11488121220561295
+        },
+        "qrbsa_2": {
+          "hidden_deg": 29.678516387939453,
+          "p90_deg": 47.67805099487305,
+          "strict_f1": 0.08313802438182445,
+          "c2_rmse_zyx": [
+            0.04386109371717003,
+            0.06555898753026844,
+            0.07294257517166743
+          ],
+          "predicted_instances": 106,
+          "reference_instances": 223,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 531,
+          "reference_hidden_contacts": 957,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 5,
+          "interior_size_records": 34,
+          "interior_aspect_records": 34,
+          "reference_interior_size_records": 77,
+          "reference_interior_aspect_records": 77,
+          "log_volume_w1": 1.704986298367837,
+          "log_aspect_w1": 0.30627642977161307
+        }
+      }
+    },
+    {
+      "origin_zyx": [
+        2,
+        197,
+        21
+      ],
+      "hidden_count": 184320,
+      "scores": {
+        "bounded_flow": {
+          "hidden_deg": 7.467913627624512,
+          "p90_deg": 40.5320930480957,
+          "strict_f1": 0.3119415800256735,
+          "c2_rmse_zyx": [
+            0.006910660306258046,
+            0.011430711535141278,
+            0.004493884681548676
+          ],
+          "predicted_instances": 194,
+          "reference_instances": 248,
+          "matched_iou_gt_half": 84,
+          "instance_f1": 0.38009049773755654,
+          "predicted_hidden_contacts": 820,
+          "reference_hidden_contacts": 1040,
+          "known_identity_contacts": 358,
+          "matched_contacts": 340,
+          "contact_f1": 0.3655913978494624,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 62,
+          "interior_aspect_records": 62,
+          "reference_interior_size_records": 81,
+          "reference_interior_aspect_records": 81,
+          "log_volume_w1": 0.4792106072175983,
+          "log_aspect_w1": 0.0452190799581056
+        },
+        "nearest": {
+          "hidden_deg": 9.220434188842773,
+          "p90_deg": 46.67779541015625,
+          "strict_f1": 0.2508940431184224,
+          "c2_rmse_zyx": [
+            0.00974656468088773,
+            0.0030316575050661006,
+            0.003377839695077253
+          ],
+          "predicted_instances": 239,
+          "reference_instances": 248,
+          "matched_iou_gt_half": 75,
+          "instance_f1": 0.3080082135523614,
+          "predicted_hidden_contacts": 996,
+          "reference_hidden_contacts": 1040,
+          "known_identity_contacts": 305,
+          "matched_contacts": 295,
+          "contact_f1": 0.28978388998035365,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 89,
+          "interior_aspect_records": 89,
+          "reference_interior_size_records": 81,
+          "reference_interior_aspect_records": 81,
+          "log_volume_w1": 0.21749240239542655,
+          "log_aspect_w1": 0.12808634876036723
+        },
+        "qrbsa_1": {
+          "hidden_deg": 34.302093505859375,
+          "p90_deg": 50.49987030029297,
+          "strict_f1": 0.08661511223637981,
+          "c2_rmse_zyx": [
+            0.08067715962573234,
+            0.007480278765032525,
+            0.11090517058480279
+          ],
+          "predicted_instances": 100,
+          "reference_instances": 248,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 515,
+          "reference_hidden_contacts": 1040,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 8,
+          "interior_size_records": 25,
+          "interior_aspect_records": 25,
+          "reference_interior_size_records": 81,
+          "reference_interior_aspect_records": 81,
+          "log_volume_w1": 2.0666636717790063,
+          "log_aspect_w1": 0.5898494156280226
+        },
+        "qrbsa_2": {
+          "hidden_deg": 34.249855041503906,
+          "p90_deg": 50.60870361328125,
+          "strict_f1": 0.0856484119539585,
+          "c2_rmse_zyx": [
+            0.04423045483872437,
+            0.02335629968484868,
+            0.14128719440188459
+          ],
+          "predicted_instances": 121,
+          "reference_instances": 248,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 591,
+          "reference_hidden_contacts": 1040,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 17,
+          "interior_size_records": 29,
+          "interior_aspect_records": 28,
+          "reference_interior_size_records": 81,
+          "reference_interior_aspect_records": 81,
+          "log_volume_w1": 2.2524935959924415,
+          "log_aspect_w1": 0.5051163876311275
+        }
+      }
+    },
+    {
+      "origin_zyx": [
+        2,
+        197,
+        85
+      ],
+      "hidden_count": 184320,
+      "scores": {
+        "bounded_flow": {
+          "hidden_deg": 7.790611267089844,
+          "p90_deg": 40.167694091796875,
+          "strict_f1": 0.32894564600817416,
+          "c2_rmse_zyx": [
+            0.01169497754742958,
+            0.0045884189754846596,
+            0.008278150926965919
+          ],
+          "predicted_instances": 281,
+          "reference_instances": 302,
+          "matched_iou_gt_half": 109,
+          "instance_f1": 0.37392795883361923,
+          "predicted_hidden_contacts": 1288,
+          "reference_hidden_contacts": 1422,
+          "known_identity_contacts": 505,
+          "matched_contacts": 474,
+          "contact_f1": 0.34981549815498153,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 108,
+          "interior_aspect_records": 108,
+          "reference_interior_size_records": 123,
+          "reference_interior_aspect_records": 123,
+          "log_volume_w1": 0.08335507149206521,
+          "log_aspect_w1": 0.06796949524955012
+        },
+        "nearest": {
+          "hidden_deg": 9.780831336975098,
+          "p90_deg": 45.8002815246582,
+          "strict_f1": 0.26456454914274397,
+          "c2_rmse_zyx": [
+            0.008472639371787851,
+            0.0028924128058967764,
+            0.0017806378482317015
+          ],
+          "predicted_instances": 310,
+          "reference_instances": 302,
+          "matched_iou_gt_half": 86,
+          "instance_f1": 0.28104575163398693,
+          "predicted_hidden_contacts": 1401,
+          "reference_hidden_contacts": 1422,
+          "known_identity_contacts": 377,
+          "matched_contacts": 356,
+          "contact_f1": 0.25221395678356356,
+          "disconnected_extra_components": 1,
+          "interior_size_records": 123,
+          "interior_aspect_records": 123,
+          "reference_interior_size_records": 123,
+          "reference_interior_aspect_records": 123,
+          "log_volume_w1": 0.14763110553670172,
+          "log_aspect_w1": 0.15874844244736108
+        },
+        "qrbsa_1": {
+          "hidden_deg": 32.101322174072266,
+          "p90_deg": 48.882938385009766,
+          "strict_f1": 0.08995476213217099,
+          "c2_rmse_zyx": [
+            0.13458894344886654,
+            0.09095430576444771,
+            0.04502328521678336
+          ],
+          "predicted_instances": 73,
+          "reference_instances": 302,
+          "matched_iou_gt_half": 1,
+          "instance_f1": 0.005333333333333333,
+          "predicted_hidden_contacts": 356,
+          "reference_hidden_contacts": 1422,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 3,
+          "interior_size_records": 15,
+          "interior_aspect_records": 15,
+          "reference_interior_size_records": 123,
+          "reference_interior_aspect_records": 123,
+          "log_volume_w1": 3.0124541513590843,
+          "log_aspect_w1": 0.27666478631169183
+        },
+        "qrbsa_2": {
+          "hidden_deg": 31.969058990478516,
+          "p90_deg": 48.65150451660156,
+          "strict_f1": 0.08939492049787755,
+          "c2_rmse_zyx": [
+            0.16318550055391018,
+            0.13939292553408414,
+            0.07066343926330157
+          ],
+          "predicted_instances": 59,
+          "reference_instances": 302,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 282,
+          "reference_hidden_contacts": 1422,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 1,
+          "interior_size_records": 14,
+          "interior_aspect_records": 13,
+          "reference_interior_size_records": 123,
+          "reference_interior_aspect_records": 123,
+          "log_volume_w1": 2.505365038422782,
+          "log_aspect_w1": 0.4643538253725469
+        }
+      }
+    },
+    {
+      "origin_zyx": [
+        2,
+        197,
+        149
+      ],
+      "hidden_count": 184320,
+      "scores": {
+        "bounded_flow": {
+          "hidden_deg": 7.30622673034668,
+          "p90_deg": 40.243038177490234,
+          "strict_f1": 0.332887545512875,
+          "c2_rmse_zyx": [
+            0.005800163181582121,
+            0.005499662623219642,
+            0.012734023266642133
+          ],
+          "predicted_instances": 219,
+          "reference_instances": 264,
+          "matched_iou_gt_half": 101,
+          "instance_f1": 0.41821946169772256,
+          "predicted_hidden_contacts": 1023,
+          "reference_hidden_contacts": 1172,
+          "known_identity_contacts": 435,
+          "matched_contacts": 402,
+          "contact_f1": 0.3662870159453303,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 88,
+          "interior_aspect_records": 88,
+          "reference_interior_size_records": 102,
+          "reference_interior_aspect_records": 102,
+          "log_volume_w1": 0.21919756657753417,
+          "log_aspect_w1": 0.04455715277385895
+        },
+        "nearest": {
+          "hidden_deg": 9.011147499084473,
+          "p90_deg": 44.172523498535156,
+          "strict_f1": 0.2654484176677025,
+          "c2_rmse_zyx": [
+            0.012805167100078431,
+            0.004468503000324042,
+            0.01909550891679883
+          ],
+          "predicted_instances": 264,
+          "reference_instances": 264,
+          "matched_iou_gt_half": 85,
+          "instance_f1": 0.32196969696969696,
+          "predicted_hidden_contacts": 1195,
+          "reference_hidden_contacts": 1172,
+          "known_identity_contacts": 336,
+          "matched_contacts": 314,
+          "contact_f1": 0.2653147444021969,
+          "disconnected_extra_components": 0,
+          "interior_size_records": 118,
+          "interior_aspect_records": 118,
+          "reference_interior_size_records": 102,
+          "reference_interior_aspect_records": 102,
+          "log_volume_w1": 0.18462520304254385,
+          "log_aspect_w1": 0.11474687130708991
+        },
+        "qrbsa_1": {
+          "hidden_deg": 30.41427993774414,
+          "p90_deg": 47.199249267578125,
+          "strict_f1": 0.09777678041899755,
+          "c2_rmse_zyx": [
+            0.037277728784470866,
+            0.048301975699467745,
+            0.055855871037662284
+          ],
+          "predicted_instances": 153,
+          "reference_instances": 264,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 808,
+          "reference_hidden_contacts": 1172,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 5,
+          "interior_size_records": 47,
+          "interior_aspect_records": 47,
+          "reference_interior_size_records": 102,
+          "reference_interior_aspect_records": 102,
+          "log_volume_w1": 1.8796312784295888,
+          "log_aspect_w1": 0.32602613587137175
+        },
+        "qrbsa_2": {
+          "hidden_deg": 30.419450759887695,
+          "p90_deg": 47.09557342529297,
+          "strict_f1": 0.10881679690583314,
+          "c2_rmse_zyx": [
+            0.02294016029494594,
+            0.02593197484691079,
+            0.06558161659757795
+          ],
+          "predicted_instances": 160,
+          "reference_instances": 264,
+          "matched_iou_gt_half": 0,
+          "instance_f1": 0.0,
+          "predicted_hidden_contacts": 847,
+          "reference_hidden_contacts": 1172,
+          "known_identity_contacts": 0,
+          "matched_contacts": 0,
+          "contact_f1": 0.0,
+          "disconnected_extra_components": 9,
+          "interior_size_records": 53,
+          "interior_aspect_records": 53,
+          "reference_interior_size_records": 102,
+          "reference_interior_aspect_records": 102,
+          "log_volume_w1": 1.7594766251684313,
+          "log_aspect_w1": 0.24702869672447536
+        }
+      }
+    }
+  ]
+}

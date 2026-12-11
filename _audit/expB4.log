@@ -1,0 +1,49 @@
+[selfsup] SmallIN100
+[LightGBM] [Info] Number of positive: 165159, number of negative: 27322
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.005131 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 1348
+[LightGBM] [Info] Number of data points in the train set: 192481, number of used features: 10
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.858054 -> initscore=1.799216
+[LightGBM] [Info] Start training from score 1.799216
+  SmallIN100_w0_0_0: selfsup cov=0.828/sing=0.957 vs frozen cov=0.852/sing=0.912
+[selfsup] BeladiFerrite
+[LightGBM] [Info] Number of positive: 180742, number of negative: 11770
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.005525 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 1465
+[LightGBM] [Info] Number of data points in the train set: 192512, number of used features: 10
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.938861 -> initscore=2.731517
+[LightGBM] [Info] Start training from score 2.731517
+  BeladiFerrite_w0_0_0: selfsup cov=0.902/sing=0.981 vs frozen cov=0.906/sing=0.972
+[LightGBM] [Info] Number of positive: 182439, number of negative: 10073
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.004267 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 1407
+[LightGBM] [Info] Number of data points in the train set: 192512, number of used features: 10
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.947676 -> initscore=2.896557
+[LightGBM] [Info] Start training from score 2.896557
+  BeladiFerrite_w0_0_64: selfsup cov=0.922/sing=0.986 vs frozen cov=0.934/sing=0.965
+[selfsup] AA6014_IA_interior
+[LightGBM] [Info] Number of positive: 186275, number of negative: 4317
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.002337 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 1366
+[LightGBM] [Info] Number of data points in the train set: 190592, number of used features: 10
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.977350 -> initscore=3.764663
+[LightGBM] [Info] Start training from score 3.764663
+  AA6014_IA_interior_w0_0_0: selfsup cov=0.977/sing=0.989 vs frozen cov=0.978/sing=0.985
+[LightGBM] [Info] Number of positive: 185419, number of negative: 4219
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.007576 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 1413
+[LightGBM] [Info] Number of data points in the train set: 189638, number of used features: 10
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.977752 -> initscore=3.783020
+[LightGBM] [Info] Start training from score 3.783020
+  AA6014_IA_interior_w0_0_64: selfsup cov=0.973/sing=0.988 vs frozen cov=0.976/sing=0.981
+[selfsup] done

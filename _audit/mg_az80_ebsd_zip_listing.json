@@ -1,0 +1,1341 @@
+{
+ "total_bytes": 125007703,
+ "entries": [
+  {
+   "name": "EBSD/Block 86.ctf",
+   "method": 8,
+   "csize": 758150,
+   "usize": 3793219,
+   "offset": 113661105,
+   "crc": 3141034503
+  },
+  {
+   "name": "EBSD/Block 87.ctf",
+   "method": 8,
+   "csize": 757732,
+   "usize": 3792781,
+   "offset": 114419302,
+   "crc": 1463152777
+  },
+  {
+   "name": "EBSD/Block 85.ctf",
+   "method": 8,
+   "csize": 757657,
+   "usize": 3792711,
+   "offset": 112903401,
+   "crc": 1099947009
+  },
+  {
+   "name": "EBSD/Block 88.ctf",
+   "method": 8,
+   "csize": 757473,
+   "usize": 3792552,
+   "offset": 115177081,
+   "crc": 2989341787
+  },
+  {
+   "name": "EBSD/Block 84.ctf",
+   "method": 8,
+   "csize": 759053,
+   "usize": 3792477,
+   "offset": 112144301,
+   "crc": 3754317844
+  },
+  {
+   "name": "EBSD/Block 82.ctf",
+   "method": 8,
+   "csize": 759039,
+   "usize": 3792397,
+   "offset": 110627063,
+   "crc": 49389327
+  },
+  {
+   "name": "EBSD/Block 89.ctf",
+   "method": 8,
+   "csize": 756192,
+   "usize": 3792329,
+   "offset": 115934601,
+   "crc": 1241809079
+  },
+  {
+   "name": "EBSD/Block 92.ctf",
+   "method": 8,
+   "csize": 755093,
+   "usize": 3792213,
+   "offset": 118955309,
+   "crc": 79446928
+  },
+  {
+   "name": "EBSD/Block 90.ctf",
+   "method": 8,
+   "csize": 755405,
+   "usize": 3792188,
+   "offset": 117443938,
+   "crc": 268896834
+  },
+  {
+   "name": "EBSD/Block 91.ctf",
+   "method": 8,
+   "csize": 755872,
+   "usize": 3792098,
+   "offset": 118199390,
+   "crc": 2395383411
+  },
+  {
+   "name": "EBSD/Block 81.ctf",
+   "method": 8,
+   "csize": 759902,
+   "usize": 3791943,
+   "offset": 109867114,
+   "crc": 1364832741
+  },
+  {
+   "name": "EBSD/Block 93.ctf",
+   "method": 8,
+   "csize": 755006,
+   "usize": 3791884,
+   "offset": 119710449,
+   "crc": 3337012940
+  },
+  {
+   "name": "EBSD/Block 94.ctf",
+   "method": 8,
+   "csize": 754898,
+   "usize": 3791821,
+   "offset": 120465502,
+   "crc": 3301163390
+  },
+  {
+   "name": "EBSD/Block 79.ctf",
+   "method": 8,
+   "csize": 761164,
+   "usize": 3791666,
+   "offset": 107597373,
+   "crc": 1515463887
+  },
+  {
+   "name": "EBSD/Block 80.ctf",
+   "method": 8,
+   "csize": 760266,
+   "usize": 3791582,
+   "offset": 109106801,
+   "crc": 2559133486
+  },
+  {
+   "name": "EBSD/Block 83.ctf",
+   "method": 8,
+   "csize": 758105,
+   "usize": 3791570,
+   "offset": 111386149,
+   "crc": 3985256914
+  },
+  {
+   "name": "EBSD/Block 95.ctf",
+   "method": 8,
+   "csize": 753390,
+   "usize": 3791488,
+   "offset": 121220447,
+   "crc": 2796871157
+  },
+  {
+   "name": "EBSD/Block 78.ctf",
+   "method": 8,
+   "csize": 761557,
+   "usize": 3791466,
+   "offset": 106835769,
+   "crc": 1368149222
+  },
+  {
+   "name": "EBSD/Block 97.ctf",
+   "method": 8,
+   "csize": 754617,
+   "usize": 3791368,
+   "offset": 122727538,
+   "crc": 3432800516
+  },
+  {
+   "name": "EBSD/Block 98.ctf",
+   "method": 8,
+   "csize": 754891,
+   "usize": 3791333,
+   "offset": 123482202,
+   "crc": 3461046623
+  },
+  {
+   "name": "EBSD/Block 96.ctf",
+   "method": 8,
+   "csize": 753607,
+   "usize": 3791163,
+   "offset": 121973884,
+   "crc": 3777311136
+  },
+  {
+   "name": "EBSD/Block 99.ctf",
+   "method": 8,
+   "csize": 753915,
+   "usize": 3790855,
+   "offset": 124237140,
+   "crc": 2256116191
+  },
+  {
+   "name": "EBSD/Block 101.ctf",
+   "method": 8,
+   "csize": 753289,
+   "usize": 3790831,
+   "offset": 2132458,
+   "crc": 1165867112
+  },
+  {
+   "name": "EBSD/Block 100.ctf",
+   "method": 8,
+   "csize": 753492,
+   "usize": 3790612,
+   "offset": 1378918,
+   "crc": 1973876303
+  },
+  {
+   "name": "EBSD/Block 77.ctf",
+   "method": 8,
+   "csize": 760546,
+   "usize": 3790376,
+   "offset": 106075176,
+   "crc": 3884250316
+  },
+  {
+   "name": "EBSD/Block 104.ctf",
+   "method": 8,
+   "csize": 753439,
+   "usize": 3789656,
+   "offset": 4389877,
+   "crc": 3599517728
+  },
+  {
+   "name": "EBSD/Block 76.ctf",
+   "method": 8,
+   "csize": 760594,
+   "usize": 3789651,
+   "offset": 105314535,
+   "crc": 530626085
+  },
+  {
+   "name": "EBSD/Block 102.ctf",
+   "method": 8,
+   "csize": 752434,
+   "usize": 3789572,
+   "offset": 2885795,
+   "crc": 1707344753
+  },
+  {
+   "name": "EBSD/Block 103.ctf",
+   "method": 8,
+   "csize": 751552,
+   "usize": 3789243,
+   "offset": 3638277,
+   "crc": 2577674899
+  },
+  {
+   "name": "EBSD/Block 106.ctf",
+   "method": 8,
+   "csize": 752023,
+   "usize": 3789104,
+   "offset": 5895256,
+   "crc": 3493734856
+  },
+  {
+   "name": "EBSD/Block 108.ctf",
+   "method": 8,
+   "csize": 752329,
+   "usize": 3788991,
+   "offset": 7398969,
+   "crc": 3265994775
+  },
+  {
+   "name": "EBSD/Block 105.ctf",
+   "method": 8,
+   "csize": 751844,
+   "usize": 3788958,
+   "offset": 5143364,
+   "crc": 1006514207
+  },
+  {
+   "name": "EBSD/Block 75.ctf",
+   "method": 8,
+   "csize": 761107,
+   "usize": 3788877,
+   "offset": 104553381,
+   "crc": 372894955
+  },
+  {
+   "name": "EBSD/Block 107.ctf",
+   "method": 8,
+   "csize": 751594,
+   "usize": 3788307,
+   "offset": 6647327,
+   "crc": 3891563398
+  },
+  {
+   "name": "EBSD/Block 74.ctf",
+   "method": 8,
+   "csize": 760376,
+   "usize": 3788154,
+   "offset": 103792958,
+   "crc": 3084471140
+  },
+  {
+   "name": "EBSD/Block 109.ctf",
+   "method": 8,
+   "csize": 750969,
+   "usize": 3787920,
+   "offset": 8151346,
+   "crc": 1965634722
+  },
+  {
+   "name": "EBSD/Block 24.ctf",
+   "method": 8,
+   "csize": 765617,
+   "usize": 3787155,
+   "offset": 61919378,
+   "crc": 2748487152
+  },
+  {
+   "name": "EBSD/Block 110.ctf",
+   "method": 8,
+   "csize": 750744,
+   "usize": 3787109,
+   "offset": 9655723,
+   "crc": 3242720466
+  },
+  {
+   "name": "EBSD/Block 23.ctf",
+   "method": 8,
+   "csize": 765293,
+   "usize": 3787092,
+   "offset": 61154038,
+   "crc": 2543113254
+  },
+  {
+   "name": "EBSD/Block 25.ctf",
+   "method": 8,
+   "csize": 765753,
+   "usize": 3786945,
+   "offset": 62685042,
+   "crc": 636906158
+  },
+  {
+   "name": "EBSD/Block 73.ctf",
+   "method": 8,
+   "csize": 759422,
+   "usize": 3786714,
+   "offset": 103033489,
+   "crc": 2690669228
+  },
+  {
+   "name": "EBSD/Block 111.ctf",
+   "method": 8,
+   "csize": 749342,
+   "usize": 3786521,
+   "offset": 10406515,
+   "crc": 1262201719
+  },
+  {
+   "name": "EBSD/Block 113.ctf",
+   "method": 8,
+   "csize": 749786,
+   "usize": 3786521,
+   "offset": 11905216,
+   "crc": 1917469152
+  },
+  {
+   "name": "EBSD/Block 72.ctf",
+   "method": 8,
+   "csize": 759671,
+   "usize": 3786225,
+   "offset": 102273771,
+   "crc": 1483126243
+  },
+  {
+   "name": "EBSD/Block 22.ctf",
+   "method": 8,
+   "csize": 763103,
+   "usize": 3786123,
+   "offset": 60390888,
+   "crc": 4032816676
+  },
+  {
+   "name": "EBSD/Block 112.ctf",
+   "method": 8,
+   "csize": 749263,
+   "usize": 3785896,
+   "offset": 11155905,
+   "crc": 2063586696
+  },
+  {
+   "name": "EBSD/Block 21.ctf",
+   "method": 8,
+   "csize": 762187,
+   "usize": 3785831,
+   "offset": 59628654,
+   "crc": 1270502344
+  },
+  {
+   "name": "EBSD/Block 114.ctf",
+   "method": 8,
+   "csize": 749416,
+   "usize": 3785810,
+   "offset": 12655050,
+   "crc": 1460281850
+  },
+  {
+   "name": "EBSD/Block 116.ctf",
+   "method": 8,
+   "csize": 749852,
+   "usize": 3785684,
+   "offset": 14153052,
+   "crc": 77015206
+  },
+  {
+   "name": "EBSD/Block 19.ctf",
+   "method": 8,
+   "csize": 759870,
+   "usize": 3785516,
+   "offset": 57365857,
+   "crc": 1591052454
+  },
+  {
+   "name": "EBSD/Block 20.ctf",
+   "method": 8,
+   "csize": 760534,
+   "usize": 3785446,
+   "offset": 58868073,
+   "crc": 2318975258
+  },
+  {
+   "name": "EBSD/Block 117.ctf",
+   "method": 8,
+   "csize": 748843,
+   "usize": 3785240,
+   "offset": 14902952,
+   "crc": 3237191917
+  },
+  {
+   "name": "EBSD/Block 71.ctf",
+   "method": 8,
+   "csize": 759402,
+   "usize": 3785065,
+   "offset": 101514322,
+   "crc": 3224115441
+  },
+  {
+   "name": "EBSD/Block 36.ctf",
+   "method": 8,
+   "csize": 765162,
+   "usize": 3785057,
+   "offset": 71860667,
+   "crc": 416950120
+  },
+  {
+   "name": "EBSD/Block 115.ctf",
+   "method": 8,
+   "csize": 748490,
+   "usize": 3784961,
+   "offset": 13404514,
+   "crc": 3024156985
+  },
+  {
+   "name": "EBSD/Block 37.ctf",
+   "method": 8,
+   "csize": 764415,
+   "usize": 3784892,
+   "offset": 72625876,
+   "crc": 3657359039
+  },
+  {
+   "name": "EBSD/Block 31.ctf",
+   "method": 8,
+   "csize": 766330,
+   "usize": 3784775,
+   "offset": 68032271,
+   "crc": 2925170776
+  },
+  {
+   "name": "EBSD/Block 34.ctf",
+   "method": 8,
+   "csize": 765541,
+   "usize": 3784769,
+   "offset": 70330442,
+   "crc": 3355576720
+  },
+  {
+   "name": "EBSD/Block 33.ctf",
+   "method": 8,
+   "csize": 765763,
+   "usize": 3784705,
+   "offset": 69564632,
+   "crc": 250522590
+  },
+  {
+   "name": "EBSD/Block 17.ctf",
+   "method": 8,
+   "csize": 758643,
+   "usize": 3784695,
+   "offset": 55848867,
+   "crc": 3737276807
+  },
+  {
+   "name": "EBSD/Block 118.ctf",
+   "method": 8,
+   "csize": 747795,
+   "usize": 3784660,
+   "offset": 15651843,
+   "crc": 1459980039
+  },
+  {
+   "name": "EBSD/Block 18.ctf",
+   "method": 8,
+   "csize": 758253,
+   "usize": 3784652,
+   "offset": 56607557,
+   "crc": 4294781592
+  },
+  {
+   "name": "EBSD/Block 119.ctf",
+   "method": 8,
+   "csize": 748275,
+   "usize": 3784650,
+   "offset": 16399686,
+   "crc": 56616115
+  },
+  {
+   "name": "EBSD/Block 38.ctf",
+   "method": 8,
+   "csize": 764386,
+   "usize": 3784644,
+   "offset": 73390338,
+   "crc": 3632955531
+  },
+  {
+   "name": "EBSD/Block 32.ctf",
+   "method": 8,
+   "csize": 765937,
+   "usize": 3784611,
+   "offset": 68798648,
+   "crc": 3257626523
+  },
+  {
+   "name": "EBSD/Block 35.ctf",
+   "method": 8,
+   "csize": 764590,
+   "usize": 3784520,
+   "offset": 71096030,
+   "crc": 4101671639
+  },
+  {
+   "name": "EBSD/Block 30.ctf",
+   "method": 8,
+   "csize": 767033,
+   "usize": 3784421,
+   "offset": 67265191,
+   "crc": 2028600267
+  },
+  {
+   "name": "EBSD/Block 27.ctf",
+   "method": 8,
+   "csize": 769807,
+   "usize": 3784347,
+   "offset": 64215102,
+   "crc": 2564226296
+  },
+  {
+   "name": "EBSD/Block 29.ctf",
+   "method": 8,
+   "csize": 767722,
+   "usize": 3784271,
+   "offset": 65752636,
+   "crc": 3390533122
+  },
+  {
+   "name": "EBSD/Block 16.ctf",
+   "method": 8,
+   "csize": 757101,
+   "usize": 3784264,
+   "offset": 49906330,
+   "crc": 507134342
+  },
+  {
+   "name": "EBSD/Block 41.ctf",
+   "method": 8,
+   "csize": 765081,
+   "usize": 3784255,
+   "offset": 76429550,
+   "crc": 1255261290
+  },
+  {
+   "name": "EBSD/Block 44.ctf",
+   "method": 8,
+   "csize": 764701,
+   "usize": 3784123,
+   "offset": 78725872,
+   "crc": 3371465746
+  },
+  {
+   "name": "EBSD/Block 40.ctf",
+   "method": 8,
+   "csize": 765048,
+   "usize": 3784120,
+   "offset": 75664455,
+   "crc": 2962977176
+  },
+  {
+   "name": "EBSD/Block 42.ctf",
+   "method": 8,
+   "csize": 765847,
+   "usize": 3784039,
+   "offset": 77194678,
+   "crc": 909760660
+  },
+  {
+   "name": "EBSD/Block 28.ctf",
+   "method": 8,
+   "csize": 767633,
+   "usize": 3784030,
+   "offset": 64984956,
+   "crc": 2563298191
+  },
+  {
+   "name": "EBSD/Block 43.ctf",
+   "method": 8,
+   "csize": 765253,
+   "usize": 3784016,
+   "offset": 77960572,
+   "crc": 1445298397
+  },
+  {
+   "name": "EBSD/Block 70.ctf",
+   "method": 8,
+   "csize": 758625,
+   "usize": 3783880,
+   "offset": 100755650,
+   "crc": 2201934615
+  },
+  {
+   "name": "EBSD/Block 39.ctf",
+   "method": 8,
+   "csize": 764349,
+   "usize": 3783832,
+   "offset": 74154771,
+   "crc": 2225630626
+  },
+  {
+   "name": "EBSD/Block 120.ctf",
+   "method": 8,
+   "csize": 747496,
+   "usize": 3783775,
+   "offset": 17901852,
+   "crc": 113056379
+  },
+  {
+   "name": "EBSD/Block 15.ctf",
+   "method": 8,
+   "csize": 755684,
+   "usize": 3783722,
+   "offset": 41724107,
+   "crc": 2965847502
+  },
+  {
+   "name": "EBSD/Block 45.ctf",
+   "method": 8,
+   "csize": 764795,
+   "usize": 3783553,
+   "offset": 79490620,
+   "crc": 3372030039
+  },
+  {
+   "name": "EBSD/Block 121.ctf",
+   "method": 8,
+   "csize": 747120,
+   "usize": 3783453,
+   "offset": 18649396,
+   "crc": 695665730
+  },
+  {
+   "name": "EBSD/Block 46.ctf",
+   "method": 8,
+   "csize": 764956,
+   "usize": 3783043,
+   "offset": 80255462,
+   "crc": 1552621833
+  },
+  {
+   "name": "EBSD/Block 124.ctf",
+   "method": 8,
+   "csize": 747380,
+   "usize": 3783037,
+   "offset": 20890002,
+   "crc": 3529404668
+  },
+  {
+   "name": "EBSD/Block 123.ctf",
+   "method": 8,
+   "csize": 746692,
+   "usize": 3782980,
+   "offset": 20143262,
+   "crc": 1391885801
+  },
+  {
+   "name": "EBSD/Block 122.ctf",
+   "method": 8,
+   "csize": 746650,
+   "usize": 3782831,
+   "offset": 19396564,
+   "crc": 2187640412
+  },
+  {
+   "name": "EBSD/Block 156.ctf",
+   "method": 8,
+   "csize": 742600,
+   "usize": 3782790,
+   "offset": 46938196,
+   "crc": 2029118737
+  },
+  {
+   "name": "EBSD/Block 14.ctf",
+   "method": 8,
+   "csize": 754316,
+   "usize": 3782760,
+   "offset": 33540512,
+   "crc": 2546925295
+  },
+  {
+   "name": "EBSD/Block 154.ctf",
+   "method": 8,
+   "csize": 742831,
+   "usize": 3782750,
+   "offset": 45452370,
+   "crc": 2393700097
+  },
+  {
+   "name": "EBSD/Block 155.ctf",
+   "method": 8,
+   "csize": 742899,
+   "usize": 3782736,
+   "offset": 46195249,
+   "crc": 1028549539
+  },
+  {
+   "name": "EBSD/Block 69.ctf",
+   "method": 8,
+   "csize": 757476,
+   "usize": 3782671,
+   "offset": 99249695,
+   "crc": 699040889
+  },
+  {
+   "name": "EBSD/Block 126.ctf",
+   "method": 8,
+   "csize": 744674,
+   "usize": 3782562,
+   "offset": 22382648,
+   "crc": 2270992518
+  },
+  {
+   "name": "EBSD/Block 47.ctf",
+   "method": 8,
+   "csize": 764102,
+   "usize": 3782497,
+   "offset": 81020465,
+   "crc": 3236704010
+  },
+  {
+   "name": "EBSD/Block 157.ctf",
+   "method": 8,
+   "csize": 742240,
+   "usize": 3782411,
+   "offset": 47680844,
+   "crc": 2031327355
+  },
+  {
+   "name": "EBSD/Block 125.ctf",
+   "method": 8,
+   "csize": 745170,
+   "usize": 3782355,
+   "offset": 21637430,
+   "crc": 1920107204
+  },
+  {
+   "name": "EBSD/Block 12.ctf",
+   "method": 8,
+   "csize": 753796,
+   "usize": 3782319,
+   "offset": 17148009,
+   "crc": 2048356971
+  },
+  {
+   "name": "EBSD/Block 9.ctf",
+   "method": 8,
+   "csize": 753052,
+   "usize": 3782317,
+   "offset": 116690840,
+   "crc": 3609382646
+  },
+  {
+   "name": "EBSD/Block 127.ctf",
+   "method": 8,
+   "csize": 745056,
+   "usize": 3782205,
+   "offset": 23127370,
+   "crc": 1863465070
+  },
+  {
+   "name": "EBSD/Block 166.ctf",
+   "method": 8,
+   "csize": 740569,
+   "usize": 3782170,
+   "offset": 55108250,
+   "crc": 4173613241
+  },
+  {
+   "name": "EBSD/Block 152.ctf",
+   "method": 8,
+   "csize": 742872,
+   "usize": 3782169,
+   "offset": 43966832,
+   "crc": 702795285
+  },
+  {
+   "name": "EBSD/Block 13.ctf",
+   "method": 8,
+   "csize": 754153,
+   "usize": 3782106,
+   "offset": 25361023,
+   "crc": 1049649439
+  },
+  {
+   "name": "EBSD/Block 163.ctf",
+   "method": 8,
+   "csize": 741232,
+   "usize": 3782092,
+   "offset": 52884561,
+   "crc": 3463947541
+  },
+  {
+   "name": "EBSD/Block 164.ctf",
+   "method": 8,
+   "csize": 741447,
+   "usize": 3782081,
+   "offset": 53625841,
+   "crc": 2815947339
+  },
+  {
+   "name": "EBSD/Block 165.ctf",
+   "method": 8,
+   "csize": 740866,
+   "usize": 3781935,
+   "offset": 54367336,
+   "crc": 3575986239
+  },
+  {
+   "name": "EBSD/Block 48.ctf",
+   "method": 8,
+   "csize": 762766,
+   "usize": 3781911,
+   "offset": 81784614,
+   "crc": 2575819350
+  },
+  {
+   "name": "EBSD/Block 128.ctf",
+   "method": 8,
+   "csize": 744521,
+   "usize": 3781843,
+   "offset": 23872474,
+   "crc": 2527304906
+  },
+  {
+   "name": "EBSD/Block 159.ctf",
+   "method": 8,
+   "csize": 742020,
+   "usize": 3781828,
+   "offset": 49164262,
+   "crc": 2312842990
+  },
+  {
+   "name": "EBSD/Block 10.ctf",
+   "method": 8,
+   "csize": 753757,
+   "usize": 3781735,
+   "offset": 625114,
+   "crc": 4901285
+  },
+  {
+   "name": "EBSD/Block 153.ctf",
+   "method": 8,
+   "csize": 742570,
+   "usize": 3781730,
+   "offset": 44709752,
+   "crc": 348838786
+  },
+  {
+   "name": "EBSD/Block 49.ctf",
+   "method": 8,
+   "csize": 763492,
+   "usize": 3781652,
+   "offset": 82547427,
+   "crc": 3787459430
+  },
+  {
+   "name": "EBSD/Block 130.ctf",
+   "method": 8,
+   "csize": 743097,
+   "usize": 3781632,
+   "offset": 26115223,
+   "crc": 656403729
+  },
+  {
+   "name": "EBSD/Block 162.ctf",
+   "method": 8,
+   "csize": 740791,
+   "usize": 3781618,
+   "offset": 52143722,
+   "crc": 840088849
+  },
+  {
+   "name": "EBSD/Block 11.ctf",
+   "method": 8,
+   "csize": 753313,
+   "usize": 3781595,
+   "offset": 8902363,
+   "crc": 2783974690
+  },
+  {
+   "name": "EBSD/Block 129.ctf",
+   "method": 8,
+   "csize": 743932,
+   "usize": 3781575,
+   "offset": 24617043,
+   "crc": 3277104944
+  },
+  {
+   "name": "EBSD/Block 158.ctf",
+   "method": 8,
+   "csize": 741082,
+   "usize": 3781438,
+   "offset": 48423132,
+   "crc": 1382117243
+  },
+  {
+   "name": "EBSD/Block 161.ctf",
+   "method": 8,
+   "csize": 740464,
+   "usize": 3781417,
+   "offset": 51403210,
+   "crc": 3489868565
+  },
+  {
+   "name": "EBSD/Block 151.ctf",
+   "method": 8,
+   "csize": 743205,
+   "usize": 3781414,
+   "offset": 43223579,
+   "crc": 816922646
+  },
+  {
+   "name": "EBSD/Block 5.ctf",
+   "method": 8,
+   "csize": 750529,
+   "usize": 3781039,
+   "offset": 83310966,
+   "crc": 1733036546
+  },
+  {
+   "name": "EBSD/Block 58.ctf",
+   "method": 8,
+   "csize": 761625,
+   "usize": 3781031,
+   "offset": 90152722,
+   "crc": 2239566002
+  },
+  {
+   "name": "EBSD/Block 68.ctf",
+   "method": 8,
+   "csize": 757309,
+   "usize": 3780943,
+   "offset": 98492339,
+   "crc": 1475083117
+  },
+  {
+   "name": "EBSD/Block 150.ctf",
+   "method": 8,
+   "csize": 743693,
+   "usize": 3780920,
+   "offset": 42479838,
+   "crc": 2222129768
+  },
+  {
+   "name": "EBSD/Block 67.ctf",
+   "method": 8,
+   "csize": 758851,
+   "usize": 3780701,
+   "offset": 97733441,
+   "crc": 3412779807
+  },
+  {
+   "name": "EBSD/Block 131.ctf",
+   "method": 8,
+   "csize": 742819,
+   "usize": 3780652,
+   "offset": 26858368,
+   "crc": 2269828826
+  },
+  {
+   "name": "EBSD/Block 50.ctf",
+   "method": 8,
+   "csize": 761922,
+   "usize": 3780626,
+   "offset": 84061541,
+   "crc": 1559017701
+  },
+  {
+   "name": "EBSD/Block 52.ctf",
+   "method": 8,
+   "csize": 762280,
+   "usize": 3780530,
+   "offset": 85584249,
+   "crc": 1879249643
+  },
+  {
+   "name": "EBSD/Block 132.ctf",
+   "method": 8,
+   "csize": 742368,
+   "usize": 3780431,
+   "offset": 27601235,
+   "crc": 3519833418
+  },
+  {
+   "name": "EBSD/Block 133.ctf",
+   "method": 8,
+   "csize": 742985,
+   "usize": 3780396,
+   "offset": 28343651,
+   "crc": 1613473698
+  },
+  {
+   "name": "EBSD/Block 149.ctf",
+   "method": 8,
+   "csize": 743715,
+   "usize": 3780396,
+   "offset": 40980344,
+   "crc": 123849546
+  },
+  {
+   "name": "EBSD/Block 160.ctf",
+   "method": 8,
+   "csize": 739684,
+   "usize": 3780379,
+   "offset": 50663478,
+   "crc": 2940236985
+  },
+  {
+   "name": "EBSD/Block 56.ctf",
+   "method": 8,
+   "csize": 761429,
+   "usize": 3780338,
+   "offset": 88630463,
+   "crc": 231797668
+  },
+  {
+   "name": "EBSD/Block 6.ctf",
+   "method": 8,
+   "csize": 749846,
+   "usize": 3780317,
+   "offset": 91674468,
+   "crc": 931667962
+  },
+  {
+   "name": "EBSD/Block 54.ctf",
+   "method": 8,
+   "csize": 761692,
+   "usize": 3780282,
+   "offset": 87107681,
+   "crc": 192488167
+  },
+  {
+   "name": "EBSD/Block 57.ctf",
+   "method": 8,
+   "csize": 760736,
+   "usize": 3780282,
+   "offset": 89391939,
+   "crc": 3709158784
+  },
+  {
+   "name": "EBSD/Block 66.ctf",
+   "method": 8,
+   "csize": 758834,
+   "usize": 3780208,
+   "offset": 96974560,
+   "crc": 1968010463
+  },
+  {
+   "name": "EBSD/Block 8.ctf",
+   "method": 8,
+   "csize": 748171,
+   "usize": 3780205,
+   "offset": 108358584,
+   "crc": 593199299
+  },
+  {
+   "name": "EBSD/Block 147.ctf",
+   "method": 8,
+   "csize": 744664,
+   "usize": 3780201,
+   "offset": 39491712,
+   "crc": 4154970962
+  },
+  {
+   "name": "EBSD/Block 55.ctf",
+   "method": 8,
+   "csize": 760996,
+   "usize": 3780132,
+   "offset": 87869420,
+   "crc": 1209426561
+  },
+  {
+   "name": "EBSD/Block 51.ctf",
+   "method": 8,
+   "csize": 760692,
+   "usize": 3780124,
+   "offset": 84823510,
+   "crc": 4156189251
+  },
+  {
+   "name": "EBSD/Block 136.ctf",
+   "method": 8,
+   "csize": 742927,
+   "usize": 3780105,
+   "offset": 30571194,
+   "crc": 1471773222
+  },
+  {
+   "name": "EBSD/Block 59.ctf",
+   "method": 8,
+   "csize": 760027,
+   "usize": 3780006,
+   "offset": 90914394,
+   "crc": 1344159762
+  },
+  {
+   "name": "EBSD/Block 3.ctf",
+   "method": 8,
+   "csize": 744740,
+   "usize": 3780005,
+   "offset": 66520405,
+   "crc": 2783610357
+  },
+  {
+   "name": "EBSD/Block 134.ctf",
+   "method": 8,
+   "csize": 742295,
+   "usize": 3780001,
+   "offset": 29086684,
+   "crc": 4018884753
+  },
+  {
+   "name": "EBSD/Block 7.ctf",
+   "method": 8,
+   "csize": 748386,
+   "usize": 3779978,
+   "offset": 100007218,
+   "crc": 801372599
+  },
+  {
+   "name": "EBSD/Block 142.ctf",
+   "method": 8,
+   "csize": 742294,
+   "usize": 3779947,
+   "offset": 35780173,
+   "crc": 1306859006
+  },
+  {
+   "name": "EBSD/Block 148.ctf",
+   "method": 8,
+   "csize": 743872,
+   "usize": 3779928,
+   "offset": 40236424,
+   "crc": 3709047626
+  },
+  {
+   "name": "EBSD/Block 135.ctf",
+   "method": 8,
+   "csize": 742119,
+   "usize": 3779866,
+   "offset": 29829027,
+   "crc": 390280599
+  },
+  {
+   "name": "EBSD/Block 53.ctf",
+   "method": 8,
+   "csize": 761058,
+   "usize": 3779854,
+   "offset": 86346576,
+   "crc": 2141920067
+  },
+  {
+   "name": "EBSD/Block 137.ctf",
+   "method": 8,
+   "csize": 742680,
+   "usize": 3779828,
+   "offset": 31314169,
+   "crc": 3182511620
+  },
+  {
+   "name": "EBSD/Block 139.ctf",
+   "method": 8,
+   "csize": 742166,
+   "usize": 3779774,
+   "offset": 32798298,
+   "crc": 2759774255
+  },
+  {
+   "name": "EBSD/Block 141.ctf",
+   "method": 8,
+   "csize": 743138,
+   "usize": 3779716,
+   "offset": 35036987,
+   "crc": 158137782
+  },
+  {
+   "name": "EBSD/Block 65.ctf",
+   "method": 8,
+   "csize": 758458,
+   "usize": 3779704,
+   "offset": 96216055,
+   "crc": 1990525896
+  },
+  {
+   "name": "EBSD/Block 4.ctf",
+   "method": 8,
+   "csize": 745242,
+   "usize": 3779703,
+   "offset": 74919167,
+   "crc": 786643974
+  },
+  {
+   "name": "EBSD/Block 146.ctf",
+   "method": 8,
+   "csize": 743063,
+   "usize": 3779674,
+   "offset": 38748601,
+   "crc": 2477397069
+  },
+  {
+   "name": "EBSD/Block 143.ctf",
+   "method": 8,
+   "csize": 742550,
+   "usize": 3779557,
+   "offset": 36522515,
+   "crc": 2724209086
+  },
+  {
+   "name": "EBSD/Block 140.ctf",
+   "method": 8,
+   "csize": 742064,
+   "usize": 3779486,
+   "offset": 34294875,
+   "crc": 758761784
+  },
+  {
+   "name": "EBSD/Block 138.ctf",
+   "method": 8,
+   "csize": 741353,
+   "usize": 3779484,
+   "offset": 32056897,
+   "crc": 655700738
+  },
+  {
+   "name": "EBSD/Block 60.ctf",
+   "method": 8,
+   "csize": 757977,
+   "usize": 3779362,
+   "offset": 92424360,
+   "crc": 359698342
+  },
+  {
+   "name": "EBSD/Block 63.ctf",
+   "method": 8,
+   "csize": 758980,
+   "usize": 3779240,
+   "offset": 94698396,
+   "crc": 3402869441
+  },
+  {
+   "name": "EBSD/Block 61.ctf",
+   "method": 8,
+   "csize": 758010,
+   "usize": 3779170,
+   "offset": 93182384,
+   "crc": 724296099
+  },
+  {
+   "name": "EBSD/Block 64.ctf",
+   "method": 8,
+   "csize": 758585,
+   "usize": 3779133,
+   "offset": 95457423,
+   "crc": 402415023
+  },
+  {
+   "name": "EBSD/Block 62.ctf",
+   "method": 8,
+   "csize": 757908,
+   "usize": 3779125,
+   "offset": 93940441,
+   "crc": 2009589603
+  },
+  {
+   "name": "EBSD/Block 144.ctf",
+   "method": 8,
+   "csize": 740944,
+   "usize": 3779047,
+   "offset": 37265113,
+   "crc": 1968572457
+  },
+  {
+   "name": "EBSD/Block 145.ctf",
+   "method": 8,
+   "csize": 742448,
+   "usize": 3779003,
+   "offset": 38006105,
+   "crc": 3142499907
+  },
+  {
+   "name": "EBSD/Block 2.ctf",
+   "method": 8,
+   "csize": 742253,
+   "usize": 3778987,
+   "offset": 58125774,
+   "crc": 1676121607
+  },
+  {
+   "name": "EBSD/Block 26.ctf",
+   "method": 8,
+   "csize": 764213,
+   "usize": 3774187,
+   "offset": 63450842,
+   "crc": 113415089
+  },
+  {
+   "name": "EBSD/Block 1.ctf",
+   "method": 8,
+   "csize": 625033,
+   "usize": 2677381,
+   "offset": 35,
+   "crc": 2349586285
+  },
+  {
+   "name": "EBSD/",
+   "method": 0,
+   "csize": 0,
+   "usize": 0,
+   "offset": 0,
+   "crc": 0
+  }
+ ]
+}

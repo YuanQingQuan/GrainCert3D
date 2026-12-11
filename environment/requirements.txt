@@ -1,0 +1,17 @@
+# Core runtime for GrainCert3D / SA-CRC
+# Python 3.13.0 was used for the reported run.
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+scikit-image==0.26.0
+h5py==3.16.0
+pytest==9.1.1
+lightgbm==4.7.0
+Pillow==13.0.0
+pymupdf==1.28.0
+python-pptx==1.0.2
+requests==2.34.2
+psutil==7.2.2
+# CUDA build used for L3/L4. Install from the PyTorch cu126 index if resolving this line fails:
+# python -m pip install --index-url https://download.pytorch.org/whl/cu126 torch==2.13.0+cu126
+torch==2.13.0+cu126

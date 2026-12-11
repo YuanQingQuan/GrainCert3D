@@ -1,0 +1,44 @@
+=== descriptive (dev, 13 windows): verified subsets of the predicted-boundary pairs ===
+  (frac = share of predicted-boundary pairs verified; err = error rate inside; pi = share of true boundaries; covT = share of true predicted boundaries captured)
+  window                        n_B  pi_B | both%   err    pi covT | near%   err    pi covT |  any%   err    pi covT | adj>0
+  E309L_w0_0_0                 9072  0.25 |   2.6  0.63  0.37 0.04 |  25.0  0.77  0.25 0.25 |  98.5  0.74  0.25 0.98 |  0.99
+  E309L_w0_0_64                7758  0.27 |   5.1  0.52  0.48 0.09 |  29.4  0.71  0.31 0.34 |  98.3  0.74  0.27 0.99 |  1.00
+  NIST_IN718_w0_0_0           56400  0.52 |   5.3  0.37  0.73 0.08 |  52.9  0.58  0.56 0.58 |  91.4  0.62  0.52 0.92 |  0.97
+  NIST_IN718_w0_0_64          58164  0.54 |   6.2  0.36  0.75 0.09 |  52.7  0.57  0.58 0.57 |  90.6  0.60  0.54 0.92 |  0.98
+  NIST_IN718_w0_64_0          62850  0.57 |  10.7  0.32  0.77 0.14 |  58.0  0.51  0.61 0.63 |  93.8  0.55  0.58 0.95 |  0.98
+  NIST_IN718_w0_64_64         59549  0.53 |   5.9  0.34  0.75 0.08 |  53.8  0.57  0.57 0.57 |  92.6  0.60  0.54 0.94 |  0.98
+  NIST_IN718_w64_0_0          52021  0.50 |   4.4  0.40  0.75 0.07 |  52.4  0.61  0.54 0.57 |  92.1  0.64  0.51 0.93 |  0.98
+  NIST_IN718_w64_0_64         58695  0.47 |   4.1  0.36  0.74 0.06 |  50.0  0.64  0.51 0.53 |  90.7  0.66  0.48 0.92 |  0.97
+  NIST_IN718_w64_64_0         62594  0.47 |   4.1  0.41  0.70 0.06 |  52.1  0.64  0.51 0.56 |  91.0  0.66  0.48 0.92 |  0.96
+  NIST_IN718_w64_64_64        45723  0.48 |   3.8  0.40  0.72 0.06 |  47.9  0.64  0.51 0.51 |  91.6  0.65  0.48 0.93 |  0.97
+  PureIron_w0_128_64           9676  0.36 |   7.3  0.51  0.50 0.10 |  30.2  0.68  0.33 0.28 |  96.8  0.65  0.37 0.99 |  0.99
+  PureIron_w0_64_0            10673  0.33 |   8.9  0.56  0.44 0.12 |  32.4  0.68  0.35 0.35 |  96.2  0.71  0.33 0.97 |  0.97
+  PureIron_w0_64_64           13789  0.33 |   9.1  0.51  0.49 0.14 |  38.1  0.68  0.34 0.39 |  96.8  0.69  0.33 0.97 |  0.98
+
+=== nested LOSO (calibration = the other two specimens), all 13 held-out windows ===
+  alpha = 0.10   endpoint = strict   (viol = windows with realized risk > alpha; ok = mean fraction of predicted-boundary pairs certified AND correct)
+    criteria: C1 viol = 0;  C2 ok >= 2 x S0 (same folds);  C3 per specimen ok >= S0
+    S0      viol  0/13 worst 0.0969 | cert 0.151 err|cert 0.480 | ok 0.0782 (1.00x S0) | C1+C2- C3 | E309L 0.072 (x1.0) NIST_IN71 0.077 (x1.0) PureIron 0.086 (x1.0)
+    S_both  viol  0/13 worst 0.0504 | cert 0.060 err|cert 0.438 | ok 0.0338 (0.43x S0) | C1+C2- C3- | E309L 0.017 (x0.2) NIST_IN71 0.036 (x0.5) PureIron 0.040 (x0.5)
+    S_near  viol  0/13 worst 0.0916 | cert 0.136 err|cert 0.514 | ok 0.0661 (0.85x S0) | C1+C2- C3- | E309L 0.045 (x0.6) NIST_IN71 0.073 (x1.0) PureIron 0.061 (x0.7)
+    S_any   viol  0/13 worst 0.0953 | cert 0.150 err|cert 0.478 | ok 0.0781 (1.00x S0) | C1+C2- C3- | E309L 0.072 (x1.0) NIST_IN71 0.077 (x1.0) PureIron 0.085 (x1.0)
+    S_d     viol  1/13 worst 0.1183 | cert 0.056 err|cert 0.694 | ok 0.0159 (0.20x S0) | C1+C2- C3- | E309L 0.022 (x0.3) NIST_IN71 0.006 (x0.1) PureIron 0.038 (x0.4)
+    S_lex   viol  0/13 worst 0.0504 | cert 0.060 err|cert 0.438 | ok 0.0338 (0.43x S0) | C1+C2- C3- | E309L 0.017 (x0.2) NIST_IN71 0.036 (x0.5) PureIron 0.040 (x0.5)
+
+=== nested LOSO (calibration = the other two specimens), all 13 held-out windows ===
+  alpha = 0.05   endpoint = strict   (viol = windows with realized risk > alpha; ok = mean fraction of predicted-boundary pairs certified AND correct)
+    criteria: C1 viol = 0;  C2 ok >= 2 x S0 (same folds);  C3 per specimen ok >= S0
+    S0      viol  0/13 worst 0.0482 | cert 0.081 err|cert 0.452 | ok 0.0444 (1.00x S0) | C1+C2- C3 | E309L 0.043 (x1.0) NIST_IN71 0.043 (x1.0) PureIron 0.050 (x1.0)
+    S_both  viol  0/13 worst 0.0404 | cert 0.054 err|cert 0.431 | ok 0.0311 (0.70x S0) | C1+C2- C3- | E309L 0.017 (x0.4) NIST_IN71 0.033 (x0.8) PureIron 0.034 (x0.7)
+    S_near  viol  0/13 worst 0.0433 | cert 0.074 err|cert 0.468 | ok 0.0396 (0.89x S0) | C1+C2- C3- | E309L 0.030 (x0.7) NIST_IN71 0.042 (x1.0) PureIron 0.040 (x0.8)
+    S_any   viol  0/13 worst 0.0474 | cert 0.081 err|cert 0.449 | ok 0.0444 (1.00x S0) | C1+C2- C3- | E309L 0.043 (x1.0) NIST_IN71 0.043 (x1.0) PureIron 0.049 (x1.0)
+    S_d     viol  2/13 worst 0.0559 | cert 0.035 err|cert 0.693 | ok 0.0103 (0.23x S0) | C1+C2- C3- | E309L 0.014 (x0.3) NIST_IN71 0.006 (x0.1) PureIron 0.019 (x0.4)
+    S_lex   viol  0/13 worst 0.0263 | cert 0.032 err|cert 0.421 | ok 0.0189 (0.43x S0) | C1+C2- C3- | E309L 0.017 (x0.4) NIST_IN71 0.026 (x0.6) PureIron 0.000 (x0.0)
+
+ pi among the lowest-score 10% of predicted-boundary pairs (mean over the 13 windows):
+    S0      pi 0.603  err 0.459
+    S_both  pi 0.609  err 0.453
+    S_near  pi 0.575  err 0.492
+    S_any   pi 0.606  err 0.456
+    S_d     pi 0.429  err 0.669
+    S_lex   pi 0.589  err 0.477

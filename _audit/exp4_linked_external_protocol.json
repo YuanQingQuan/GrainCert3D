@@ -1,0 +1,20 @@
+{
+  "protocol": "4x-linked-external-v2",
+  "dataset": "10.5281/zenodo.19226606",
+  "specimen": "AA6014 IA, independent heat-treatment specimen from the same data release",
+  "frozen_before_specimen_scoring": true,
+  "model": "linked_centroid",
+  "primary_baseline": "centroid_local_q",
+  "secondary_baselines": ["nearest", "bounded_flow", "linked_flow"],
+  "keep": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60, 63],
+  "registration": "Visible layers are registered to visible layers. Hidden layers register individually to the nearest visible layer for constructing the measured reference.",
+  "source_rasters": "On header-detected nonuniform in-plane spacing, take the nearest measured pixel on a fixed 0.7546 um lattice. The import change was frozen before scoring.",
+  "window_rule": "All six aligned 64-cube windows in the fixed serial strip are attempted. The 80 percent indexing threshold determines eligibility.",
+  "selection": "Keep both mean hidden disorientation and strict exact-face F1. Do not switch the primary model or baseline after scoring.",
+  "sha256": {
+    "scripts/exp4_linked_sections.py": "62d983b82b69a671b526ad7b234e631c2e5c00ac54248481d790a3fc7fec0139",
+    "src/linked_sections.py": "6d9474404f21c360925ef8240632155df97d9f91c792da51545a0b23ca93e093",
+    "scripts/prep_external_al6014.py": "c7adc1ade87aca044da04a1171c6147aed4f5491fb386cce6e8c46e7a6c0c748",
+    "_audit/exp4_external_protocol.json": "bd19ab8b3d272d9f510efd9bf5304ed248c536cd80e49c2618a9cf3845e1ef4a"
+  }
+}

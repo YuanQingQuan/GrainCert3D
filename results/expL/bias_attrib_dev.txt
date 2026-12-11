@@ -1,0 +1,44 @@
+1. same-slice comparison of the two label fields on the MEASURED sections (no reconstruction), dev windows
+   'F2 in F1': pairs that are boundaries in the reference labels F2, read in the track labels F1 (mapped to reference ids):
+   share toward the first (-axis) / second (+axis) side among displaced pairs
+   PureIron   F2 in F1 x:  55.1 /  44.9 (in place 54.7%) | y:  72.3 /  27.7 (in place 65.0%)
+   PureIron   F1 in F2 x:  44.9 /  55.1 (in place 59.6%) | y:  28.0 /  72.0 (in place 71.2%)
+              reference boundaries by measured misorientation across the pair (<5 / 5-15 / >=15 deg): 37.5% (same place in F1: 0.0%) / 6.0% (same place in F1: 92.4%) / 56.5% (same place in F1: 96.2%) | >=5 deg orientation pairs that are reference boundaries: 59.5%
+              tracks 310 / reference grains 77 on the measured sections | track purity (voxels carrying the track's dominant reference label): 95.46%
+   E309L      F2 in F1 x:  60.8 /  39.2 (in place 69.2%) | y:  62.2 /  37.8 (in place 61.7%)
+   E309L      F1 in F2 x:  42.7 /  57.3 (in place 69.9%) | y:  44.2 /  55.8 (in place 56.9%)
+              reference boundaries by measured misorientation across the pair (<5 / 5-15 / >=15 deg): 31.5% (same place in F1: 0.0%) / 20.0% (same place in F1: 98.8%) / 48.5% (same place in F1: 97.2%) | >=5 deg orientation pairs that are reference boundaries: 53.9%
+              tracks 76 / reference grains 25 on the measured sections | track purity (voxels carrying the track's dominant reference label): 98.19%
+   NIST_IN718 F2 in F1 x:  46.8 /  53.2 (in place 95.4%) | y:  48.2 /  51.8 (in place 95.2%)
+   NIST_IN718 F1 in F2 x:  46.9 /  53.1 (in place 97.1%) | y:  63.4 /  36.6 (in place 97.1%)
+              reference boundaries by measured misorientation across the pair (<5 / 5-15 / >=15 deg): 0.8% (same place in F1: 0.0%) / 13.3% (same place in F1: 88.6%) / 85.9% (same place in F1: 97.2%) | >=5 deg orientation pairs that are reference boundaries: 91.0%
+              tracks 1745 / reference grains 4660 on the measured sections | track purity (voxels carrying the track's dominant reference label): 98.89%
+
+2. frozen reconstruction: in-plane mismatch direction ('-axis/+axis' per hidden slice) of the strictly wrong voxels with valid truth
+   PureIron_w0_64_0         final   x:  39/ 61  39/ 61  36/ 64 | y:  36/ 64  35/ 65  28/ 72
+   PureIron_w0_64_64        final   x:  40/ 60  40/ 60  40/ 60 | y:  65/ 35  59/ 41  60/ 40
+   PureIron_w0_128_64       final   x:  40/ 60  38/ 62  39/ 61 | y:  46/ 54  42/ 58  40/ 60
+   PureIron   specimen  cand0 x:  40/ 60  40/ 60  39/ 61 | y:  51/ 49  47/ 53  44/ 56  ||  final x:  40/ 60  39/ 61  39/ 61 | y:  51/ 49  47/ 53  45/ 55
+   E309L_w0_0_0             final   x:  58/ 42  50/ 50  37/ 63 | y:  54/ 46  40/ 60  51/ 49
+   E309L_w0_0_64            final   x:  56/ 44  48/ 52  40/ 60 | y:  50/ 50  42/ 58  49/ 51
+   E309L      specimen  cand0 x:  58/ 42  49/ 51  38/ 62 | y:  52/ 48  41/ 59  50/ 50  ||  final x:  57/ 43  49/ 51  38/ 62 | y:  52/ 48  41/ 59  50/ 50
+   NIST_IN718_w0_0_0        final   x:  49/ 51  52/ 48  54/ 46 | y:  45/ 55  49/ 51  53/ 47
+   NIST_IN718_w0_0_64       final   x:  49/ 51  50/ 50  52/ 48 | y:  44/ 56  49/ 51  53/ 47
+   NIST_IN718_w0_64_0       final   x:  49/ 51  50/ 50  51/ 49 | y:  49/ 51  50/ 50  50/ 50
+   NIST_IN718_w0_64_64      final   x:  50/ 50  49/ 51  50/ 50 | y:  47/ 53  50/ 50  51/ 49
+   NIST_IN718_w64_0_0       final   x:  51/ 49  50/ 50  51/ 49 | y:  46/ 54  49/ 51  55/ 45
+   NIST_IN718_w64_0_64      final   x:  50/ 50  51/ 49  52/ 48 | y:  47/ 53  50/ 50  54/ 46
+   NIST_IN718_w64_64_0      final   x:  46/ 54  47/ 53  51/ 49 | y:  46/ 54  51/ 49  54/ 46
+   NIST_IN718_w64_64_64     final   x:  47/ 53  50/ 50  54/ 46 | y:  46/ 54  50/ 50  54/ 46
+   NIST_IN718 specimen  cand0 x:  48/ 52  50/ 50  52/ 48 | y:  45/ 55  50/ 50  54/ 46  ||  final x:  49/ 51  50/ 50  52/ 48 | y:  46/ 54  50/ 50  53/ 47
+
+3. mean estimated flow over the gap per specimen (y, x): flow_a from the lower slice, flow_b from the upper slice
+   PureIron   flow_a (-0.018, +0.035) | flow_b (+0.018, -0.035) | n gaps 48
+   E309L      flow_a (-0.005, -0.008) | flow_b (+0.011, +0.009) | n gaps 32
+   NIST_IN718 flow_a (+0.128, +0.011) | flow_b (-0.128, -0.012) | n gaps 128
+
+4. what the error is made of (label level; valid hidden voxels): 'novel' = true label is no candidate's label; 'sub-grain' = true label is covered by the
+   predicted track on the measured sections but is not that track's dominant label
+   PureIron   novel-label voxels 0.50% | strict error 7.59% (novel 6.6%, sub-grain 0.0%) | tolerance-aware error 2.43% (novel 11.2%, sub-grain 0.0%)
+   E309L      novel-label voxels 0.12% | strict error 4.33% (novel 2.7%, sub-grain 1.1%) | tolerance-aware error 0.34% (novel 10.1%, sub-grain 6.1%)
+   NIST_IN718 novel-label voxels 2.40% | strict error 16.33% (novel 14.7%, sub-grain 0.0%) | tolerance-aware error 0.67% (novel 51.2%, sub-grain 0.0%)

@@ -1,0 +1,1270 @@
+{
+  "source": "https://zenodo.org/api/records/19226606/files/cft%20files%20IA%20alloy.zip/content",
+  "doi": "10.5281/zenodo.19226606",
+  "source_archive_size": 8284458421,
+  "specimen": "AA6014 with intermediate annealing (FCC)",
+  "crop_decision": "Indexed interior located using the header and indexing mask of initially visible CTF layer 252",
+  "registered_nominal_rows": [
+    168,
+    232
+  ],
+  "prefetch_nominal_rows": [
+    128,
+    256
+  ],
+  "prefetch_nominal_cols": [
+    256,
+    724
+  ],
+  "observed_registration_layers": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    48,
+    52,
+    56,
+    60,
+    63
+  ],
+  "layers": [
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 220.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 4251400962,
+      "prefix_sha256": "48134c1a9e9847328c4e457c95deb074a724c043516f853436d6d75791d1ccc4"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 221.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 2276538863,
+      "prefix_sha256": "f7625aed21799ca1f9ebccff0a889b6ac6c276de29a30d6978fb6e1b3bf9568e"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 222.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 2682411289,
+      "prefix_sha256": "4943213d02fc88a945f15f11ae6ebdf25e0d59acc62cb380fd4bd48553d45705"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 223.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 2659591281,
+      "prefix_sha256": "07ca29ba11a5c244288fdf536f1b6d91d5c70f2e222086385a8ae64c8b7f6440"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 224.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 1738306360,
+      "prefix_sha256": "a655986c465e9b5f0bc50dbb25fd0737c5622962ab28c2441d2d96ac2b3d5e8a"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 225.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 3747166060,
+      "prefix_sha256": "18bf53ba1c565312ff1e2fcaf2ce4277b3d781e49b03aa59413b310401b2190a"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 226.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 1344246441,
+      "prefix_sha256": "7602b2ad1d2da2d351cd0dc5e4bce4e68ddc40f065f55f8d5ef387a19e9eb691"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 227.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 1280666180,
+      "prefix_sha256": "bf9c2f9a782eeaae6803e3e795f3f7f14f7eca4d99e5929580b7bead2a863562"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 228.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 3665395438,
+      "prefix_sha256": "0d6c50f20ffc572fece1ef8ab19c0841bb6a7e04bdd25af7f029be6a3ab46ce1"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 229.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 1784173577,
+      "prefix_sha256": "76c3e306aa42aed0c60ef9e82c75cd3fc0e72fccda08da6af9215559a0be999a"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 230.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 3492582704,
+      "prefix_sha256": "cd7efb6a0a8a030832ca1fd5e8e1fd4324e122e0af492c3881e8a77278d5468a"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 231.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 2669214609,
+      "prefix_sha256": "c2d72250e4bdb8d7e9fd2efecc7b984db5d5852c41fc3e58326363059561ccb1"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 232.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 400843874,
+      "prefix_sha256": "def84276c4673b55b2cc44df21ac2b3f93c8c026baf4864b2882b25f9a4da00a"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 233.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 3718527764,
+      "prefix_sha256": "e2271a57e04910916be4271f1aa70009688747b704e8f3ad3ff69d1b782229ad"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 234.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 2662536474,
+      "prefix_sha256": "44558a5c5a2239ca50cba000a865869af4fe9a058063da9308d14cf8b8ce65cf"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 235.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 1098410703,
+      "prefix_sha256": "010321c30ecd7cbac92e9b26a70c5752360bc9d6a005829b7a77bf046efaafdc"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 236.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 3093580813,
+      "prefix_sha256": "b5dfb01ca02985327d3098537d52464e56c1b61a00cb1b9efd86367b954c1d16"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 237.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 884565956,
+      "prefix_sha256": "84c79f0a261e18536adb91adc3e3255a94b81e4d79a29ddfdaa518dad23d4741"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 238.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 3331260237,
+      "prefix_sha256": "eda858887488afd79f59a7f65772c31e48d2135161bec76bd0fce0aed8620f45"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 239.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 3095059108,
+      "prefix_sha256": "5eaf2e8db8b59a8427cdabf5feedf038349451b704754cf2ee38a43d7319f859"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 240.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 2720618656,
+      "prefix_sha256": "7873cba7fc8ef6eb922cf4a674b6035baa3010b0298e357067bbbd8322bf9d24"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 241.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 3826382881,
+      "prefix_sha256": "faed47687f319e9f969786439b0d7b3e8d305c3fe09e7a7dc0909edf05ff85a7"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 242.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 273421765,
+      "prefix_sha256": "3bbd78b1cd1d0d44e534586e8462a6b6ee3572c867d2d812c904a7c9ace4e380"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 243.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 4254699698,
+      "prefix_sha256": "25dda321ac3247494e1bad29d4ac0debd4f703caf55c846d64c5c8e7a294084e"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 244.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 1868374777,
+      "prefix_sha256": "be7afca8e335fa15cc305a91af6e06aa5f099d154e6f857375818f909db48b85"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 245.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 307684774,
+      "prefix_sha256": "889e662375c542e6bef33a1ef758a31bfd495944b708e48e3c5238e7b2d3536d"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 246.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 692966656,
+      "prefix_sha256": "a359227f4773d4c9c1e91f287c604822c65a18297e35cf0e345d3d91c52af0eb"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 247.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 4232188900,
+      "prefix_sha256": "fec6a3e12c2a242b12d71686823db9ee258c42431e6f2bf59dd9430b96490ca4"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 248.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 4005388525,
+      "prefix_sha256": "788cd381d11f32cb4d17bd6cf098bc1df45347947f73c1df7028173b2a848512"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 249.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 145444004,
+      "prefix_sha256": "a0f29fb48d24956c180ae38364774f13783987c5f66dbc20479d476732e4aead"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 250.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 3528120257,
+      "prefix_sha256": "cf66b94220aed0ef3a554a388072f55903283d066b56e9b0be13e0cec8b342d1"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 251.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 644868776,
+      "prefix_sha256": "fc5e17afbc881f77210485a395609a12666bdb5512de73ab6f4e85f5fea30a48"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 252.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 3058687498,
+      "prefix_sha256": "10d65962e32e0794b6fd735278b1643f58fbad8892219e38c5ee9abbd7c010a2"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 253.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 3498963272,
+      "prefix_sha256": "f307b3a272714da6565990ca4b69f3d45af6b50795eb898fbd00e1caa3612b7e"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 254.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 2265328343,
+      "prefix_sha256": "fb52f750265ec3f17d15f44428d1d585088e1539e969e7a0de7736907262b8ac"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 255.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7546,
+        0.7546
+      ],
+      "zip_crc32": 3359884666,
+      "prefix_sha256": "b98618162fde5fb9fb0da16cd03fc1ba8ec87bca51960a0e2633ba9e3165e7bd"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 256.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 821497405,
+      "prefix_sha256": "368dfb4e363814a98d6f45c3353dc472fe7530db42efdf680aad67b48331557d"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 257.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 3921592020,
+      "prefix_sha256": "cd8fa60f40408a4e720fa86c2193de3e293d36284b17369d50451f1ac670ccfc"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 258.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 540635905,
+      "prefix_sha256": "b83423a4823b433714146d4c1c1ae4abbf994a04ff2e6834bead7fc9341008b3"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 259.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 455647916,
+      "prefix_sha256": "4c67e2689ea0d17ab40b3bd166a28f3449634c2338e0aa83498cc6acf1bab3b2"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 260.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 4161670902,
+      "prefix_sha256": "b656c3f893bfd5480356baf09e745668f4b0bfb776dc1df84ed58500776654fa"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 261.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 3268039875,
+      "prefix_sha256": "e8022947b1459313f57ee31b2b227a1fb62c5c6408ee59bcdfe3d24df2445b02"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 262.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 2235941382,
+      "prefix_sha256": "5b79cb8549c78f12f764095940933735c925eb0d6ba1b44ef7bf37f7d6bf4e6f"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 263.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 303364598,
+      "prefix_sha256": "16e42b40f930c124d5c0fe681c2ab22012e00b2b1c2a23236eb9422bfde5cb35"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 264.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 1638619675,
+      "prefix_sha256": "700969cd13c3aafc44827a7a83c258cbee9f5359bd15f1155650803279285ff9"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 265.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 3924635528,
+      "prefix_sha256": "f74df92d8a6601ba1df4e65a869ed3ee87db2783d0432e5c0c734cb6391527b9"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 266.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 1621158844,
+      "prefix_sha256": "96744422aaefc31d7cd69670d58723f919877760a8ec81185d4350e547a4b238"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 267.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 731815731,
+      "prefix_sha256": "35647d1598c0c4309af36a3afde7ce069697c2aa2b859b73d6430395579c5089"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 268.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 3640535699,
+      "prefix_sha256": "79c2d35b4dc55b29b4a7eb7fdce9831293a8e0f24e884cbda589c07e3ec0387a"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 269.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 930255952,
+      "prefix_sha256": "6c9def7e733f59948fdbd53b893ca87edaa5024b0a119dea0adc927b1f8f9c80"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 270.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 973273449,
+      "prefix_sha256": "bc8b01ea48a582c76fe6e3d3c54640ebaf2cab8e403f09b5731e369d70e84b58"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 271.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 1108892288,
+      "prefix_sha256": "a799957276ef1a07fe9cb2856af90ac8841524c1dda6ede7c2442760a691647f"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 272.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 2280204966,
+      "prefix_sha256": "951099bfea17a4ca110e2e401aa50440c7d1b054cbc8f0580c1950f1aa2b1eb6"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 273.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 721878126,
+      "prefix_sha256": "98ce82769126facab57fbc3219a23e8d9f7a75f2f51f3f2e474a606a8f5c1ceb"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 274.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 3778724386,
+      "prefix_sha256": "0bd9ac13df692f123efa6df77d843b803c4a6d463bb3fc460efcec6016d8f224"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 275.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 2968225808,
+      "prefix_sha256": "5256915471c8c8ede6bd7db0ae0b847796c9c33f5a5b1dd1046aa7acbb027af5"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 276.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 2553168266,
+      "prefix_sha256": "61b7183f4a409ee154a489cf92bc696f24e28c48deb66a525dd9ee38e7e8a8b6"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 277.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 3998033106,
+      "prefix_sha256": "ca9e4367eeaafd1bd5463e7841bb19232c1f3eb37344cd2fb219db6790cea2f6"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 278.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 3017935154,
+      "prefix_sha256": "99200ee9e71ea96523ec47c9ac93706e965075b28232a632d7562fc47273402f"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 279.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 3753640198,
+      "prefix_sha256": "4276f1fe0e30e92a796f9d489b3aaf771d4a92e73245a844ef9c1ad9932e6aa9"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 280.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 3768832880,
+      "prefix_sha256": "e3054a0fa25c44b46e5758fda52eac5b7ca28ef8b6a4c44d342f1c879bdd5f30"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 281.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 1990902066,
+      "prefix_sha256": "4a5ea1141808da9cec4907e8add07c35e5ca1aacc3836f9a732d9533390066cd"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 282.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 780590416,
+      "prefix_sha256": "987484d64db438833b5d3d87c1d0f34edcaabe5234452a47aedc5d704cb27103"
+    },
+    {
+      "member": "cft files IA/51JX_3DEBSD_ 283.ctf",
+      "prefix_bytes": 5200000,
+      "source_grid_xy": [
+        1094,
+        795
+      ],
+      "source_step_xy": [
+        0.7571,
+        0.7571
+      ],
+      "zip_crc32": 2752748680,
+      "prefix_sha256": "b4f3820b63467582c833735465cd2d8ef0d7476e77fb5b4006571199ff237c79"
+    }
+  ],
+  "raw_layer_indices": [
+    220,
+    283
+  ],
+  "registration_shifts_yx": [
+    [
+      -3,
+      0
+    ],
+    [
+      -5,
+      0
+    ],
+    [
+      -5,
+      0
+    ],
+    [
+      -4,
+      0
+    ],
+    [
+      -4,
+      0
+    ],
+    [
+      -4,
+      0
+    ],
+    [
+      -4,
+      0
+    ],
+    [
+      -5,
+      0
+    ],
+    [
+      -3,
+      0
+    ],
+    [
+      -3,
+      0
+    ],
+    [
+      -3,
+      0
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      -3,
+      0
+    ],
+    [
+      -4,
+      0
+    ],
+    [
+      -4,
+      0
+    ],
+    [
+      -4,
+      0
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      -3,
+      0
+    ],
+    [
+      -2,
+      0
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      -4,
+      0
+    ],
+    [
+      -2,
+      0
+    ],
+    [
+      -3,
+      0
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      -3,
+      0
+    ],
+    [
+      -3,
+      0
+    ],
+    [
+      -4,
+      0
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      -3,
+      0
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      -2,
+      0
+    ],
+    [
+      -2,
+      0
+    ],
+    [
+      -1,
+      -1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      -2,
+      2
+    ],
+    [
+      -1,
+      2
+    ],
+    [
+      -1,
+      2
+    ],
+    [
+      -1,
+      2
+    ],
+    [
+      -1,
+      2
+    ],
+    [
+      -1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      -1,
+      2
+    ],
+    [
+      -2,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      -1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      -1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "registration_score_improvements": [
+    0.0,
+    0.0018998842076827964,
+    0.002325903137833876,
+    0.0,
+    0.0006804911887832322,
+    0.0,
+    0.0,
+    0.0029693426248011087,
+    0.0006780616583233097,
+    0.0,
+    0.0,
+    0.0043627478020354694,
+    0.0,
+    0.00028791567334908626,
+    0.0001033979220339586,
+    0.005455902558726919,
+    0.001502913466433416,
+    0.0020739516622227893,
+    0.000541739033535168,
+    0.006401667897201133,
+    0.004242344094500824,
+    0.0034452963608465914,
+    0.0007878905057954189,
+    0.003087230910263789,
+    0.0002639778246986933,
+    0.0,
+    0.00018874901506585502,
+    0.0,
+    0.0006787366347970093,
+    0.0020194729586817607,
+    0.0,
+    0.0012875761982635969,
+    0.00020906808442669976,
+    0.002456873519741811,
+    0.0032936713227265995,
+    0.0020885960385483267,
+    0.0005163053554040602,
+    0.00022589872397717897,
+    0.00013965149787489514,
+    0.005399694433419113,
+    0.0008551608689306017,
+    0.0012218646349315852,
+    0.0011213218581607176,
+    0.0,
+    0.0004620307915448492,
+    0.0,
+    0.00035041607933353376,
+    0.0,
+    0.00016952659966196215,
+    0.0005182108093146841,
+    0.0017638624782716538,
+    3.555872344644575e-05,
+    0.00016851730729453875,
+    0.0026381837295184293,
+    0.0024679777008445097,
+    0.0008762261510477775,
+    0.0017510186693581505,
+    0.0018673364971462164,
+    0.0010614613072783838,
+    0.0032405761666977465,
+    0.003865178441903821,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "indexed_fraction": 0.9891993204752604,
+  "grain_count": 117,
+  "source_nominal_lattice_step_xy": 0.7546,
+  "scoring_dependencies_sha256": "1df4a63e525d70eb26bed22c7f5c542a6658ebb34aae4fbf9351795d3abb0ca4",
+  "driver_sha256": "2107435609e09c98ba555298a499f9c4fded6233fcd196961c215f8d07954a5d",
+  "processed_sha256": "524537cd62edf6f88f250b1fd3976e1add13e2bd74b3eb5d1365e8644fc58db5"
+}

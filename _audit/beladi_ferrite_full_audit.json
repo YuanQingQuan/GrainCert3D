@@ -1,0 +1,385 @@
+{
+  "source": "http://mimp.materials.cmu.edu/~gr20/Grain_Boundary_Data_Archive/Ferrite/3D_Ferrite.zip",
+  "archive_page": "http://mimp.materials.cmu.edu/~gr20/Grain_Boundary_Data_Archive/Ferrite/Ferrite.html",
+  "paper_doi": "10.1016/j.actamat.2012.11.017",
+  "microstructure": "ferritic steel, BCC Fe",
+  "raw_shape_zyx": [
+    68,
+    267,
+    234
+  ],
+  "represented_shape_zyx": [
+    68,
+    267,
+    234
+  ],
+  "indexing_rule": "nonnegative confidence index with finite Bunge Euler radians",
+  "indexed_phase_codes": [
+    0
+  ],
+  "crop_origin_yx_vox": [
+    0,
+    0
+  ],
+  "raw_origin_yx_um": [
+    0.0,
+    0.0
+  ],
+  "spacing_um_zyx": [
+    0.2,
+    0.15,
+    0.15
+  ],
+  "spacing_provenance": "nominal z from paper section 2.2, xy from ANG headers",
+  "additional_alignment": null,
+  "reference_labels": "independent 5 degree cubic segmentation with 16 voxel minimum",
+  "indexed_fraction": 1.0,
+  "derived_grains": 2275,
+  "archive_size_bytes": 45893363,
+  "processed_size_bytes": 1636668,
+  "benchmark_scope": "same published experiment; exact PolyMicros processed CS1 volume unavailable",
+  "members": [
+    {
+      "name": "3D_Ferrite/Slice_00.ang",
+      "sha256": "fe6deba5d8b33ae8fcd0c31d8c38182a3abfbd2cf091e9f99de4fb88a1456fa8",
+      "zip_crc32": "572ca6d2"
+    },
+    {
+      "name": "3D_Ferrite/Slice_01.ang",
+      "sha256": "71021f9b8f30f8ef93e0f287fa39cc758eac2243aae231e4ab3c09b8cf162367",
+      "zip_crc32": "30973078"
+    },
+    {
+      "name": "3D_Ferrite/Slice_02.ang",
+      "sha256": "a803896a6aa6a3539cb4f69b74811638f02d99503100fca3cd17897953cd46f7",
+      "zip_crc32": "a1792dd5"
+    },
+    {
+      "name": "3D_Ferrite/Slice_03.ang",
+      "sha256": "e92d9ea197312d35dbf19c860629cdf662f9136539800d12f70ec3be3212c84a",
+      "zip_crc32": "c5f504e6"
+    },
+    {
+      "name": "3D_Ferrite/Slice_04.ang",
+      "sha256": "de5cfa57875d40df7ec9e1cb85efc0eda619fbdc5e284ecac6a6593bcac5f89b",
+      "zip_crc32": "e601a95d"
+    },
+    {
+      "name": "3D_Ferrite/Slice_05.ang",
+      "sha256": "2e2e7c8a4b015dec1f541c1604cf4816f29284bbade6738acce614351661f597",
+      "zip_crc32": "4fb71aff"
+    },
+    {
+      "name": "3D_Ferrite/Slice_06.ang",
+      "sha256": "96de0c0ab91ebd05f07c7c5ad571f29d5ca7e5cca3afc251be79f56ca02340a1",
+      "zip_crc32": "9997941f"
+    },
+    {
+      "name": "3D_Ferrite/Slice_07.ang",
+      "sha256": "66e64becbbfc8c11be1483f69d965780c1f8c5d2eee530d5e4dd4b0cc10d6dfc",
+      "zip_crc32": "669de6ba"
+    },
+    {
+      "name": "3D_Ferrite/Slice_08.ang",
+      "sha256": "2d4f1b748c7cc4f92f631f8e57d998578a37940320bf8ce37cd06f6ed0934c26",
+      "zip_crc32": "5f923254"
+    },
+    {
+      "name": "3D_Ferrite/Slice_09.ang",
+      "sha256": "865343402d18e75c647227a836288aade24f53690d2c7ba9aff193eb242e3f50",
+      "zip_crc32": "58cc375f"
+    },
+    {
+      "name": "3D_Ferrite/Slice_10.ang",
+      "sha256": "fdb4fc884032d030053ecf04f6f618f86acaf12ecec125f56784626537054dba",
+      "zip_crc32": "a4aa2dc9"
+    },
+    {
+      "name": "3D_Ferrite/Slice_11.ang",
+      "sha256": "c5589d995e17d15db660195b12501c58bca18d21fd5805e49ce0e99bfd6223fa",
+      "zip_crc32": "ad797f99"
+    },
+    {
+      "name": "3D_Ferrite/Slice_12.ang",
+      "sha256": "5e0a9355f534f31190a4295e4fa22f59e1ab7b2172eba76e0234f48441c1c4d7",
+      "zip_crc32": "97c667d1"
+    },
+    {
+      "name": "3D_Ferrite/Slice_13.ang",
+      "sha256": "7c0cf349ed5bdf44a63eb7eb69611a7838854d5833830fc4fea84a65a5914a3f",
+      "zip_crc32": "3b26cd99"
+    },
+    {
+      "name": "3D_Ferrite/Slice_14.ang",
+      "sha256": "ec9aeb81a1ea7c86163581385a46c9ac5b726b1f67561be77d309e1182e844b7",
+      "zip_crc32": "c17df1b9"
+    },
+    {
+      "name": "3D_Ferrite/Slice_15.ang",
+      "sha256": "e9be2be82e3b40b890b2c5d8ad1af85fad80c0c2fb54a10a6b6853e09e65a191",
+      "zip_crc32": "299a4d15"
+    },
+    {
+      "name": "3D_Ferrite/Slice_16.ang",
+      "sha256": "aa7e8e384930a4e00c85e86556e6922ae6b1991a2cd1bc125daa85af7166c310",
+      "zip_crc32": "eab50dd1"
+    },
+    {
+      "name": "3D_Ferrite/Slice_17.ang",
+      "sha256": "a1340fade66130aed018bfc954c078f84597763885e5d59e17117aed82ab6645",
+      "zip_crc32": "03b8497b"
+    },
+    {
+      "name": "3D_Ferrite/Slice_18.ang",
+      "sha256": "d56e8ab00753cd09911eaf4881fa8cf5c1e8daeba9ef108c2cad60d82faacbf3",
+      "zip_crc32": "4c6da136"
+    },
+    {
+      "name": "3D_Ferrite/Slice_19.ang",
+      "sha256": "6274cc2b56c8dcf0dfee9ca3af910febdf36cc86f1223926febc6b6ca4dab3a7",
+      "zip_crc32": "a7f16efa"
+    },
+    {
+      "name": "3D_Ferrite/Slice_20.ang",
+      "sha256": "3f67a7c3bbda3429d41493ed22efb9504ee6341cf700728228f18a8a23d3034c",
+      "zip_crc32": "f66fe2b9"
+    },
+    {
+      "name": "3D_Ferrite/Slice_21.ang",
+      "sha256": "13cb09681437ef53ec5a03a312e689a9254cde4565a22aa23741c76485616685",
+      "zip_crc32": "b37e2890"
+    },
+    {
+      "name": "3D_Ferrite/Slice_22.ang",
+      "sha256": "41bced257e60102696635290874db54a752633ae8e269b550ef549dce1fed96b",
+      "zip_crc32": "0a04c2b0"
+    },
+    {
+      "name": "3D_Ferrite/Slice_23.ang",
+      "sha256": "819ed24b0b36ee2b14234d86b6450eb1458a68231aa0307892420dee91db21f1",
+      "zip_crc32": "5cd0c198"
+    },
+    {
+      "name": "3D_Ferrite/Slice_24.ang",
+      "sha256": "33182fb0238d69b1faa4981da13ada739dad05a3726af199b670fc37dfc76fcb",
+      "zip_crc32": "f8219ec5"
+    },
+    {
+      "name": "3D_Ferrite/Slice_25.ang",
+      "sha256": "221ccba021a65cc9ce123fc4814f41f694c7c11c91b4346c3f072749abf1f0a9",
+      "zip_crc32": "4c6d4f87"
+    },
+    {
+      "name": "3D_Ferrite/Slice_26.ang",
+      "sha256": "8a9ab98894536a3f3ac198edfe478e6bd0d0a619c441df2ff96f8c4685252570",
+      "zip_crc32": "628c2b03"
+    },
+    {
+      "name": "3D_Ferrite/Slice_27.ang",
+      "sha256": "3b174185259b42d2fb4c4863a6e3a57197987322a58dcfbb346af21192197ec0",
+      "zip_crc32": "845b5959"
+    },
+    {
+      "name": "3D_Ferrite/Slice_28.ang",
+      "sha256": "1dfc8cba82444a1799ea2230eec139fe58c244fd78e76b537655ba5fe788d95d",
+      "zip_crc32": "4a320ee2"
+    },
+    {
+      "name": "3D_Ferrite/Slice_29.ang",
+      "sha256": "733791e9ac246fbdc4df5f3315309d6d9ef794a680debfd6c46200c70f6d48eb",
+      "zip_crc32": "db59b15c"
+    },
+    {
+      "name": "3D_Ferrite/Slice_30.ang",
+      "sha256": "6222216836cbe5b6340e2d679d051efd060d373c6ebf610f01c156013d605487",
+      "zip_crc32": "97ba7d62"
+    },
+    {
+      "name": "3D_Ferrite/Slice_31.ang",
+      "sha256": "66285dd231ef7b4c0f1db49c5024b47a33ce4bd3d79e3f3210499c7fab16c523",
+      "zip_crc32": "ad8e441b"
+    },
+    {
+      "name": "3D_Ferrite/Slice_32.ang",
+      "sha256": "511218cd690ff3e499932b41a6b4e390a0e1975e87ae7c73d2484e36caf638d2",
+      "zip_crc32": "2debd088"
+    },
+    {
+      "name": "3D_Ferrite/Slice_33.ang",
+      "sha256": "7802f738b19a066967c103ca22a031664b4d4a82c8ac3992900d598617321698",
+      "zip_crc32": "0b6646c0"
+    },
+    {
+      "name": "3D_Ferrite/Slice_34.ang",
+      "sha256": "60f6a78ad2bce78334302a61c66614a5aa7648bc150a9e686bbb1fcf1a2cc59e",
+      "zip_crc32": "1b05d2eb"
+    },
+    {
+      "name": "3D_Ferrite/Slice_35.ang",
+      "sha256": "aa4ed72772221a9fd1a3955e3cda13cf0fe077eafcee244906c9b080bc43b51a",
+      "zip_crc32": "45011aa7"
+    },
+    {
+      "name": "3D_Ferrite/Slice_36.ang",
+      "sha256": "c484d887de147eb31d611a6bc8d838a8fbd99612c22c49f0241b9bea8a4d436e",
+      "zip_crc32": "0962735e"
+    },
+    {
+      "name": "3D_Ferrite/Slice_37.ang",
+      "sha256": "61d5437aef60ff903ab6e7f4f17975e2dc1e049aabe1d219df0269acdb852a3a",
+      "zip_crc32": "6fccd1eb"
+    },
+    {
+      "name": "3D_Ferrite/Slice_38.ang",
+      "sha256": "5b3bdfbbc9261b2bb8416843156fb5f5aa588add0fb776a423efab29051d0eeb",
+      "zip_crc32": "20971cb1"
+    },
+    {
+      "name": "3D_Ferrite/Slice_39.ang",
+      "sha256": "5a9ef06d2c2543cfbecfde4d3cfb13740786f161e4351c20cf964fdc4ed98aeb",
+      "zip_crc32": "b100a172"
+    },
+    {
+      "name": "3D_Ferrite/Slice_40.ang",
+      "sha256": "668f70df9a5cb8b5dfc8810f8827a012a4a918d2e1619b132fe6db60293c9168",
+      "zip_crc32": "27bf7661"
+    },
+    {
+      "name": "3D_Ferrite/Slice_41.ang",
+      "sha256": "44b0078bf749efa58874cf4609e78cd198694c4566508e07c7679e642f6bf907",
+      "zip_crc32": "040957c2"
+    },
+    {
+      "name": "3D_Ferrite/Slice_42.ang",
+      "sha256": "ba6f0fc4c64476e93001c8ad1cefe544a53ea6a062b182288ffbe2f0f36271f2",
+      "zip_crc32": "885d0cc7"
+    },
+    {
+      "name": "3D_Ferrite/Slice_43.ang",
+      "sha256": "e9cf6f2f47d42b2fc8d4638eecf666d837bca9af50de96e314b2ae6d68bcd2e7",
+      "zip_crc32": "2fc5f882"
+    },
+    {
+      "name": "3D_Ferrite/Slice_44.ang",
+      "sha256": "5ef1836fd7ba6b10fbe69d62f6c217fa9b15d3893ff91be890c17bdec497f70a",
+      "zip_crc32": "f521aa0a"
+    },
+    {
+      "name": "3D_Ferrite/Slice_45.ang",
+      "sha256": "8f93b02facf51dcf4d5ff1db1b2951f56619dd05460f18eba6f820dca020872b",
+      "zip_crc32": "bc718986"
+    },
+    {
+      "name": "3D_Ferrite/Slice_46.ang",
+      "sha256": "5b1c7087ae5a5cdc18411ab77638d4613a6910c6adc8573cf16faf0e7fd64156",
+      "zip_crc32": "b50b2549"
+    },
+    {
+      "name": "3D_Ferrite/Slice_47.ang",
+      "sha256": "95b74f2f258296a0daf7e98561af55684ed29364c0adfd98bd6dbad551550e6d",
+      "zip_crc32": "980ed1e8"
+    },
+    {
+      "name": "3D_Ferrite/Slice_48.ang",
+      "sha256": "a00a659403b3c6af68e23db049272cc028fccec4c00c5f12b87d3693dfcc0188",
+      "zip_crc32": "04f116c0"
+    },
+    {
+      "name": "3D_Ferrite/Slice_49.ang",
+      "sha256": "4bd8c531a0082f2c91b62c7aa70672473cba78e002be08f1eda4b96e5925cf3c",
+      "zip_crc32": "17a259ca"
+    },
+    {
+      "name": "3D_Ferrite/Slice_50.ang",
+      "sha256": "af0720bb5dcda6fa9e018dae38c7d9a1faddcc27b75a3f74a6e4bb50fe6336b6",
+      "zip_crc32": "26271670"
+    },
+    {
+      "name": "3D_Ferrite/Slice_51.ang",
+      "sha256": "ff018531195166bb57629142462e9c1f47e921436c9b1f76d2ba69545720cba4",
+      "zip_crc32": "3772d6f3"
+    },
+    {
+      "name": "3D_Ferrite/Slice_52.ang",
+      "sha256": "0b395d714c2ccf4a18f6689a8166bd5d2a3d139be592f6fc85b8faa14de2f08c",
+      "zip_crc32": "cf346fd4"
+    },
+    {
+      "name": "3D_Ferrite/Slice_53.ang",
+      "sha256": "d3237ef968b675f44293d22b48d785902f82349b2010a1f014bca33860db3cca",
+      "zip_crc32": "c2ef4837"
+    },
+    {
+      "name": "3D_Ferrite/Slice_54.ang",
+      "sha256": "b546dc03eb82b98fdc0e53afa3b68a662805fa318fd1f4888463f52fe76037dc",
+      "zip_crc32": "fb67b47b"
+    },
+    {
+      "name": "3D_Ferrite/Slice_55.ang",
+      "sha256": "9ff103e80ec68da970e2ad788fe251092d4b0f1d2c5259da62b392a39a69aa6e",
+      "zip_crc32": "e7c36e71"
+    },
+    {
+      "name": "3D_Ferrite/Slice_56.ang",
+      "sha256": "b6de75ec228a097c97f11cd8e73782adb95f2f1082e931c5c4ddc316416cd7f6",
+      "zip_crc32": "41bba87a"
+    },
+    {
+      "name": "3D_Ferrite/Slice_57.ang",
+      "sha256": "bbddb5cb1ce1100cbdf262bf304ec2f63a59e3c2e2b120bf770e07b8ad30a726",
+      "zip_crc32": "d90ed959"
+    },
+    {
+      "name": "3D_Ferrite/Slice_58.ang",
+      "sha256": "1120ed0dbc34f9de9e996e80af7d7452c84d58918c27c3bd2526b4ae12719203",
+      "zip_crc32": "6c96ff48"
+    },
+    {
+      "name": "3D_Ferrite/Slice_59.ang",
+      "sha256": "721bc68a61140234f23c610eafe2d372d65496706a17a7644ea0f9f11e426fcf",
+      "zip_crc32": "f928d1de"
+    },
+    {
+      "name": "3D_Ferrite/Slice_60.ang",
+      "sha256": "ff869228d0021318f2d7cd026786252baa38126d805d7550fb80a793f80b9230",
+      "zip_crc32": "d8d5685a"
+    },
+    {
+      "name": "3D_Ferrite/Slice_61.ang",
+      "sha256": "8434b66b49c8e0a0f3bb22c0a671870631c4fc6b407f2e813e4013635aa0feee",
+      "zip_crc32": "f6d5870d"
+    },
+    {
+      "name": "3D_Ferrite/Slice_62.ang",
+      "sha256": "f2389475aa02a7b00c4d53d853e848616f421a3d9b07e340a9e7dfc5d6031e1a",
+      "zip_crc32": "c8b34d94"
+    },
+    {
+      "name": "3D_Ferrite/Slice_63.ang",
+      "sha256": "451e3a3c4bb4084de023339fa34144d46a62bb079469a5462fa7c0e9664f285f",
+      "zip_crc32": "fd76bc9a"
+    },
+    {
+      "name": "3D_Ferrite/Slice_64.ang",
+      "sha256": "58a9f7e709163cbdf622452f6af097c0fe5a4dd77bc2eab74d74f366441466cc",
+      "zip_crc32": "82fc5847"
+    },
+    {
+      "name": "3D_Ferrite/Slice_65.ang",
+      "sha256": "90aa52bfad19393b9234892485e4ee4d2762d8e7116f2a16aa50a3a9fd2191a5",
+      "zip_crc32": "b214c39e"
+    },
+    {
+      "name": "3D_Ferrite/Slice_66.ang",
+      "sha256": "e31656248d98be3e069f3b3e31169f15b97134443e10aecadb50298554f126d6",
+      "zip_crc32": "1934424c"
+    },
+    {
+      "name": "3D_Ferrite/Slice_67.ang",
+      "sha256": "83189815b5da9bbb4c6489062d628690221e8ae1f6182199381df5c432a571d7",
+      "zip_crc32": "a52de5a9"
+    }
+  ],
+  "archive_sha256": "1689b0552cfae7d6948b080afa04e58e51713ed16abf3340b4fdba71f2588ea0",
+  "processed_sha256": "c988e5dabe28a26a30f06fde7ec409532c9bbe298b8b79fedf7026ed32148a1b"
+}

@@ -1,0 +1,148 @@
+======================================================================================================================
+NESTED LOSO (dev, gated rule): calibration on the two other specimens; held-out specimen = unlabelled scores + measured stats
+
+--- held-out PureIron:  c=0.760 dB=0.94 ref_density=0.1415
+windows=3  specimens=1
+  validity: number of windows violating the target (lower is better)
+    arm                                    PureIron          ALL
+    pair B  pooled expF  a=.10           3/3    0.272   3/3    0.272
+    pair I  pooled expF  a=.10           0/3    0.026   0/3    0.026
+    pair B  SA-CRC       a=.10           0/3    0.082   0/3    0.082
+    pair I  SA-CRC       a=.10           0/3    0.019   0/3    0.019
+    pair B  pooled expF  a=.05           3/3    0.205   3/3    0.205
+    pair I  pooled expF  a=.05           0/3    0.024   0/3    0.024
+    pair B  SA-CRC       a=.05           0/3    0.043   0/3    0.043
+    pair I  SA-CRC       a=.05           0/3    0.010   0/3    0.010
+    voxel   pooled expF  cov>=.90        0/3    0.920   0/3    0.920
+    voxel   SA sqrt     cov>=.90         0/3    0.943   0/3    0.943
+    voxel   SA linear   cov>=.90         0/3    0.943   0/3    0.943
+    voxel   SA sqrt     cov>=.95         0/3    0.972   0/3    0.972
+    interval expF raw   cov>=.90         3/3    0.161   3/3    0.161
+    interval self-cal  cov>=.90          0/3    0.927   0/3    0.927
+  efficiency / value:  mean over windows of the specimen
+    pair cert I  expF a=.10                   0.979
+    pair cert I  SA   a=.10                   0.926
+    pair cert B  SA   a=.10                   0.165
+    spurious flagged expF a=.10               0.638
+    spurious flagged SA   a=.10               0.883
+    spurious flagged expF a=.05               0.737
+    spurious flagged SA   a=.05               0.940
+    voxel singleton expF                      0.980
+    voxel singleton SA a=.10                  0.931
+    voxel singleton SA a=.05                  0.845
+    interval width expF                      10.115
+    interval width self-cal                   1.707
+    density ratio (test / calibration):          1.00
+    per window: 0_64_0: B 0.078/0.041 I 0.014/0.007 cov 0.943/0.972 int 0.946 | 0_64_64: B 0.076/0.037 I 0.019/0.010 cov 0.947/0.974 int 0.942 | 0_128_64: B 0.082/0.043 I 0.011/0.005 cov 0.976/0.991 int 0.927
+
+--- held-out E309L:  c=0.750 dB=0.53 ref_density=0.1333
+windows=2  specimens=1
+  validity: number of windows violating the target (lower is better)
+    arm                                       E309L          ALL
+    pair B  pooled expF  a=.10           2/2    0.203   2/2    0.203
+    pair I  pooled expF  a=.10           0/2    0.021   0/2    0.021
+    pair B  SA-CRC       a=.10           0/2    0.097   0/2    0.097
+    pair I  SA-CRC       a=.10           0/2    0.015   0/2    0.015
+    pair B  pooled expF  a=.05           2/2    0.130   2/2    0.130
+    pair I  pooled expF  a=.05           0/2    0.020   0/2    0.020
+    pair B  SA-CRC       a=.05           0/2    0.048   0/2    0.048
+    pair I  SA-CRC       a=.05           0/2    0.009   0/2    0.009
+    voxel   pooled expF  cov>=.90        0/2    0.961   0/2    0.961
+    voxel   SA sqrt     cov>=.90         0/2    0.973   0/2    0.973
+    voxel   SA linear   cov>=.90         0/2    0.973   0/2    0.973
+    voxel   SA sqrt     cov>=.95         0/2    0.986   0/2    0.986
+    interval expF raw   cov>=.90         2/2    0.213   2/2    0.213
+    interval self-cal  cov>=.90          0/2    0.902   0/2    0.902
+  efficiency / value:  mean over windows of the specimen
+    pair cert I  expF a=.10                   0.980
+    pair cert I  SA   a=.10                   0.924
+    pair cert B  SA   a=.10                   0.165
+    spurious flagged expF a=.10               0.722
+    spurious flagged SA   a=.10               0.846
+    spurious flagged expF a=.05               0.820
+    spurious flagged SA   a=.05               0.922
+    voxel singleton expF                      0.980
+    voxel singleton SA a=.10                  0.949
+    voxel singleton SA a=.05                  0.890
+    interval width expF                       4.455
+    interval width self-cal                   0.894
+    density ratio (test / calibration):          1.00
+    per window: 0_0_0: B 0.089/0.042 I 0.012/0.005 cov 0.973/0.986 int 0.905 | 0_0_64: B 0.097/0.048 I 0.015/0.009 cov 0.977/0.989 int 0.902
+
+--- held-out NIST_IN718:  c=0.814 dB=0.94 ref_density=0.0295
+windows=8  specimens=1
+  validity: number of windows violating the target (lower is better)
+    arm                                  NIST_IN718          ALL
+    pair B  pooled expF  a=.10           0/8    0.077   0/8    0.077
+    pair I  pooled expF  a=.10           0/8    0.083   0/8    0.083
+    pair B  SA-CRC       a=.10           0/8    0.070   0/8    0.070
+    pair I  SA-CRC       a=.10           0/8    0.081   0/8    0.081
+    pair B  pooled expF  a=.05           0/8    0.037   0/8    0.037
+    pair I  pooled expF  a=.05           8/8    0.071   8/8    0.071
+    pair B  SA-CRC       a=.05           0/8    0.036   0/8    0.036
+    pair I  SA-CRC       a=.05           0/8    0.032   0/8    0.032
+    voxel   pooled expF  cov>=.90        3/8    0.886   3/8    0.886
+    voxel   SA sqrt     cov>=.90         0/8    0.961   0/8    0.961
+    voxel   SA linear   cov>=.90         0/8    0.979   0/8    0.979
+    voxel   SA sqrt     cov>=.95         0/8    0.977   0/8    0.977
+    interval expF raw   cov>=.90         8/8    0.543   8/8    0.543
+    interval self-cal  cov>=.90          0/8    0.916   0/8    0.916
+  efficiency / value:  mean over windows of the specimen
+    pair cert I  expF a=.10                   0.833
+    pair cert I  SA   a=.10                   0.823
+    pair cert B  SA   a=.10                   0.142
+    spurious flagged expF a=.10               0.887
+    spurious flagged SA   a=.10               0.896
+    spurious flagged expF a=.05               0.948
+    spurious flagged SA   a=.05               0.948
+    voxel singleton expF                      0.857
+    voxel singleton SA a=.10                  0.595
+    voxel singleton SA a=.05                  0.466
+    interval width expF                      25.860
+    interval width self-cal                  25.950
+    density ratio (test / calibration):          5.79
+    per window: 0_0_0: B 0.063/0.031 I 0.070/0.023 cov 0.961/0.977 int 0.921 | 0_0_64: B 0.065/0.032 I 0.077/0.031 cov 0.970/0.985 int 0.924 | 0_64_0: B 0.057/0.030 I 0.069/0.022 cov 0.980/0.992 int 0.926 | 0_64_64: B 0.064/0.033 I 0.079/0.032 cov 0.971/0.985 int 0.920 | 64_0_0: B 0.068/0.035 I 0.073/0.028 cov 0.970/0.982 int 0.921 | 64_0_64: B 0.069/0.035 I 0.078/0.028 cov 0.969/0.986 int 0.916 | 64_64_0: B 0.068/0.036 I 0.081/0.031 cov 0.963/0.982 int 0.919 | 64_64_64: B 0.070/0.036 I 0.070/0.030 cov 0.973/0.985 int 0.920
+
+======================================================================================================================
+POOLED OVER THE 13 HELD-OUT WINDOWS
+windows=13  specimens=3
+  validity: number of windows violating the target (lower is better)
+    arm                                       E309L   NIST_IN718     PureIron          ALL
+    pair B  pooled expF  a=.10           2/2    0.203   0/8    0.077   3/3    0.272   5/13   0.272
+    pair I  pooled expF  a=.10           0/2    0.021   0/8    0.083   0/3    0.026   0/13   0.083
+    pair B  SA-CRC       a=.10           0/2    0.097   0/8    0.070   0/3    0.082   0/13   0.097
+    pair I  SA-CRC       a=.10           0/2    0.015   0/8    0.081   0/3    0.019   0/13   0.081
+    pair B  pooled expF  a=.05           2/2    0.130   0/8    0.037   3/3    0.205   5/13   0.205
+    pair I  pooled expF  a=.05           0/2    0.020   8/8    0.071   0/3    0.024   8/13   0.071
+    pair B  SA-CRC       a=.05           0/2    0.048   0/8    0.036   0/3    0.043   0/13   0.048
+    pair I  SA-CRC       a=.05           0/2    0.009   0/8    0.032   0/3    0.010   0/13   0.032
+    voxel   pooled expF  cov>=.90        0/2    0.961   3/8    0.886   0/3    0.920   3/13   0.886
+    voxel   SA sqrt     cov>=.90         0/2    0.973   0/8    0.961   0/3    0.943   0/13   0.943
+    voxel   SA linear   cov>=.90         0/2    0.973   0/8    0.979   0/3    0.943   0/13   0.943
+    voxel   SA sqrt     cov>=.95         0/2    0.986   0/8    0.977   0/3    0.972   0/13   0.972
+    interval expF raw   cov>=.90         2/2    0.213   8/8    0.543   3/3    0.161  13/13   0.161
+    interval self-cal  cov>=.90          0/2    0.902   0/8    0.916   0/3    0.927   0/13   0.902
+  efficiency / value:  mean over windows of the specimen
+    pair cert I  expF a=.10                   0.980        0.833        0.979
+    pair cert I  SA   a=.10                   0.924        0.823        0.926
+    pair cert B  SA   a=.10                   0.165        0.142        0.165
+    spurious flagged expF a=.10               0.722        0.887        0.638
+    spurious flagged SA   a=.10               0.846        0.896        0.883
+    spurious flagged expF a=.05               0.820        0.948        0.737
+    spurious flagged SA   a=.05               0.922        0.948        0.940
+    voxel singleton expF                      0.980        0.857        0.980
+    voxel singleton SA a=.10                  0.949        0.595        0.931
+    voxel singleton SA a=.05                  0.890        0.466        0.845
+    interval width expF                       4.455       25.860       10.115
+    interval width self-cal                   0.894       25.950        1.707
+    density ratio (test / calibration):          1.00         5.79         1.00
+
+[FROZEN] _audit\expG_sa_freeze.json  c=0.7575 dB=0.942 ref_density=0.11650 sha256=011a86707b8fa558
+envelope G at selected error-score cut points (tau: G_B / G_I / G_vox):
+    0.05: 1.000 / 0.054 / 0.0516
+    0.10: 1.000 / 0.067 / 0.0660
+    0.20: 0.499 / 0.089 / 0.0943
+    0.30: 0.592 / 0.111 / 0.1281
+    0.40: 0.746 / 0.137 / 0.1664
+    0.50: 0.856 / 0.165 / 0.2018
+    0.60: 0.883 / 0.197 / 0.2354

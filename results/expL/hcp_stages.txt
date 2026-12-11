@@ -1,0 +1,26 @@
+[hcp] Ti64Cal_x237 done
+[hcp] Ti64Cal_x37 done
+[hcp] Ti64Cal_y285 done
+[hcp] Ti64Cal_y285x37 done
+[hcp] Ti64Cal_y40 done
+[blind] Ti64BisQue_w0_0_0 done
+
+voxel error on HCP windows (%, over valid hidden voxels): strict / tolerance-aware; 'novel' = true label in no candidate
+  hcp/Ti64Cal_x237
+    hex    cand0 12.57 / 1.84 | novel 1.94%
+    cubic  cand0 14.27 / 1.47 | novel 2.22%
+  hcp/Ti64Cal_x37
+    hex    cand0 17.43 / 6.30 | novel 6.29%
+    cubic  cand0 15.84 / 2.51 | novel 2.41%
+  hcp/Ti64Cal_y285
+    hex    cand0 22.48 / 10.27 | novel 10.12%
+    cubic  cand0 17.56 / 3.42 | novel 2.93%
+  hcp/Ti64Cal_y285x37
+    hex    cand0 12.73 / 2.03 | novel 1.76%
+    cubic  cand0 14.05 / 1.68 | novel 2.36%
+  hcp/Ti64Cal_y40
+    hex    cand0 21.74 / 10.55 | novel 10.82%
+    cubic  cand0 17.51 / 4.55 | novel 2.62%
+  blind/Ti64BisQue_w0_0_0
+    hex    cand0 24.02 / 12.52 | gated 23.98 / 12.55 (swapped 0.3%) | argmax 24.06 / 12.75 (swapped 3.6%) | novel 10.81%
+    cubic  cand0 18.18 / 4.65 | novel 3.20%

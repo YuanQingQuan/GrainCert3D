@@ -1,0 +1,5 @@
+x37 {'origin_zyx': [28, 156, 37], 'indexed_fraction': 1.0, 'positive_ids': 168, 'indexed_phase_counts': {'1': 255853, '2': 6291}}
+y40 {'origin_zyx': [28, 40, 127], 'indexed_fraction': 1.0, 'positive_ids': 158, 'indexed_phase_counts': {'1': 255020, '2': 7124}}
+y285 {'origin_zyx': [28, 285, 127], 'indexed_fraction': 1.0, 'positive_ids': 163, 'indexed_phase_counts': {'1': 251809, '2': 10335}}
+x237 {'origin_zyx': [28, 156, 237], 'indexed_fraction': 1.0, 'positive_ids': 143, 'indexed_phase_counts': {'1': 255107, '2': 7037}}
+y285x37 {'origin_zyx': [28, 285, 37], 'indexed_fraction': 1.0, 'positive_ids': 165, 'indexed_phase_counts': {'1': 253332, '2': 8812}}

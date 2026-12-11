@@ -1,0 +1,48 @@
+A. reconstruction free (dev windows, reference labels): voxel error of the two simplest interpolations
+   rule      specimen   n          error   | of the errors: rule's grain within 1 in-plane voxel | residual (no such grain within 1 voxel)
+   column     PureIron      401864    0.44%  |  99.1%  | 0.00% of voxels
+   nearest    PureIron      491036    7.18%  |  60.7%  | 2.82% of voxels
+   column     E309L         286981    0.22%  |  99.4%  | 0.00% of voxels
+   nearest    E309L         351020    6.08%  |  77.6%  | 1.36% of voxels
+   column     NIST_IN718    881006    3.86%  |  95.1%  | 0.19% of voxels
+   nearest    NIST_IN718   1540096   20.22%  |  92.3%  | 1.57% of voxels
+
+B. with the reconstruction (results/expJ/dev): strict vs tolerance-aware voxel error, by shell / interior
+   window                           n shell% | strict all / shell / interior | tolerant all / shell / interior | share of strict errors removed by tolerance
+   PureIron_w0_64_0            156228    9.4 |  9.17 / 32.37 /  6.76 |  6.08 /  4.25 /  6.26 |  33.7% (error mass in the shell: 33.2%)
+   PureIron_w0_64_64           188988   10.5 |  9.07 / 32.73 /  6.30 |  5.69 /  4.28 /  5.85 |  37.3% (error mass in the shell: 37.8%)
+   PureIron_w0_128_64          158246    8.9 |  4.40 / 28.82 /  2.02 |  1.73 /  1.82 /  1.72 |  60.6% (error mass in the shell: 58.2%)
+   E309L_w0_0_0                172058    7.1 |  4.82 / 34.06 /  2.59 |  1.98 /  2.48 /  1.94 |  59.0% (error mass in the shell: 50.1%)
+   E309L_w0_0_64               181988    6.7 |  4.10 / 34.16 /  1.93 |  1.46 /  1.15 /  1.48 |  64.3% (error mass in the shell: 56.2%)
+   NIST_IN718_w0_0_0           192512   42.7 | 18.26 / 35.29 /  5.56 |  4.86 /  5.54 /  4.35 |  73.4% (error mass in the shell: 82.6%)
+   NIST_IN718_w0_0_64          192512   41.2 | 15.94 / 33.06 /  3.96 |  3.28 /  4.05 /  2.74 |  79.4% (error mass in the shell: 85.4%)
+   NIST_IN718_w0_64_0          192512   44.8 | 14.29 / 28.85 /  2.47 |  1.84 /  2.24 /  1.52 |  87.1% (error mass in the shell: 90.5%)
+   NIST_IN718_w0_64_64         192512   41.1 | 14.74 / 31.71 /  2.88 |  2.00 /  2.66 /  1.54 |  86.4% (error mass in the shell: 88.5%)
+   NIST_IN718_w64_0_0          192512   38.7 | 16.30 / 34.69 /  4.69 |  3.72 /  4.18 /  3.42 |  77.2% (error mass in the shell: 82.3%)
+   NIST_IN718_w64_0_64         192512   42.4 | 18.01 / 35.71 /  4.98 |  3.78 /  4.32 /  3.38 |  79.0% (error mass in the shell: 84.1%)
+   NIST_IN718_w64_64_0         192512   45.1 | 19.84 / 37.32 /  5.46 |  4.49 /  5.47 /  3.68 |  77.4% (error mass in the shell: 84.9%)
+   NIST_IN718_w64_64_64        192512   34.6 | 14.10 / 34.53 /  3.28 |  2.55 /  3.64 /  1.98 |  81.9% (error mass in the shell: 84.8%)
+
+   decomposition of the strict voxel error (all 13 dev windows pooled; % of all hidden voxels): shell = a true in-plane neighbour has another grain
+                           removed by in-plane tolerance  removed only by the 3D tolerance  residual
+   shell voxels                     8.82% (68.8% of errors)           0.90% ( 7.0% of errors)           0.26% ( 2.0% of errors)
+   interior voxels                  0.66% ( 5.1% of errors)           1.45% (11.3% of errors)           0.73% ( 5.7% of errors)
+
+C. the column rule as a prior on the network's own candidates (dev, out-of-fold probabilities)
+   specimen   rule applies to | strict voxel error (class): network -> hybrid, on the rule voxels / all voxels | label error on the rule voxels: network / column rule / hybrid | overrides: network wrong -> hybrid wrong
+   PureIron            79.9% |  2.43% ->  0.45% /  7.63% ->  6.04% | 2.41% / 0.45% / 0.45% | 2.0% of the rule voxels: 99.3% -> 1.4%
+   E309L               81.1% |  0.73% ->  0.18% /  4.45% ->  4.00% | 0.58% / 0.18% / 0.18% | 0.6% of the rule voxels: 98.5% -> 1.5%
+   NIST_IN718          57.0% |  4.36% ->  3.86% / 16.43% -> 16.15% | 4.19% / 3.86% / 3.86% | 0.7% of the rule voxels: 87.6% -> 16.6%
+
+D. direction of the +-1 voxel discrepancy between the frozen reconstruction and the reference (dev)
+   in-plane: share of the matched neighbour directions over strictly wrong voxels with the predicted grain in an in-plane neighbour
+   specimen    (-1,-1)  (-1,+0)  (-1,+1)  (+0,-1)  (+0,+1)  (+1,-1)  (+1,+0)  (+1,+1) | -y vs +y | -x vs +x
+   PureIron      10.7%    11.7%    14.7%     7.8%    14.0%    11.0%    13.2%    16.9% | 37.1 vs 41.1 | 29.5 vs 45.6
+              per hidden slice, among the in-plane matches with that axis component: slice 1: -y/+y 51/49, -x/+x 40/60 (n=23849); slice 2: -y/+y 47/53, -x/+x 39/61 (n=21793); slice 3: -y/+y 45/55, -x/+x 39/61 (n=21873)
+              along z (wrong voxels removed only by the 3D tolerance), by position inside the gap: slice 1: below 98% / above 1% / both 1% (n=4026); slice 2: below 71% / above 24% / both 5% (n=1436); slice 3: below 1% / above 98% / both 1% (n=5185)
+   E309L         12.9%    12.6%    13.9%     8.2%     8.8%    14.5%    13.9%    15.2% | 39.4 vs 43.6 | 35.7 vs 37.8
+              per hidden slice, among the in-plane matches with that axis component: slice 1: -y/+y 52/48, -x/+x 57/43 (n=13853); slice 2: -y/+y 41/59, -x/+x 49/51 (n=15306); slice 3: -y/+y 50/50, -x/+x 38/62 (n=12072)
+              along z (wrong voxels removed only by the 3D tolerance), by position inside the gap: slice 1: below 87% / above 11% / both 2% (n=1095); slice 2: below 35% / above 64% / both 1% (n=1951); slice 3: below 3% / above 97% / both 1% (n=1775)
+   NIST_IN718    13.5%    10.9%    13.3%    12.1%    12.1%    13.5%    11.2%    13.5% | 37.6 vs 38.2 | 39.1 vs 38.8
+              per hidden slice, among the in-plane matches with that axis component: slice 1: -y/+y 46/54, -x/+x 49/51 (n=300455); slice 2: -y/+y 50/50, -x/+x 50/50 (n=354916); slice 3: -y/+y 53/47, -x/+x 52/48 (n=286816)
+              along z (wrong voxels removed only by the 3D tolerance), by position inside the gap: slice 1: below 84% / above 6% / both 10% (n=11912); slice 2: below 43% / above 45% / both 13% (n=16000); slice 3: below 3% / above 89% / both 8% (n=12892)

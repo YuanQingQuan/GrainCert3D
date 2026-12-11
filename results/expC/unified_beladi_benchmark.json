@@ -1,0 +1,51 @@
+{
+  "benchmark": "Beladi ferrite, 12 disjoint 64^3 windows, 4x protocol, common hidden support, 5-degree segmentation",
+  "point_reconstruction": {
+    "bounded_flow": {
+      "mean_angle_deg": 6.003304580847423,
+      "p_strict_f1": 0.3184702380008832,
+      "c2_rmse": 0.007591842723724966,
+      "contact_f1": 0.37810953579630735,
+      "n_windows": 12
+    },
+    "nearest": {
+      "mean_angle_deg": 7.46734340985616,
+      "p_strict_f1": 0.2575744488174625,
+      "c2_rmse": 0.005847481230354306,
+      "contact_f1": 0.29116530532341106,
+      "n_windows": 12
+    },
+    "qrbsa_1": {
+      "mean_angle_deg": 30.760682900746662,
+      "p_strict_f1": 0.07741798672962365,
+      "c2_rmse": 0.09989611901138752,
+      "contact_f1": 0.0,
+      "n_windows": 12
+    },
+    "qrbsa_2": {
+      "mean_angle_deg": 30.798544883728027,
+      "p_strict_f1": 0.0763165643993061,
+      "c2_rmse": 0.10910001088000061,
+      "contact_f1": 0.0,
+      "n_windows": 12
+    },
+    "_training": {
+      "seconds": 83.3763864,
+      "peak_bytes": 274582528,
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "steps": 384
+    }
+  },
+  "shellcert_certificate": {
+    "coverage": 0.9152096146387412,
+    "singleton_frac": 0.9075031686336437,
+    "auroc": 0.8700005584711812,
+    "base_correct1": 0.8684319853782654,
+    "certified_precision": 0.9065673947024107,
+    "note": "certificate metrics; ShellCert does not alter the point reconstruction in v1"
+  },
+  "polymicros_representation_audit": {
+    "note": "ROGSH 3-channel code invariant under z90 sample rotation; exact-code lookup audit",
+    "scope": "arXiv:2506.11055v1 + public code commit 9fb97e16"
+  }
+}

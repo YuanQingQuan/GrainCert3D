@@ -1,0 +1,44 @@
+{
+ "PureIron": {
+  "n": 503462,
+  "rule": 402026,
+  "net_wrong": 38426,
+  "hyb_wrong": 30430,
+  "net_wrong_rule": 9788,
+  "hyb_wrong_rule": 1792,
+  "net_lab_rule": 9707,
+  "hyb_lab_rule": 1792,
+  "rule_lab_rule": 1792,
+  "override": 8170,
+  "net_wrong_override": 8109,
+  "hyb_wrong_override": 113
+ },
+ "E309L": {
+  "n": 354046,
+  "rule": 287075,
+  "net_wrong": 15759,
+  "hyb_wrong": 14178,
+  "net_wrong_rule": 2084,
+  "hyb_wrong_rule": 503,
+  "net_lab_rule": 1668,
+  "hyb_lab_rule": 503,
+  "rule_lab_rule": 503,
+  "override": 1631,
+  "net_wrong_override": 1606,
+  "hyb_wrong_override": 25
+ },
+ "NIST_IN718": {
+  "n": 1540096,
+  "rule": 877973,
+  "net_wrong": 253106,
+  "hyb_wrong": 248718,
+  "net_wrong_rule": 38293,
+  "hyb_wrong_rule": 33905,
+  "net_lab_rule": 36791,
+  "hyb_lab_rule": 33905,
+  "rule_lab_rule": 33905,
+  "override": 6177,
+  "net_wrong_override": 5412,
+  "hyb_wrong_override": 1024
+ }
+}

@@ -1,0 +1,91 @@
+{
+  "doi": "10.17632/5vg72jgbcs.2",
+  "archive": "https://data.mendeley.com/public-api/zip/5vg72jgbcs/download/2",
+  "compressed_range": [
+    544330889,
+    569628314
+  ],
+  "compressed_sha256": "ca96ca88abf2868196a30e627422c14d7dcdfeebdae16022c82a887e5a971bf3",
+  "raw_crc32": 1124920974,
+  "native_shape_zyx": [
+    597,
+    225,
+    225
+  ],
+  "spacing_xyz_um": [
+    3.5,
+    3.5,
+    3.5
+  ],
+  "specimen_relationship": "paired with published PureIron 3D-EBSD",
+  "predetermined_64_centers": [
+    [
+      117,
+      80,
+      80
+    ],
+    [
+      266,
+      80,
+      80
+    ],
+    [
+      415,
+      80,
+      80
+    ]
+  ],
+  "windows": [
+    {
+      "origin_zyx": [
+        117,
+        80,
+        80
+      ],
+      "side": 64,
+      "indexed_fraction": 0.9994239807128906,
+      "raw_reference_grain_count": 28,
+      "orientation_sign_multiplier_wxyz": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "euler_check_absolute_dot_min": 0.9999999999998855
+    },
+    {
+      "origin_zyx": [
+        266,
+        80,
+        80
+      ],
+      "side": 64,
+      "indexed_fraction": 0.9997787475585938,
+      "raw_reference_grain_count": 22,
+      "orientation_sign_multiplier_wxyz": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "euler_check_absolute_dot_min": 0.9999999999997904
+    },
+    {
+      "origin_zyx": [
+        415,
+        80,
+        80
+      ],
+      "side": 64,
+      "indexed_fraction": 0.9996566772460938,
+      "raw_reference_grain_count": 25,
+      "orientation_sign_multiplier_wxyz": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "euler_check_absolute_dot_min": 0.9999999999998402
+    }
+  ]
+}

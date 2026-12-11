@@ -1,0 +1,984 @@
+{
+  "source_doi": "10.5281/zenodo.3785085",
+  "source_manifest_sha256": "15ae88d91c1a2f426013907921332da33a4a20db1c198f2e8f561bcac60cb64a",
+  "sample": "Zircaloy-4 with 7 wt.% Nb, BCC beta phase only (mixed-phase specimen)",
+  "voxel_step_um_zyx": [
+    0.1,
+    0.15,
+    0.15
+  ],
+  "phase_id": 2,
+  "layer_numbers": [
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252
+  ],
+  "observed_registration_layers": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    48,
+    52,
+    56,
+    60,
+    63
+  ],
+  "visible_layer_for_strip": 221,
+  "strip_source_y": 136,
+  "fixed_x_origins": [
+    8,
+    72,
+    136,
+    200,
+    264
+  ],
+  "center_layer_bcc_fractions": {
+    "8": [
+      0.7412109375,
+      0.33447265625,
+      0.800537109375,
+      0.61962890625,
+      0.26708984375
+    ],
+    "72": [
+      0.55419921875,
+      0.65478515625,
+      0.59521484375,
+      0.588134765625,
+      0.783935546875
+    ],
+    "136": [
+      0.9091796875,
+      0.87060546875,
+      0.518310546875,
+      0.84765625,
+      0.808837890625
+    ],
+    "200": [
+      0.860595703125,
+      0.9150390625,
+      0.79248046875,
+      0.964111328125,
+      0.5859375
+    ],
+    "264": [
+      0.60400390625,
+      0.8193359375,
+      0.928955078125,
+      0.753173828125,
+      0.7587890625
+    ]
+  },
+  "minimum_beta_fraction": 0.8,
+  "registration_shifts_yx": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      3,
+      -1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      -1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      -1,
+      -1
+    ],
+    [
+      -1,
+      -2
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      -1,
+      -2
+    ],
+    [
+      0,
+      -2
+    ],
+    [
+      -1,
+      -2
+    ],
+    [
+      -1,
+      -2
+    ],
+    [
+      1,
+      -2
+    ],
+    [
+      0,
+      -2
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      0,
+      -2
+    ],
+    [
+      1,
+      -2
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      0,
+      -2
+    ],
+    [
+      -1,
+      -1
+    ],
+    [
+      -1,
+      -1
+    ],
+    [
+      -2,
+      0
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      -2,
+      -1
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      -2,
+      -1
+    ],
+    [
+      -1,
+      -1
+    ],
+    [
+      -1,
+      -1
+    ],
+    [
+      -3,
+      -1
+    ],
+    [
+      -1,
+      -2
+    ],
+    [
+      -2,
+      -1
+    ]
+  ],
+  "registration_score_improvements": [
+    0.0,
+    0.0,
+    0.0,
+    9.019976455894481e-05,
+    4.599807704412911e-05,
+    3.452031327432501e-05,
+    0.00013144682127743225,
+    0.0,
+    0.00011121798345827471,
+    0.00013689350226330768,
+    0.0001143401626949956,
+    7.164593924554414e-05,
+    5.253235183698239e-05,
+    0.0,
+    0.0,
+    0.00016576887614697762,
+    0.0,
+    1.7845601713942835e-05,
+    3.805160648737019e-05,
+    0.00010636800018653126,
+    3.633291738661549e-05,
+    4.197492763986354e-05,
+    0.0,
+    9.916099505020808e-05,
+    2.5918968243708942e-05,
+    0.00011866320983662006,
+    0.0,
+    0.0002939810361855177,
+    3.4935581006511826e-05,
+    0.00018662544090758057,
+    0.0001332823047876094,
+    0.0,
+    8.816169844554338e-05,
+    0.0,
+    0.0,
+    0.00013370590383212071,
+    7.307933626998515e-05,
+    7.073400503494276e-05,
+    6.571116581559171e-05,
+    7.35819392181248e-05,
+    6.553044456988552e-05,
+    5.0017540516368066e-06,
+    2.8383582402020588e-05,
+    3.7066513018049144e-05,
+    0.0,
+    9.816045043436247e-05,
+    0.0,
+    9.092639404959402e-05,
+    6.661969886387863e-05,
+    9.579937146070392e-05,
+    9.754046244537552e-06,
+    9.622772945869305e-05,
+    8.953947377936559e-05,
+    0.0,
+    0.00010449933577521848,
+    0.00017805494038346248,
+    8.067850830184489e-05,
+    2.6208025386581513e-05,
+    0.0,
+    0.0,
+    0.0001377730511316847,
+    0.00013257274220743794,
+    4.492979192363775e-05,
+    9.17251581900036e-05
+  ],
+  "archive_members": [
+    {
+      "name": "ctf/Slice 189/ebsd maps 189.ctf",
+      "method": 8,
+      "csize": 2205229,
+      "usize": 6851799,
+      "offset": 429888843,
+      "crc": 533506065
+    },
+    {
+      "name": "ctf/Slice 190/ebsd maps 190.ctf",
+      "method": 8,
+      "csize": 2204161,
+      "usize": 6850797,
+      "offset": 432185055,
+      "crc": 759382268
+    },
+    {
+      "name": "ctf/Slice 191/ebsd maps 191.ctf",
+      "method": 8,
+      "csize": 2204902,
+      "usize": 6850717,
+      "offset": 434479825,
+      "crc": 4191155358
+    },
+    {
+      "name": "ctf/Slice 192/ebsd maps 192.ctf",
+      "method": 8,
+      "csize": 2198029,
+      "usize": 6847675,
+      "offset": 436775578,
+      "crc": 1057119686
+    },
+    {
+      "name": "ctf/Slice 193/ebsd maps 193.ctf",
+      "method": 8,
+      "csize": 2199025,
+      "usize": 6847040,
+      "offset": 439064742,
+      "crc": 3055485052
+    },
+    {
+      "name": "ctf/Slice 194/ebsd maps 194.ctf",
+      "method": 8,
+      "csize": 2201934,
+      "usize": 6846789,
+      "offset": 441354073,
+      "crc": 3840153521
+    },
+    {
+      "name": "ctf/Slice 195/ebsd maps 195.ctf",
+      "method": 8,
+      "csize": 2204788,
+      "usize": 6847252,
+      "offset": 443646800,
+      "crc": 2027172655
+    },
+    {
+      "name": "ctf/Slice 196/ebsd maps 196.ctf",
+      "method": 8,
+      "csize": 2211059,
+      "usize": 6846639,
+      "offset": 445941973,
+      "crc": 802723709
+    },
+    {
+      "name": "ctf/Slice 197/ebsd maps 197.ctf",
+      "method": 8,
+      "csize": 2211864,
+      "usize": 6842122,
+      "offset": 448243620,
+      "crc": 2884158362
+    },
+    {
+      "name": "ctf/Slice 198/ebsd maps 198.ctf",
+      "method": 8,
+      "csize": 2208615,
+      "usize": 6840140,
+      "offset": 450545735,
+      "crc": 2310312758
+    },
+    {
+      "name": "ctf/Slice 199/ebsd maps 199.ctf",
+      "method": 8,
+      "csize": 2209816,
+      "usize": 6835305,
+      "offset": 452844893,
+      "crc": 607589778
+    },
+    {
+      "name": "ctf/Slice 200/ebsd maps 200.ctf",
+      "method": 8,
+      "csize": 2210176,
+      "usize": 6833917,
+      "offset": 455145280,
+      "crc": 2798101971
+    },
+    {
+      "name": "ctf/Slice 201/ebsd maps 201.ctf",
+      "method": 8,
+      "csize": 2206845,
+      "usize": 6831063,
+      "offset": 457446213,
+      "crc": 2741994964
+    },
+    {
+      "name": "ctf/Slice 202/ebsd maps 202.ctf",
+      "method": 8,
+      "csize": 2205270,
+      "usize": 6830580,
+      "offset": 459743415,
+      "crc": 2420483337
+    },
+    {
+      "name": "ctf/Slice 203/ebsd maps 203.ctf",
+      "method": 8,
+      "csize": 2205705,
+      "usize": 6831522,
+      "offset": 462039282,
+      "crc": 3158818976
+    },
+    {
+      "name": "ctf/Slice 204/ebsd maps 204.ctf",
+      "method": 8,
+      "csize": 2206177,
+      "usize": 6833525,
+      "offset": 464335640,
+      "crc": 1947432300
+    },
+    {
+      "name": "ctf/Slice 205/ebsd maps 205.ctf",
+      "method": 8,
+      "csize": 2207090,
+      "usize": 6834537,
+      "offset": 466632438,
+      "crc": 3894519193
+    },
+    {
+      "name": "ctf/Slice 206/ebsd maps 206.ctf",
+      "method": 8,
+      "csize": 2204676,
+      "usize": 6834455,
+      "offset": 468930251,
+      "crc": 1168732119
+    },
+    {
+      "name": "ctf/Slice 207/ebsd maps 207.ctf",
+      "method": 8,
+      "csize": 2202250,
+      "usize": 6835673,
+      "offset": 471225262,
+      "crc": 3518713334
+    },
+    {
+      "name": "ctf/Slice 208/ebsd maps 208.ctf",
+      "method": 8,
+      "csize": 2203043,
+      "usize": 6837007,
+      "offset": 473517878,
+      "crc": 1469327541
+    },
+    {
+      "name": "ctf/Slice 209/ebsd maps 209.ctf",
+      "method": 8,
+      "csize": 2199610,
+      "usize": 6834464,
+      "offset": 475811413,
+      "crc": 1645048680
+    },
+    {
+      "name": "ctf/Slice 210/ebsd maps 210.ctf",
+      "method": 8,
+      "csize": 2190650,
+      "usize": 6831190,
+      "offset": 478101466,
+      "crc": 863197304
+    },
+    {
+      "name": "ctf/Slice 211/ebsd maps 211.ctf",
+      "method": 8,
+      "csize": 2187320,
+      "usize": 6826284,
+      "offset": 480382362,
+      "crc": 2010669441
+    },
+    {
+      "name": "ctf/Slice 212/ebsd maps 212.ctf",
+      "method": 8,
+      "csize": 2187707,
+      "usize": 6821226,
+      "offset": 482660066,
+      "crc": 231437661
+    },
+    {
+      "name": "ctf/Slice 213/ebsd maps 213.ctf",
+      "method": 8,
+      "csize": 2188233,
+      "usize": 6819662,
+      "offset": 484938117,
+      "crc": 3401950264
+    },
+    {
+      "name": "ctf/Slice 214/ebsd maps 214.ctf",
+      "method": 8,
+      "csize": 2187864,
+      "usize": 6820739,
+      "offset": 487216625,
+      "crc": 4139340735
+    },
+    {
+      "name": "ctf/Slice 215/ebsd maps 215.ctf",
+      "method": 8,
+      "csize": 2184402,
+      "usize": 6818089,
+      "offset": 489494871,
+      "crc": 1937895264
+    },
+    {
+      "name": "ctf/Slice 216/ebsd maps 216.ctf",
+      "method": 8,
+      "csize": 2176327,
+      "usize": 6811172,
+      "offset": 491769682,
+      "crc": 1459526397
+    },
+    {
+      "name": "ctf/Slice 217/ebsd maps 217.ctf",
+      "method": 8,
+      "csize": 2169940,
+      "usize": 6805062,
+      "offset": 494036432,
+      "crc": 3251184747
+    },
+    {
+      "name": "ctf/Slice 218/ebsd maps 218.ctf",
+      "method": 8,
+      "csize": 2161915,
+      "usize": 6799395,
+      "offset": 496296585,
+      "crc": 790644366
+    },
+    {
+      "name": "ctf/Slice 219/ebsd maps 219.ctf",
+      "method": 8,
+      "csize": 2156715,
+      "usize": 6799304,
+      "offset": 498548743,
+      "crc": 2307396032
+    },
+    {
+      "name": "ctf/Slice 220/ebsd maps 220.ctf",
+      "method": 8,
+      "csize": 2157750,
+      "usize": 6802054,
+      "offset": 500795951,
+      "crc": 3846105901
+    },
+    {
+      "name": "ctf/Slice 221/ebsd maps 221.ctf",
+      "method": 8,
+      "csize": 2161177,
+      "usize": 6805192,
+      "offset": 503044017,
+      "crc": 643727718
+    },
+    {
+      "name": "ctf/Slice 222/ebsd maps 222.ctf",
+      "method": 8,
+      "csize": 2159601,
+      "usize": 6803132,
+      "offset": 505295490,
+      "crc": 3324189003
+    },
+    {
+      "name": "ctf/Slice 223/ebsd maps 223.ctf",
+      "method": 8,
+      "csize": 2161397,
+      "usize": 6801417,
+      "offset": 507545376,
+      "crc": 1754980874
+    },
+    {
+      "name": "ctf/Slice 224/ebsd maps 224.ctf",
+      "method": 8,
+      "csize": 2162031,
+      "usize": 6799833,
+      "offset": 509796712,
+      "crc": 1831715127
+    },
+    {
+      "name": "ctf/Slice 225/ebsd maps 225.ctf",
+      "method": 8,
+      "csize": 2164916,
+      "usize": 6800178,
+      "offset": 512049205,
+      "crc": 3570141443
+    },
+    {
+      "name": "ctf/Slice 226/ebsd maps 226.ctf",
+      "method": 8,
+      "csize": 2164243,
+      "usize": 6799565,
+      "offset": 514303968,
+      "crc": 1337307988
+    },
+    {
+      "name": "ctf/Slice 227/ebsd maps 227.ctf",
+      "method": 8,
+      "csize": 2164539,
+      "usize": 6799803,
+      "offset": 516558336,
+      "crc": 1111842552
+    },
+    {
+      "name": "ctf/Slice 228/ebsd maps 228.ctf",
+      "method": 8,
+      "csize": 2168609,
+      "usize": 6797850,
+      "offset": 518812862,
+      "crc": 631141074
+    },
+    {
+      "name": "ctf/Slice 229/ebsd maps 229.ctf",
+      "method": 8,
+      "csize": 2173319,
+      "usize": 6797393,
+      "offset": 521071745,
+      "crc": 3206794833
+    },
+    {
+      "name": "ctf/Slice 230/ebsd maps 230.ctf",
+      "method": 8,
+      "csize": 2179441,
+      "usize": 6802213,
+      "offset": 523335101,
+      "crc": 3535786513
+    },
+    {
+      "name": "ctf/Slice 231/ebsd maps 231.ctf",
+      "method": 8,
+      "csize": 2177862,
+      "usize": 6802869,
+      "offset": 525604267,
+      "crc": 1392504622
+    },
+    {
+      "name": "ctf/Slice 232/ebsd maps 232.ctf",
+      "method": 8,
+      "csize": 2181764,
+      "usize": 6808374,
+      "offset": 527871937,
+      "crc": 875545683
+    },
+    {
+      "name": "ctf/Slice 233/ebsd maps 233.ctf",
+      "method": 8,
+      "csize": 2186064,
+      "usize": 6811712,
+      "offset": 530143857,
+      "crc": 2524386738
+    },
+    {
+      "name": "ctf/Slice 234/ebsd maps 234.ctf",
+      "method": 8,
+      "csize": 2188789,
+      "usize": 6819310,
+      "offset": 532419564,
+      "crc": 3523500042
+    },
+    {
+      "name": "ctf/Slice 235/ebsd maps 235.ctf",
+      "method": 8,
+      "csize": 2191668,
+      "usize": 6821759,
+      "offset": 534698606,
+      "crc": 2945598351
+    },
+    {
+      "name": "ctf/Slice 236/ebsd maps 236.ctf",
+      "method": 8,
+      "csize": 2194029,
+      "usize": 6827791,
+      "offset": 536979961,
+      "crc": 2614481434
+    },
+    {
+      "name": "ctf/Slice 237/ebsd maps 237.ctf",
+      "method": 8,
+      "csize": 2194437,
+      "usize": 6829171,
+      "offset": 539264132,
+      "crc": 3447499233
+    },
+    {
+      "name": "ctf/Slice 238/ebsd maps 238.ctf",
+      "method": 8,
+      "csize": 2192043,
+      "usize": 6830003,
+      "offset": 541548523,
+      "crc": 1847906602
+    },
+    {
+      "name": "ctf/Slice 239/ebsd maps 239.ctf",
+      "method": 8,
+      "csize": 2193542,
+      "usize": 6829494,
+      "offset": 543830653,
+      "crc": 2166576249
+    },
+    {
+      "name": "ctf/Slice 240/ebsd maps 240.ctf",
+      "method": 8,
+      "csize": 2195726,
+      "usize": 6829704,
+      "offset": 546114157,
+      "crc": 3003781002
+    },
+    {
+      "name": "ctf/Slice 241/ebsd maps 241.ctf",
+      "method": 8,
+      "csize": 2197084,
+      "usize": 6829582,
+      "offset": 548399581,
+      "crc": 616581496
+    },
+    {
+      "name": "ctf/Slice 242/ebsd maps 242.ctf",
+      "method": 8,
+      "csize": 2194632,
+      "usize": 6827104,
+      "offset": 550686554,
+      "crc": 2058469456
+    },
+    {
+      "name": "ctf/Slice 243/ebsd maps 243.ctf",
+      "method": 8,
+      "csize": 2192906,
+      "usize": 6823213,
+      "offset": 552971293,
+      "crc": 193753258
+    },
+    {
+      "name": "ctf/Slice 244/ebsd maps 244.ctf",
+      "method": 8,
+      "csize": 2188146,
+      "usize": 6820954,
+      "offset": 555254023,
+      "crc": 941651622
+    },
+    {
+      "name": "ctf/Slice 245/ebsd maps 245.ctf",
+      "method": 8,
+      "csize": 2190424,
+      "usize": 6816602,
+      "offset": 557532105,
+      "crc": 45740699
+    },
+    {
+      "name": "ctf/Slice 246/ebsd maps 246.ctf",
+      "method": 8,
+      "csize": 2193093,
+      "usize": 6819175,
+      "offset": 559812333,
+      "crc": 1814529425
+    },
+    {
+      "name": "ctf/Slice 247/ebsd maps 247.ctf",
+      "method": 8,
+      "csize": 2193869,
+      "usize": 6820274,
+      "offset": 562095441,
+      "crc": 4197243102
+    },
+    {
+      "name": "ctf/Slice 248/ebsd maps 248.ctf",
+      "method": 8,
+      "csize": 2197547,
+      "usize": 6824304,
+      "offset": 564378952,
+      "crc": 3686895513
+    },
+    {
+      "name": "ctf/Slice 249/ebsd maps 249.ctf",
+      "method": 8,
+      "csize": 2197456,
+      "usize": 6825829,
+      "offset": 566666594,
+      "crc": 3676943146
+    },
+    {
+      "name": "ctf/Slice 250/ebsd maps 250.ctf",
+      "method": 8,
+      "csize": 2200269,
+      "usize": 6830827,
+      "offset": 568953730,
+      "crc": 211525206
+    },
+    {
+      "name": "ctf/Slice 251/ebsd maps 251.ctf",
+      "method": 8,
+      "csize": 2197602,
+      "usize": 6829598,
+      "offset": 571243359,
+      "crc": 408330946
+    },
+    {
+      "name": "ctf/Slice 252/ebsd maps 252.ctf",
+      "method": 8,
+      "csize": 2196730,
+      "usize": 6830097,
+      "offset": 573530477,
+      "crc": 1474141909
+    }
+  ],
+  "compressed_member_bytes": 140154042,
+  "driver_sha256": "ae98fb5478a5da8f830a17945b61f1b754658abe887d044f5b8f9f7e4dd693da",
+  "processed_sha256": "25bcf1209f005d1d4b6b7512a53474b72f8da68ea48337a21c40bbf0bed42f04"
+}

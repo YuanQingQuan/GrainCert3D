@@ -1,0 +1,57 @@
+Column-verified PREDICTED-BOUNDARY pairs (V_both, stratum B) in gaps of 4 slices; same two in-plane columns, slice by slice:
+  share with an orientation boundary (measured misorientation >= 5 deg) | with a label boundary (reference grain labels differ)
+  z' = lo, lo+1, lo+2, lo+3, hi  (lo and hi measured; lo+1..lo+3 hidden)
+
+ V_both (column-verified) predicted-boundary pairs
+  E309L       n=    589 | orientation boundary: 100.0  32.1  65.9  38.4 100.0  | label boundary:  69.3  32.6  57.9  40.6  77.8
+                        | hidden slice, >=5 deg neighbour of u within 8-neigh.:  69.8  89.8  68.8 | within 4-neigh.:  59.8  77.6  61.1
+  NIST_IN718  n=  24459 | orientation boundary: 100.0  75.7  73.1  74.3 100.0  | label boundary:  97.7  73.6  71.2  72.3  97.7
+                        | hidden slice, >=5 deg neighbour of u within 8-neigh.:  98.1  97.7  97.5 | within 4-neigh.:  92.6  91.7  91.8
+  PureIron    n=   2788 | orientation boundary: 100.0  35.8  76.4  34.7 100.0  | label boundary:  69.7  36.2  62.2  35.7  69.4
+                        | hidden slice, >=5 deg neighbour of u within 8-neigh.:  77.1  96.0  76.1 | within 4-neigh.:  57.7  87.9  56.9
+
+ control: ALL predicted-boundary pairs
+  E309L       n=  15225 | orientation boundary:  21.2  17.9  23.7  18.8  21.5  | label boundary:  13.9  18.5  20.6  19.1  16.9
+  NIST_IN718  n= 436888 | orientation boundary:  51.3  44.2  43.5  43.4  49.8  | label boundary:  49.3  42.5  41.7  41.7  47.9
+  PureIron    n=  32613 | orientation boundary:  35.1  23.9  38.2  24.0  33.9  | label boundary:  25.8  25.5  32.1  25.2  24.2
+
+
+#### conditional persistence: among column-verified pairs whose two columns are a boundary at BOTH measured slices, share still a boundary in between
+   (ori = measured misorientation >= 5 deg; lab = reference labels differ)   plus the same for ALL in-plane +x column pairs of the window (pure geometry, no reconstruction)
+Traceback (most recent call last):
+  File "<stdin>", line 29, in <module>
+  File "<stdin>", line 27, in status
+ValueError: operands could not be broadcast together with shapes (230,5) (230,) 
+
+
+#### conditional persistence: among column-verified pairs whose two columns are a boundary at BOTH measured slices, share still a boundary in between
+   (ori = measured misorientation >= 5 deg; lab = reference labels differ);  same for ALL in-plane +x column pairs (pure geometry, no reconstruction)
+Traceback (most recent call last):
+  File "<stdin>", line 39, in <module>
+  File "<stdin>", line 26, in status
+IndexError: index 64 is out of bounds for axis 0 with size 64
+
+
+#### conditional persistence: among column-verified pairs whose two columns are a boundary at BOTH measured slices, share still a boundary in between
+   (ori = measured misorientation >= 5 deg; lab = reference labels differ);  same for ALL in-plane +x column pairs (pure geometry, no reconstruction)
+  E309L       V_both pairs:  ori both-ends n=   589: middle shares  32.1  65.9  38.4 | lab both-ends n=   351:  46.4  70.4  51.3
+              ALL +x pairs: ori both-ends n=   379: middle shares   6.1  23.5  17.4 | lab both-ends n=   169:  12.4  48.5  15.4
+  NIST_IN718  V_both pairs:  ori both-ends n= 24459: middle shares  75.7  73.1  74.3 | lab both-ends n= 23888:  75.3  72.8  74.0
+              ALL +x pairs: ori both-ends n=176432: middle shares  60.6  53.9  58.4 | lab both-ends n=155948:  61.1  54.4  58.9
+  PureIron    V_both pairs:  ori both-ends n=  2788: middle shares  35.8  76.4  34.7 | lab both-ends n=  1638:  55.3  81.1  51.7
+              ALL +x pairs: ori both-ends n=  4073: middle shares  46.9  65.9  45.3 | lab both-ends n=  4165:  60.0  73.1  58.0
+
+
+#### pure-geometry persistence at spacing 1 and 2 (all +x column pairs, no reconstruction)
+  P(boundary at z+1 | boundary at z and z+2) and P(boundary at z+2 | boundary at z and z+4), by parity of z
+  E309L       | z even: ori 100.0 lab   nan (n=565) | 2-apart, middle slice: ori  25.8 lab   nan || z odd : ori 100.0 lab   nan (n=493) | 2-apart, middle slice: ori  30.2 lab   nan | P(boundary at z+1 | boundary at z): ori 9.2 lab 9.4
+  PureIron    | z even: ori 100.0 lab 100.0 (n=6170) | 2-apart, middle slice: ori  58.9 lab  69.5 || z odd : ori 100.0 lab 100.0 (n=5945) | 2-apart, middle slice: ori  61.6 lab  66.1 | P(boundary at z+1 | boundary at z): ori 27.1 lab 34.1
+  NIST_IN718  | z even: ori 100.0 lab 100.0 (n=64677) | 2-apart, middle slice: ori  53.3 lab  53.8 || z odd : ori 100.0 lab 100.0 (n=64916) | 2-apart, middle slice: ori  53.4 lab  53.8 | P(boundary at z+1 | boundary at z): ori 47.4 lab 47.2
+
+
+#### tolerance-aware truth for predicted-boundary pairs (dev): is there a TRUE boundary within +-1 voxel of the pair?
+  T1 = some in-plane adjacent true pair inside the union of the two 3x3 neighbourhoods has misorientation >= 5 deg
+  T2 = ... and its misorientation matches m_recon within 5 deg.   strict = the pair itself (|m_recon - m_true| > 5 is the error)
+  E309L       B: n= 16830 strict-err  74.4%  no boundary within 1 voxel  25.7%  no matching boundary within 1 voxel  27.5% | V_near: n=  4550 strict-err  73.8%  no boundary within 1 voxel  21.5%  no matching boundary within 1 voxel  26.9% | V_both: n=   633 strict-err  56.1%  no boundary within 1 voxel   8.2%  no matching boundary within 1 voxel   8.2%
+  NIST_IN718  B: n=450552 strict-err  63.3%  no boundary within 1 voxel   3.1%  no matching boundary within 1 voxel  12.9% | V_near: n=240067 strict-err  58.9%  no boundary within 1 voxel   2.8%  no matching boundary within 1 voxel  11.9% | V_both: n= 25869 strict-err  35.9%  no boundary within 1 voxel   0.2%  no matching boundary within 1 voxel   4.5%
+  PureIron    B: n= 34138 strict-err  69.0%  no boundary within 1 voxel  20.2%  no matching boundary within 1 voxel  25.0% | V_near: n= 11631 strict-err  67.9%  no boundary within 1 voxel  13.5%  no matching boundary within 1 voxel  17.7% | V_both: n=  2922 strict-err  52.8%  no boundary within 1 voxel   9.1%  no matching boundary within 1 voxel   9.6%

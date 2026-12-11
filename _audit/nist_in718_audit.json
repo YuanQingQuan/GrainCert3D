@@ -1,0 +1,59 @@
+{
+  "source": "https://data.nist.gov/od/ds/ark:/88434/mds2-2767/Reconstructed%20Data%20with%20Analysis/9%20-%20EBSD_2um_OrientationAnalysis_2deg.dream3d",
+  "doi": "10.18434/mds2-2767",
+  "repository_etag": "\"c044ca033dba7fb6c75b5123a2210796-67\"",
+  "source_file_bytes": 3489631345,
+  "planned_extraction_range_bytes": 126766198,
+  "source_shape_zyx": [
+    525,
+    424,
+    367
+  ],
+  "source_origin_um_zyx": [
+    -429.4826354980469,
+    28024.3046875,
+    414.2567443847656
+  ],
+  "spacing_um_zyx": [
+    2.119999885559082,
+    2.0,
+    2.0
+  ],
+  "crop_origin_vox_zyx": [
+    198,
+    148,
+    119
+  ],
+  "crop_shape_zyx": [
+    128,
+    128,
+    128
+  ],
+  "phase_names": [
+    "Invalid Phase",
+    "Ni",
+    "Ni",
+    "Ni",
+    "Ni",
+    "Ni",
+    "Ni"
+  ],
+  "dream3d_crystal_structure_codes": [
+    999,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "indexed_phase_id": 1,
+  "euler": "Bunge radians to (w,x,y,z) quaternion",
+  "audit_mode": "metadata verified after extraction; raw field hashes not recomputed",
+  "metadata_bytes_transferred_for_audit": 494706,
+  "valid_fraction": 1.0,
+  "fraction_valid_without_grain_id": 0.0,
+  "publisher_grains_intersecting_crop": 7128,
+  "npz_bytes": 31293880,
+  "npz_sha256": "1f87d627e2d1209af04a7c3153a7adf426cd218165efb7674cc5b32271ba0d76"
+}

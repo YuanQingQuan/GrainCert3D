@@ -1,0 +1,38 @@
+Ti64Cal_x237             hex5    {'n': 192512, 'strict': 24206, 'tol': 3537, 'novel': 3732, 'tracks': 624}
+Ti64Cal_x237             hex2    {'n': 192512, 'strict': 21313, 'tol': 679, 'novel': 847, 'tracks': 827}
+Ti64Cal_x237             id5     {'n': 192512, 'strict': 27387, 'tol': 2340, 'novel': 7209, 'tracks': 19313}
+Ti64Cal_x237             cubic5  {'n': 192512, 'strict': 27476, 'tol': 2835, 'novel': 4273, 'tracks': 8657}
+Ti64Cal_x37              hex5    {'n': 192512, 'strict': 33548, 'tol': 12132, 'novel': 12102, 'tracks': 695}
+Ti64Cal_x37              hex2    {'n': 192512, 'strict': 22538, 'tol': 654, 'novel': 1009, 'tracks': 844}
+Ti64Cal_x37              id5     {'n': 192512, 'strict': 29522, 'tol': 3172, 'novel': 7256, 'tracks': 17739}
+Ti64Cal_x37              cubic5  {'n': 192512, 'strict': 30490, 'tol': 4824, 'novel': 4634, 'tracks': 8872}
+Ti64Cal_y285             hex5    {'n': 192512, 'strict': 43278, 'tol': 19780, 'novel': 19476, 'tracks': 855}
+Ti64Cal_y285             hex2    {'n': 192512, 'strict': 24305, 'tol': 1009, 'novel': 1077, 'tracks': 1198}
+Ti64Cal_y285             id5     {'n': 192512, 'strict': 31706, 'tol': 4215, 'novel': 7826, 'tracks': 20704}
+Ti64Cal_y285             cubic5  {'n': 192512, 'strict': 33801, 'tol': 6590, 'novel': 5639, 'tracks': 10740}
+Ti64Cal_y285x37          hex5    {'n': 192512, 'strict': 24509, 'tol': 3917, 'novel': 3393, 'tracks': 820}
+Ti64Cal_y285x37          hex2    {'n': 192512, 'strict': 21358, 'tol': 652, 'novel': 1040, 'tracks': 927}
+Ti64Cal_y285x37          id5     {'n': 192512, 'strict': 26597, 'tol': 2239, 'novel': 7090, 'tracks': 18568}
+Ti64Cal_y285x37          cubic5  {'n': 192512, 'strict': 27042, 'tol': 3233, 'novel': 4540, 'tracks': 8567}
+Ti64Cal_y40              hex5    {'n': 192512, 'strict': 41844, 'tol': 20306, 'novel': 20836, 'tracks': 651}
+Ti64Cal_y40              hex2    {'n': 192512, 'strict': 22037, 'tol': 976, 'novel': 1398, 'tracks': 1044}
+Ti64Cal_y40              id5     {'n': 192512, 'strict': 29122, 'tol': 3649, 'novel': 6581, 'tracks': 22887}
+Ti64Cal_y40              cubic5  {'n': 192512, 'strict': 33700, 'tol': 8768, 'novel': 5046, 'tracks': 11318}
+Ti64BisQue_w0_0_0        hex5    {'n': 192512, 'strict': 46246, 'tol': 24112, 'novel': 20803, 'tracks': 667}
+Ti64BisQue_w0_0_0        hex2    {'n': 192512, 'strict': 25375, 'tol': 2387, 'novel': 1303, 'tracks': 1101}
+Ti64BisQue_w0_0_0        id5     {'n': 192512, 'strict': 32468, 'tol': 5501, 'novel': 7566, 'tracks': 21186}
+Ti64BisQue_w0_0_0        cubic5  {'n': 192512, 'strict': 35008, 'tol': 8956, 'novel': 6155, 'tracks': 10402}
+
+transport-winner voxel error (strict / tolerance-aware / novel), % ; calibration windows first
+  hex5
+    cal   pooled  17.39 /   6.20 /   6.19 | per-window tolerance-aware 1.84 6.30 10.27 2.03 10.55 | tracks 3645
+    blind pooled  24.02 /  12.52 /  10.81 | per-window tolerance-aware 12.52 | tracks 667
+  hex2
+    cal   pooled  11.59 /   0.41 /   0.56 | per-window tolerance-aware 0.35 0.34 0.52 0.34 0.51 | tracks 4840
+    blind pooled  13.18 /   1.24 /   0.68 | per-window tolerance-aware 1.24 | tracks 1101
+  id5
+    cal   pooled  14.99 /   1.62 /   3.74 | per-window tolerance-aware 1.22 1.65 2.19 1.16 1.90 | tracks 99211
+    blind pooled  16.87 /   2.86 /   3.93 | per-window tolerance-aware 2.86 | tracks 21186
+  cubic5
+    cal   pooled  15.84 /   2.73 /   2.51 | per-window tolerance-aware 1.47 2.51 3.42 1.68 4.55 | tracks 48154
+    blind pooled  18.18 /   4.65 /   3.20 | per-window tolerance-aware 4.65 | tracks 10402

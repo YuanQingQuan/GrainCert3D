@@ -1,0 +1,30 @@
+{
+  "protocol": "4x-external-v1",
+  "frozen_before_external_scoring": true,
+  "development_materials": ["PureIron", "E309L", "BeladiFerrite", "NIST_IN718", "SmallIN100"],
+  "external_truth": "Published measured voxel orientations and a measured-volume segmentation of a separate cubic specimen",
+  "normal": "z",
+  "size": 64,
+  "keep": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60, 63],
+  "minimum_indexed_fraction": 0.8,
+  "tile_order": "Aligned nonoverlapping grid in lexicographic z-y-x order. Use all complete windows in the geometry-defined source region.",
+  "model": "bounded_flow",
+  "comparators": ["nearest", "fixed_sdf", "centroid", "centroid_local_q", "bounded"],
+  "primary_baseline": "centroid_local_q",
+  "metrics": ["hidden_deg", "exact_face_f1", "fraction_gt15deg", "indexed_coverage", "hidden_pair_c2_rmse_by_axis"],
+  "summary": "Weight windows equally within specimens. Report angles and exact face F1 jointly. Results remain descriptive at low specimen count. Hidden data serve only for input validity and scoring.",
+  "sha256": {
+    "scripts/exp4_external.py": "af145cf5be9f6581ad7e7ab9757a374306a35736080807f7b9ea02cb422e467a",
+    "scripts/exp4_hybrid_indep.py": "305b9ab7e76fc6890221dd93f65629abf4f14a14b1c9e7626ab7a5fdd50222b1",
+    "scripts/exp4_observed.py": "c835b1c1f3c6ffedfd46c021a78fb8fa8ad763b1588eb5aa587541aa440915a3",
+    "scripts/exp4_section_flow.py": "53bc2d688f015cae4170aade5a0855b48785192f3749837c2137b1a1758350d1",
+    "src/section_flow.py": "993e2b965657937716144c9a74c643917d384d8af077ec7cc453d74872fcd27f",
+    "src/advected.py": "00825da74205e1334c165ce6c254c56be18fa3dd14f03d175408b0b96c4facc5",
+    "src/observed.py": "7e7dbbff653101753b28f70cac74325b26e60cbe53267cbb741c913fbb6b44b7",
+    "src/crystal.py": "722b995fb0e4807bbf5a278a47888428d56493959a47d3b205406a489c168419",
+    "src/metrics.py": "6e980790c360effa696fb225c7d833af531e43a98c50766b07ff93f1e64ea4c4",
+    "src/grains.py": "5e556d2e686e992cddb615799794e9cf981acdb4715cc681673415e24f5bf765",
+    "src/stats.py": "be8c4891da86419e2bf6b0fcd6d78120fafbbf78bb74ac6dfb4b20e45c96f96e",
+    "src/recon.py": "976df08f7b5bc0867c946c52b86b8e869cdf2e10d68029f4e784365975526786"
+  }
+}

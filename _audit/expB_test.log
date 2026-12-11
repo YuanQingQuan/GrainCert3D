@@ -1,0 +1,24 @@
+[blind-test] BeladiFerrite
+  coverage=0.9152 singleton=0.9075 auroc=0.8700 base=0.8684 nw=12
+[blind-test] SmallIN100
+  coverage=0.8704 singleton=0.8733 auroc=0.8192 base=0.8039 nw=1
+[blind-test] AA6014_IA_interior
+  coverage=0.9834 singleton=0.9730 auroc=0.9629 base=0.9708 nw=6
+[blind-test] AA6014_NoIA
+  coverage=0.9757 singleton=0.9752 auroc=0.9393 base=0.9647 nw=3
+[blind-test] Zircaloy4Nb_beta
+[blind-test] Ti64BisQue
+  coverage=0.9348 singleton=0.5905 auroc=0.6905 base=0.8182 nw=1
+[blind-test] Al6016-T4
+Traceback (most recent call last):
+  File "E:\01-学术研究\AI材料\scripts\expB_shell_test.py", line 157, in <module>
+    main()
+    ~~~~^^
+  File "E:\01-学术研究\AI材料\scripts\expB_shell_test.py", line 132, in main
+    pooled, per_window = evaluate_specimen(name, q, valid, ref_lab, model, freeze, miso=spec["miso"])
+                         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\01-学术研究\AI材料\scripts\expB_shell_test.py", line 77, in evaluate_specimen
+    windows = window_grid(valid.shape)
+  File "E:\01-学术研究\AI材料\scripts\exp4_hybrid_indep.py", line 56, in window_grid
+    raise ValueError(f"Volume {shape} cannot hold a disjoint {SIZE}^3 window")
+ValueError: Volume (250, 60, 110) cannot hold a disjoint 64^3 window

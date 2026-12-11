@@ -1,0 +1,13 @@
+=== variant hex5: SA-CRC voxel V0, calibration = 5 HCP calibration windows ===
+  leave-one-window-out inside the calibration windows (realized risk per held-out window; cov = 1 - risk)
+    calibrated on tol3   alpha=0.10: viol 0/5 (worst 0.0600) | singleton 0.4736 | l_x237 45% al_x37 46% l_y285 44% 285x37 46% al_y40 55%
+    calibrated on tol3   alpha=0.05: viol 0/5 (worst 0.0288) | singleton 0.2159 | l_x237 22% al_x37 23% l_y285 18% 285x37 18% al_y40 26%
+    calibrated on strict alpha=0.10: viol 0/5 (worst 0.0613) | singleton 0.3845 | l_x237 37% al_x37 38% l_y285 35% 285x37 38% al_y40 45%
+    calibrated on strict alpha=0.05: viol 0/5 (worst 0.0256) | singleton 0.1775 | l_x237 14% al_x37 18% l_y285 18% 285x37 18% al_y40 20%
+  blind Ti64 window (one evaluation):
+    calibrated on tol3   alpha=0.10: risk 0.0337 (cov 0.9663) singleton 0.4431 | strict coverage of the same set 0.9542
+    calibrated on tol3   alpha=0.05: risk 0.0103 (cov 0.9897) singleton 0.2109 | strict coverage of the same set 0.9850
+    calibrated on strict alpha=0.10: risk 0.0315 (cov 0.9685) singleton 0.3481 | strict coverage of the same set 0.9685
+    calibrated on strict alpha=0.05: risk 0.0099 (cov 0.9901) singleton 0.1663 | strict coverage of the same set 0.9901
+    voxel error of this reconstruction: strict 0.2398 in-plane tolerance 0.1717 3D tolerance 0.1255
+    check passed: identical to results/expK/voxel_blind.json

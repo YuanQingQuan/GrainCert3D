@@ -1,0 +1,255 @@
+{
+  "summary": {
+    "event_frac": 0.03630854414783704,
+    "wrong_frac": 0.09530442621364403,
+    "wrong_rate_event": 0.35739040262219196,
+    "wrong_rate_persist": 0.08520433358843382,
+    "share_of_errors_from_events": 0.1290888187161725,
+    "uncert_rate_event": 0.202993355648987,
+    "uncert_rate_persist": 0.04871019906725413,
+    "auroc_event": 0.8443467208955627,
+    "corr_eventfrac_wrongfrac_across_windows": 0.9279295663819449
+  },
+  "per_window": {
+    "AA6014_IA_interior_w0_0_0": {
+      "event_frac": 0.011665004985044865,
+      "wrong_frac": 0.029380280211995593,
+      "wrong_rate_event": 0.18443544759334232,
+      "wrong_rate_persist": 0.027550213170371707,
+      "share_of_errors_from_events": 0.07322736202893373,
+      "uncert_rate_event": 0.15969410706252812,
+      "uncert_rate_persist": 0.013087545859504,
+      "auroc_event": 0.9291954250147316
+    },
+    "AA6014_IA_interior_w0_0_128": {
+      "event_frac": 0.013289298617429123,
+      "wrong_frac": 0.028708461081339762,
+      "wrong_rate_event": 0.14523149980213693,
+      "wrong_rate_persist": 0.0271390958609148,
+      "share_of_errors_from_events": 0.06722843011540575,
+      "uncert_rate_event": 0.1784724970320538,
+      "uncert_rate_persist": 0.013974609062709859,
+      "auroc_event": 0.9404466205832751
+    },
+    "AA6014_IA_interior_w0_0_192": {
+      "event_frac": 0.017454369889899977,
+      "wrong_frac": 0.031628829623098965,
+      "wrong_rate_event": 0.13349368610944076,
+      "wrong_rate_persist": 0.029819257803320016,
+      "share_of_errors_from_events": 0.07366849178695868,
+      "uncert_rate_event": 0.17859290438965725,
+      "uncert_rate_persist": 0.015157989189651121,
+      "auroc_event": 0.9294116684111202
+    },
+    "AA6014_IA_interior_w0_0_256": {
+      "event_frac": 0.010080073882061561,
+      "wrong_frac": 0.023471197540063177,
+      "wrong_rate_event": 0.13846954711087975,
+      "wrong_rate_persist": 0.02230020195809237,
+      "share_of_errors_from_events": 0.0594679186228482,
+      "uncert_rate_event": 0.122852680895367,
+      "uncert_rate_persist": 0.01060147466512592,
+      "auroc_event": 0.9364489261830605
+    },
+    "AA6014_IA_interior_w0_0_320": {
+      "event_frac": 0.013376083625448669,
+      "wrong_frac": 0.028363174576520225,
+      "wrong_rate_event": 0.28167908983915263,
+      "wrong_rate_persist": 0.02492886205887828,
+      "share_of_errors_from_events": 0.13283996299722478,
+      "uncert_rate_event": 0.2024323264025108,
+      "uncert_rate_persist": 0.00825466053240433,
+      "auroc_event": 0.9489745362357517
+    },
+    "AA6014_IA_interior_w0_0_64": {
+      "event_frac": 0.023069419177937724,
+      "wrong_frac": 0.033900181918848374,
+      "wrong_rate_event": 0.18262857142857142,
+      "wrong_rate_persist": 0.030388082258325688,
+      "share_of_errors_from_events": 0.1242806035153212,
+      "uncert_rate_event": 0.18102857142857143,
+      "uncert_rate_persist": 0.015652831003400442,
+      "auroc_event": 0.9244430377287203
+    },
+    "AA6014_NoIA_w0_0_0": {
+      "event_frac": 0.006289518211773088,
+      "wrong_frac": 0.03500979606376347,
+      "wrong_rate_event": 0.5176991150442478,
+      "wrong_rate_persist": 0.03195469770463889,
+      "share_of_errors_from_events": 0.09300476947535771,
+      "uncert_rate_event": 0.09380530973451327,
+      "uncert_rate_persist": 0.013476424658608445,
+      "auroc_event": 0.8474742199770381
+    },
+    "AA6014_NoIA_w0_0_128": {
+      "event_frac": 0.004921385657676083,
+      "wrong_frac": 0.037108526140866675,
+      "wrong_rate_event": 0.37012987012987014,
+      "wrong_rate_persist": 0.0354614939944762,
+      "share_of_errors_from_events": 0.04908715122287289,
+      "uncert_rate_event": 0.18441558441558442,
+      "uncert_rate_persist": 0.011259554242404778,
+      "auroc_event": 0.9200392179597652
+    },
+    "AA6014_NoIA_w0_0_64": {
+      "event_frac": 0.007683599913192917,
+      "wrong_frac": 0.03406004938619181,
+      "wrong_rate_event": 0.2816793893129771,
+      "wrong_rate_persist": 0.032142709373873264,
+      "share_of_errors_from_events": 0.06354399862235233,
+      "uncert_rate_event": 0.10610687022900764,
+      "uncert_rate_persist": 0.01368931866676912,
+      "auroc_event": 0.8878416018464671
+    },
+    "Al1050_w0_0_0": {
+      "event_frac": 0.02157492259418573,
+      "wrong_frac": 0.04889034349479459,
+      "wrong_rate_event": 0.23404767637852156,
+      "wrong_rate_persist": 0.0448075013672155,
+      "share_of_errors_from_events": 0.10328339177558177,
+      "uncert_rate_event": 0.18974235492415123,
+      "uncert_rate_persist": 0.015217241251148195,
+      "auroc_event": 0.9269032633207709
+    },
+    "BeladiFerrite_w0_0_0": {
+      "event_frac": 0.03430435505319149,
+      "wrong_frac": 0.10842440990691489,
+      "wrong_rate_event": 0.6620230163537251,
+      "wrong_rate_persist": 0.08875895604277384,
+      "share_of_errors_from_events": 0.2094571935035692,
+      "uncert_rate_event": 0.1075105996365839,
+      "uncert_rate_persist": 0.025125330808787143,
+      "auroc_event": 0.7485653341758942
+    },
+    "BeladiFerrite_w0_0_128": {
+      "event_frac": 0.04044942652925532,
+      "wrong_frac": 0.08244680851063829,
+      "wrong_rate_event": 0.3979709772698087,
+      "wrong_rate_persist": 0.06914602787928001,
+      "share_of_errors_from_events": 0.19524949596774194,
+      "uncert_rate_event": 0.15525876460767946,
+      "uncert_rate_persist": 0.028415211801326296,
+      "auroc_event": 0.8260744233612127
+    },
+    "BeladiFerrite_w0_0_64": {
+      "event_frac": 0.02258560505319149,
+      "wrong_frac": 0.08537649601063829,
+      "wrong_rate_event": 0.4339926402943882,
+      "wrong_rate_persist": 0.0773208477710933,
+      "share_of_errors_from_events": 0.11480895595035288,
+      "uncert_rate_event": 0.19779208831646733,
+      "uncert_rate_persist": 0.03158414999681129,
+      "auroc_event": 0.8773760987816477
+    },
+    "BeladiFerrite_w0_128_0": {
+      "event_frac": 0.053975856050531915,
+      "wrong_frac": 0.1509048786569149,
+      "wrong_rate_event": 0.4360504282552209,
+      "wrong_rate_persist": 0.13463576413483344,
+      "share_of_errors_from_events": 0.15596709235482428,
+      "uncert_rate_event": 0.2526224617457415,
+      "uncert_rate_persist": 0.06709275701319452,
+      "auroc_event": 0.8203950271357171
+    },
+    "BeladiFerrite_w0_128_128": {
+      "event_frac": 0.05076566655585106,
+      "wrong_frac": 0.13176840924202127,
+      "wrong_rate_event": 0.4036631535864115,
+      "wrong_rate_persist": 0.11722730232736307,
+      "share_of_errors_from_events": 0.1555170102889581,
+      "uncert_rate_event": 0.23063542412769877,
+      "uncert_rate_persist": 0.05535216894040134,
+      "auroc_event": 0.8345402158837782
+    },
+    "BeladiFerrite_w0_128_64": {
+      "event_frac": 0.04751911569148936,
+      "wrong_frac": 0.1489725315824468,
+      "wrong_rate_event": 0.4053344993441189,
+      "wrong_rate_persist": 0.13618267489801705,
+      "share_of_errors_from_events": 0.12929321106035777,
+      "uncert_rate_event": 0.24781372977700045,
+      "uncert_rate_persist": 0.06356754870094457,
+      "auroc_event": 0.8227902156636033
+    },
+    "BeladiFerrite_w0_192_0": {
+      "event_frac": 0.06783992686170212,
+      "wrong_frac": 0.15162691156914893,
+      "wrong_rate_event": 0.39127105666156203,
+      "wrong_rate_persist": 0.1341863005149009,
+      "share_of_errors_from_events": 0.1750599520383693,
+      "uncert_rate_event": 0.23453292496171516,
+      "uncert_rate_persist": 0.06753895192029066,
+      "auroc_event": 0.7971543414852343
+    },
+    "BeladiFerrite_w0_192_128": {
+      "event_frac": 0.08311170212765957,
+      "wrong_frac": 0.16283660239361702,
+      "wrong_rate_event": 0.3813125,
+      "wrong_rate_persist": 0.14303276831036985,
+      "share_of_errors_from_events": 0.19462166645400025,
+      "uncert_rate_event": 0.2500625,
+      "uncert_rate_persist": 0.07893514321972443,
+      "auroc_event": 0.7928943303075712
+    },
+    "BeladiFerrite_w0_192_64": {
+      "event_frac": 0.08155855219414894,
+      "wrong_frac": 0.16539748171542554,
+      "wrong_rate_event": 0.4269791733010636,
+      "wrong_rate_persist": 0.14216875646877175,
+      "share_of_errors_from_events": 0.21054615118871894,
+      "uncert_rate_event": 0.2629768804534743,
+      "uncert_rate_persist": 0.07859805102623706,
+      "auroc_event": 0.7931692668373268
+    },
+    "BeladiFerrite_w0_64_0": {
+      "event_frac": 0.03551466921542553,
+      "wrong_frac": 0.13617332945478725,
+      "wrong_rate_event": 0.5002193944712593,
+      "wrong_rate_persist": 0.12276827790494144,
+      "share_of_errors_from_events": 0.13045966049971391,
+      "uncert_rate_event": 0.15664765247915752,
+      "uncert_rate_persist": 0.04695300929042682,
+      "auroc_event": 0.7542772843232021
+    },
+    "BeladiFerrite_w0_64_128": {
+      "event_frac": 0.053892744348404256,
+      "wrong_frac": 0.14171584109042554,
+      "wrong_rate_event": 0.44067469879518073,
+      "wrong_rate_persist": 0.1246863624634204,
+      "share_of_errors_from_events": 0.16758302177259732,
+      "uncert_rate_event": 0.22332530120481928,
+      "uncert_rate_persist": 0.058280305484333224,
+      "auroc_event": 0.7916312655156774
+    },
+    "BeladiFerrite_w0_64_64": {
+      "event_frac": 0.03744182180851064,
+      "wrong_frac": 0.11317216589095745,
+      "wrong_rate_event": 0.39719755826859043,
+      "wrong_rate_persist": 0.10212407719207356,
+      "share_of_errors_from_events": 0.13140863817873044,
+      "uncert_rate_event": 0.19783573806881244,
+      "uncert_rate_persist": 0.045125847256400294,
+      "auroc_event": 0.790171287824817
+    },
+    "SmallIN100_w0_0_0": {
+      "event_frac": 0.06383067155726889,
+      "wrong_frac": 0.19614189673625038,
+      "wrong_rate_event": 0.5045580335341039,
+      "wrong_rate_persist": 0.17511321257325518,
+      "share_of_errors_from_events": 0.16419887161285196,
+      "uncert_rate_event": 0.25565684518964676,
+      "uncert_rate_persist": 0.07624644823299591,
+      "auroc_event": 0.7885718992638251
+    },
+    "Ti64BisQue_w0_0_0": {
+      "event_frac": 0.06921126994680851,
+      "wrong_frac": 0.18182762632978725,
+      "wrong_rate_event": 0.3266286400480336,
+      "wrong_rate_persist": 0.17106056209121145,
+      "share_of_errors_from_events": 0.12432864815449662,
+      "uncert_rate_event": 0.502026418492945,
+      "uncert_rate_persist": 0.31585820479049936,
+      "auroc_event": 0.6355317936733003
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "per_window": {
+    "AA6014_IA_interior_w0_0_0": {
+      "n_pairs": 372068,
+      "n_spurious_pairs": 7183,
+      "spurious_pair_flagged_frac": 0.3232632604761242,
+      "pairgrad_mean_truth_all": 1.6115323305130005,
+      "pairgrad_mean_naive_all": 1.4612189531326294,
+      "pairgrad_mean_truth_certpairs": 1.392381191253662,
+      "pairgrad_mean_recon_certpairs": 1.109379768371582
+    },
+    "AA6014_IA_interior_w0_0_128": {
+      "n_pairs": 370895,
+      "n_spurious_pairs": 7279,
+      "spurious_pair_flagged_frac": 0.31377936529743095,
+      "pairgrad_mean_truth_all": 1.682236671447754,
+      "pairgrad_mean_naive_all": 1.5468833446502686,
+      "pairgrad_mean_truth_certpairs": 1.4656277894973755,
+      "pairgrad_mean_recon_certpairs": 1.2029362916946411
+    },
+    "AA6014_IA_interior_w0_0_192": {
+      "n_pairs": 372034,
+      "n_spurious_pairs": 7361,
+      "spurious_pair_flagged_frac": 0.371552778155142,
+      "pairgrad_mean_truth_all": 1.5512698888778687,
+      "pairgrad_mean_naive_all": 1.4172693490982056,
+      "pairgrad_mean_truth_certpairs": 1.3298006057739258,
+      "pairgrad_mean_recon_certpairs": 1.0453757047653198
+    },
+    "AA6014_IA_interior_w0_0_256": {
+      "n_pairs": 371982,
+      "n_spurious_pairs": 5672,
+      "spurious_pair_flagged_frac": 0.3143511988716502,
+      "pairgrad_mean_truth_all": 1.405948519706726,
+      "pairgrad_mean_naive_all": 1.1925263404846191,
+      "pairgrad_mean_truth_certpairs": 1.2509218454360962,
+      "pairgrad_mean_recon_certpairs": 0.9378343224525452
+    },
+    "AA6014_IA_interior_w0_0_320": {
+      "n_pairs": 372031,
+      "n_spurious_pairs": 5746,
+      "spurious_pair_flagged_frac": 0.2873303167420814,
+      "pairgrad_mean_truth_all": 1.343861699104309,
+      "pairgrad_mean_naive_all": 1.1415150165557861,
+      "pairgrad_mean_truth_certpairs": 1.1921916007995605,
+      "pairgrad_mean_recon_certpairs": 0.9060704708099365
+    },
+    "AA6014_IA_interior_w0_0_64": {
+      "n_pairs": 369531,
+      "n_spurious_pairs": 7249,
+      "spurious_pair_flagged_frac": 0.372603117671403,
+      "pairgrad_mean_truth_all": 1.6064491271972656,
+      "pairgrad_mean_naive_all": 1.4934083223342896,
+      "pairgrad_mean_truth_certpairs": 1.3530066013336182,
+      "pairgrad_mean_recon_certpairs": 1.0813268423080444
+    },
+    "AA6014_NoIA_w0_0_0": {
+      "n_pairs": 346664,
+      "n_spurious_pairs": 6646,
+      "spurious_pair_flagged_frac": 0.31447487210352093,
+      "pairgrad_mean_truth_all": 1.8097255229949951,
+      "pairgrad_mean_naive_all": 1.3805699348449707,
+      "pairgrad_mean_truth_certpairs": 1.634566068649292,
+      "pairgrad_mean_recon_certpairs": 1.056411623954773
+    },
+    "AA6014_NoIA_w0_0_128": {
+      "n_pairs": 303176,
+      "n_spurious_pairs": 3643,
+      "spurious_pair_flagged_frac": 0.3071644249245128,
+      "pairgrad_mean_truth_all": 1.308358073234558,
+      "pairgrad_mean_naive_all": 0.6932955980300903,
+      "pairgrad_mean_truth_certpairs": 1.214789867401123,
+      "pairgrad_mean_recon_certpairs": 0.5208701491355896
+    },
+    "AA6014_NoIA_w0_0_64": {
+      "n_pairs": 329437,
+      "n_spurious_pairs": 6352,
+      "spurious_pair_flagged_frac": 0.3219458438287154,
+      "pairgrad_mean_truth_all": 1.7665274143218994,
+      "pairgrad_mean_naive_all": 1.292690396308899,
+      "pairgrad_mean_truth_certpairs": 1.601131796836853,
+      "pairgrad_mean_recon_certpairs": 0.9793379306793213
+    },
+    "Al1050_w0_0_0": {
+      "n_pairs": 378947,
+      "n_spurious_pairs": 8990,
+      "spurious_pair_flagged_frac": 0.3161290322580645,
+      "pairgrad_mean_truth_all": 1.6543116569519043,
+      "pairgrad_mean_naive_all": 1.5833414793014526,
+      "pairgrad_mean_truth_certpairs": 1.3812229633331299,
+      "pairgrad_mean_recon_certpairs": 1.2127799987792969
+    },
+    "BeladiFerrite_w0_0_0": {
+      "n_pairs": 379008,
+      "n_spurious_pairs": 12686,
+      "spurious_pair_flagged_frac": 0.37111776761784643,
+      "pairgrad_mean_truth_all": 2.266240358352661,
+      "pairgrad_mean_naive_all": 2.115225076675415,
+      "pairgrad_mean_truth_certpairs": 1.9754557609558105,
+      "pairgrad_mean_recon_certpairs": 1.4199461936950684
+    },
+    "BeladiFerrite_w0_0_128": {
+      "n_pairs": 379008,
+      "n_spurious_pairs": 10790,
+      "spurious_pair_flagged_frac": 0.45171455050973125,
+      "pairgrad_mean_truth_all": 1.6735681295394897,
+      "pairgrad_mean_naive_all": 1.5945501327514648,
+      "pairgrad_mean_truth_certpairs": 1.4110759496688843,
+      "pairgrad_mean_recon_certpairs": 0.9354953765869141
+    },
+    "BeladiFerrite_w0_0_64": {
+      "n_pairs": 379008,
+      "n_spurious_pairs": 12844,
+      "spurious_pair_flagged_frac": 0.4126440361258175,
+      "pairgrad_mean_truth_all": 2.0325915813446045,
+      "pairgrad_mean_naive_all": 1.8869545459747314,
+      "pairgrad_mean_truth_certpairs": 1.7510919570922852,
+      "pairgrad_mean_recon_certpairs": 1.2448960542678833
+    },
+    "BeladiFerrite_w0_128_0": {
+      "n_pairs": 379008,
+      "n_spurious_pairs": 23760,
+      "spurious_pair_flagged_frac": 0.5558922558922559,
+      "pairgrad_mean_truth_all": 3.3012733459472656,
+      "pairgrad_mean_naive_all": 3.177083969116211,
+      "pairgrad_mean_truth_certpairs": 2.6741976737976074,
+      "pairgrad_mean_recon_certpairs": 1.608153223991394
+    },
+    "BeladiFerrite_w0_128_128": {
+      "n_pairs": 379008,
+      "n_spurious_pairs": 22627,
+      "spurious_pair_flagged_frac": 0.48623326114818577,
+      "pairgrad_mean_truth_all": 3.4552786350250244,
+      "pairgrad_mean_naive_all": 3.342712640762329,
+      "pairgrad_mean_truth_certpairs": 2.876173973083496,
+      "pairgrad_mean_recon_certpairs": 1.9357949495315552
+    },
+    "BeladiFerrite_w0_128_64": {
+      "n_pairs": 379008,
+      "n_spurious_pairs": 24547,
+      "spurious_pair_flagged_frac": 0.5147675887073777,
+      "pairgrad_mean_truth_all": 3.6361477375030518,
+      "pairgrad_mean_naive_all": 3.600694417953491,
+      "pairgrad_mean_truth_certpairs": 3.031130313873291,
+      "pairgrad_mean_recon_certpairs": 1.999077558517456
+    },
+    "BeladiFerrite_w0_192_0": {
+      "n_pairs": 379008,
+      "n_spurious_pairs": 24708,
+      "spurious_pair_flagged_frac": 0.535170794884248,
+      "pairgrad_mean_truth_all": 3.700862407684326,
+      "pairgrad_mean_naive_all": 3.6529381275177,
+      "pairgrad_mean_truth_certpairs": 3.0347094535827637,
+      "pairgrad_mean_recon_certpairs": 1.9658628702163696
+    },
+    "BeladiFerrite_w0_192_128": {
+      "n_pairs": 379008,
+      "n_spurious_pairs": 25663,
+      "spurious_pair_flagged_frac": 0.5770174960059229,
+      "pairgrad_mean_truth_all": 4.089494228363037,
+      "pairgrad_mean_naive_all": 3.8111283779144287,
+      "pairgrad_mean_truth_certpairs": 3.2957324981689453,
+      "pairgrad_mean_recon_certpairs": 1.943485975265503
+    },
+    "BeladiFerrite_w0_192_64": {
+      "n_pairs": 379008,
+      "n_spurious_pairs": 27816,
+      "spurious_pair_flagged_frac": 0.5638481449525453,
+      "pairgrad_mean_truth_all": 4.154374599456787,
+      "pairgrad_mean_naive_all": 4.011992931365967,
+      "pairgrad_mean_truth_certpairs": 3.353915214538574,
+      "pairgrad_mean_recon_certpairs": 2.070422887802124
+    },
+    "BeladiFerrite_w0_64_0": {
+      "n_pairs": 379008,
+      "n_spurious_pairs": 19464,
+      "spurious_pair_flagged_frac": 0.4528873818331278,
+      "pairgrad_mean_truth_all": 2.754702091217041,
+      "pairgrad_mean_naive_all": 2.6377058029174805,
+      "pairgrad_mean_truth_certpairs": 2.304539203643799,
+      "pairgrad_mean_recon_certpairs": 1.5254507064819336
+    },
+    "BeladiFerrite_w0_64_128": {
+      "n_pairs": 379008,
+      "n_spurious_pairs": 20861,
+      "spurious_pair_flagged_frac": 0.5033795120080533,
+      "pairgrad_mean_truth_all": 3.1200575828552246,
+      "pairgrad_mean_naive_all": 2.9994568824768066,
+      "pairgrad_mean_truth_certpairs": 2.58258318901062,
+      "pairgrad_mean_recon_certpairs": 1.7073088884353638
+    },
+    "BeladiFerrite_w0_64_64": {
+      "n_pairs": 379008,
+      "n_spurious_pairs": 18458,
+      "spurious_pair_flagged_frac": 0.4755119731281829,
+      "pairgrad_mean_truth_all": 2.9519271850585938,
+      "pairgrad_mean_naive_all": 2.807762384414673,
+      "pairgrad_mean_truth_certpairs": 2.4747185707092285,
+      "pairgrad_mean_recon_certpairs": 1.681511640548706
+    },
+    "SmallIN100_w0_0_0": {
+      "n_pairs": 378873,
+      "n_spurious_pairs": 28347,
+      "spurious_pair_flagged_frac": 0.5682788302113099,
+      "pairgrad_mean_truth_all": 5.621079921722412,
+      "pairgrad_mean_naive_all": 4.0939106941223145,
+      "pairgrad_mean_truth_certpairs": 4.9558186531066895,
+      "pairgrad_mean_recon_certpairs": 2.075190305709839
+    },
+    "Ti64BisQue_w0_0_0": {
+      "n_pairs": 379008,
+      "n_spurious_pairs": 106141,
+      "spurious_pair_flagged_frac": 0.730999331078471,
+      "pairgrad_mean_truth_all": 4.37082576751709,
+      "pairgrad_mean_naive_all": 14.516674995422363,
+      "pairgrad_mean_truth_certpairs": 3.4059808254241943,
+      "pairgrad_mean_recon_certpairs": 7.332481384277344
+    }
+  },
+  "summary": {
+    "spurious_pair_flagged_mean": 0.43508571393465506,
+    "spurious_pair_flagged_pooled": 0.5368441639896321,
+    "total_spurious_pairs": 444833,
+    "grad_inflation_naive": 0.9953188515813322,
+    "grad_ratio_certified_pairs": 0.7388662940500449
+  },
+  "definitions": {
+    "spurious pair": "recon neighbor-pair misorientation >=10deg while truth <5deg",
+    "flagged": "at least one endpoint outside certified set"
+  }
+}

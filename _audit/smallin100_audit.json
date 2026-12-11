@@ -1,0 +1,366 @@
+{
+  "source": "https://dream3d.bluequartz.net/Data/SmallIN100.zip",
+  "tutorial": "https://dream3d.bluequartz.net/Help/2_Tutorials/EBSDReconstruction/",
+  "use": "public AFRL teaching sample distributed by DREAM.3D; archival files are not redistributed here",
+  "material": "Ni-based IN100, indexed cubic Ni phase",
+  "format": "TSL ANG Bunge Euler radians converted to unit quaternions (w,x,y,z)",
+  "indexing_rule": "ANG phase code 0 with nonnegative confidence is indexed single-phase Ni",
+  "raw_shape_zyx": [
+    117,
+    201,
+    189
+  ],
+  "represented_shape_zyx": [
+    64,
+    80,
+    80
+  ],
+  "spacing_um_zyx": [
+    null,
+    0.25,
+    0.25
+  ],
+  "section_numbers_inclusive": [
+    20,
+    83
+  ],
+  "crop_yx": [
+    [
+      60,
+      140
+    ],
+    [
+      54,
+      134
+    ]
+  ],
+  "additional_alignment": null,
+  "invalid_fraction": 0.00018798828124999556,
+  "derived_grains": 404,
+  "compressed_payload_bytes": 50652863,
+  "archive_bytes": 93660753,
+  "processed_size_bytes": 6002243,
+  "processed_sha256": "99298e82ae4163ef4ce970696e7ede74e657924527c84ccace795502e7e3fc8e",
+  "members": [
+    {
+      "name": "SmallIN100/Slice_20.ang",
+      "zip_crc32": "73081d79",
+      "sha256": "2472d997d548fa293863910f701f4e87e6a84ff37690e8488c936c6bfdf7dcef"
+    },
+    {
+      "name": "SmallIN100/Slice_21.ang",
+      "zip_crc32": "4d23ca94",
+      "sha256": "39175135bf4d7ec1bb4b498a602ee322320cfea00914c8619239a9dfce7c7d5e"
+    },
+    {
+      "name": "SmallIN100/Slice_22.ang",
+      "zip_crc32": "9601be3c",
+      "sha256": "11825141da98e16bcbff7172bdd5978547379de0d9fb0e6df6c4c00235bbe5f1"
+    },
+    {
+      "name": "SmallIN100/Slice_23.ang",
+      "zip_crc32": "ed5a4ced",
+      "sha256": "1ef5ba61210bd16d9ba968aa442a59e2393cc53f04ac8f993af9d2ea86bb40bc"
+    },
+    {
+      "name": "SmallIN100/Slice_24.ang",
+      "zip_crc32": "9b52d4fb",
+      "sha256": "5d23aad6316ed92ddfb3c78cd2f2437f0092feac22b0f22479c3838ae9325a00"
+    },
+    {
+      "name": "SmallIN100/Slice_25.ang",
+      "zip_crc32": "0ee32de5",
+      "sha256": "cb0d04e8aeeae4cda9728f3b0d0baf84a5602f590c5aef867a81833b0184cfa8"
+    },
+    {
+      "name": "SmallIN100/Slice_26.ang",
+      "zip_crc32": "3389c455",
+      "sha256": "84b3cba0468430217aad0b38afbce0c3e828d98bbfe43c95e24b7bb1bdf60fcf"
+    },
+    {
+      "name": "SmallIN100/Slice_27.ang",
+      "zip_crc32": "16ffea43",
+      "sha256": "243ff5f54a0ad93b1d61e2da3351ce1031dfdc438f9de97449e446dd4ac327e4"
+    },
+    {
+      "name": "SmallIN100/Slice_28.ang",
+      "zip_crc32": "0cac5fac",
+      "sha256": "991355cbe9aabeca823081efc4d8e86dd78ae494757e67aafd0d4b0bd332974e"
+    },
+    {
+      "name": "SmallIN100/Slice_29.ang",
+      "zip_crc32": "664c0e9b",
+      "sha256": "54abdd043cc2d3a4bb969f7aaca3928062b839e5e30838471a785f930820b25e"
+    },
+    {
+      "name": "SmallIN100/Slice_30.ang",
+      "zip_crc32": "07770e48",
+      "sha256": "7c9552b27c4723918afadd7396d9b37af6e2d4a91a0a046d915a0844046574d2"
+    },
+    {
+      "name": "SmallIN100/Slice_31.ang",
+      "zip_crc32": "0c09b02c",
+      "sha256": "69f0f84c52f3ef094174aff933bd35a21453a1e7285c8ff40070cb49ed244f7c"
+    },
+    {
+      "name": "SmallIN100/Slice_32.ang",
+      "zip_crc32": "6f06853a",
+      "sha256": "0abc4c6a372ac221931463455cf0fad5292fde5d6c3b640e4ffd51bd388e1a05"
+    },
+    {
+      "name": "SmallIN100/Slice_33.ang",
+      "zip_crc32": "237233c8",
+      "sha256": "ebcbb9fa0b480abeeed1ab164c74d9e68fe710461d7c18e5d85d6be18b47db2e"
+    },
+    {
+      "name": "SmallIN100/Slice_34.ang",
+      "zip_crc32": "b5cb6993",
+      "sha256": "6a8136ff308d0399b4a4bbaa2fb285a03119257de3912640593bbf6e3eac094f"
+    },
+    {
+      "name": "SmallIN100/Slice_35.ang",
+      "zip_crc32": "0339cf76",
+      "sha256": "b6db4f633c901f44b9ad65072901980ae92739d2cad7b58e150403591575b542"
+    },
+    {
+      "name": "SmallIN100/Slice_36.ang",
+      "zip_crc32": "eed3806f",
+      "sha256": "7c4cbed4c3bac1813f40443133eae83f64aeb6ae31601e90bd4ee1ab734534d5"
+    },
+    {
+      "name": "SmallIN100/Slice_37.ang",
+      "zip_crc32": "7488088f",
+      "sha256": "e88cfb51cc193822bc4a5b1008ba2c7b5d7bcd7d41fe485114b152d8caef400d"
+    },
+    {
+      "name": "SmallIN100/Slice_38.ang",
+      "zip_crc32": "5b40e8a0",
+      "sha256": "9ec7f5f8a67233e8ed75557236086db73a572306617ab171b15bc58f244d05c1"
+    },
+    {
+      "name": "SmallIN100/Slice_39.ang",
+      "zip_crc32": "6aae1dc1",
+      "sha256": "17bc23f9820ba31ccb7ecee0a4b6c29c7deb386e032144fab5e47628b8a74e37"
+    },
+    {
+      "name": "SmallIN100/Slice_40.ang",
+      "zip_crc32": "f9306abf",
+      "sha256": "d38eb9c326add1850bf9053a075e64847a449cf4aff5934e13d0f6673b3a31ea"
+    },
+    {
+      "name": "SmallIN100/Slice_41.ang",
+      "zip_crc32": "c07bcfd4",
+      "sha256": "3d37c471d86d0bed896faa479355d858e90e64bad1ba67d2814957cae086ac81"
+    },
+    {
+      "name": "SmallIN100/Slice_42.ang",
+      "zip_crc32": "023ee149",
+      "sha256": "58f1f6704b13d759d8505db515932706158e14bf697022f721cdbe204174773b"
+    },
+    {
+      "name": "SmallIN100/Slice_43.ang",
+      "zip_crc32": "c4f23665",
+      "sha256": "510a573f1248a8dc652297708da3fd8612e6ab189a675b3da56488c251f26aac"
+    },
+    {
+      "name": "SmallIN100/Slice_44.ang",
+      "zip_crc32": "9c798b19",
+      "sha256": "7bbb6d6026c900529dc920476da202238ee424bc348c655a20a070bf58e5fc29"
+    },
+    {
+      "name": "SmallIN100/Slice_45.ang",
+      "zip_crc32": "cd9220ad",
+      "sha256": "9fccacbbca64c10a4b520532d3fa8d959ace8bd610b832f75cc2013fa14a3c65"
+    },
+    {
+      "name": "SmallIN100/Slice_46.ang",
+      "zip_crc32": "b5c5d3e9",
+      "sha256": "3ddcfa7d8dfc1a596e3664db99b35187d2029cee5b697eeb31d1ef7125d61052"
+    },
+    {
+      "name": "SmallIN100/Slice_47.ang",
+      "zip_crc32": "acf5ebf0",
+      "sha256": "e905a119df965023f8599a58060854fb4d67b6a90fa1524322a500c619f1a9be"
+    },
+    {
+      "name": "SmallIN100/Slice_48.ang",
+      "zip_crc32": "77258ee1",
+      "sha256": "96cf4f32fd91577877dd7291ad9ba84f851dbe4e5fb11da2371cc564adea3952"
+    },
+    {
+      "name": "SmallIN100/Slice_49.ang",
+      "zip_crc32": "f972f88c",
+      "sha256": "c7171d09633d72251000da37900132bc8147b49793a26f74819a6ccf899db644"
+    },
+    {
+      "name": "SmallIN100/Slice_50.ang",
+      "zip_crc32": "6f543995",
+      "sha256": "2bd797761973d5c935b6a42aa077a074b08782d2082fe46f7327529a701231e7"
+    },
+    {
+      "name": "SmallIN100/Slice_51.ang",
+      "zip_crc32": "300750c1",
+      "sha256": "ff924b2b4d22c1353a5da3393c8a4982ea7d331ec793710674cd4c2ee39db269"
+    },
+    {
+      "name": "SmallIN100/Slice_52.ang",
+      "zip_crc32": "0a8da88a",
+      "sha256": "1e0dbc0ee0d495f3cb8bccd4553ffca4a5b377726a4862403dc2e25ed19f2143"
+    },
+    {
+      "name": "SmallIN100/Slice_53.ang",
+      "zip_crc32": "b36d4d4f",
+      "sha256": "bc8957f0c2a6cc125a82abcddad5db659d62c7b32165bf1bee6c36d39a99bb01"
+    },
+    {
+      "name": "SmallIN100/Slice_54.ang",
+      "zip_crc32": "c41cd4f4",
+      "sha256": "cbbb4faec0891c20d77965c065be705a598fb625968d261f5b1df18538c4ea40"
+    },
+    {
+      "name": "SmallIN100/Slice_55.ang",
+      "zip_crc32": "e7fc3546",
+      "sha256": "1e7581ad4068ed66e1eb41897cab0eb1b77573f97325a9ce40d4e9c7735f0689"
+    },
+    {
+      "name": "SmallIN100/Slice_56.ang",
+      "zip_crc32": "a50738b5",
+      "sha256": "5f265d017acd053a16ffb3bd5214073ae979f7e0a91779a450bab6119f25d165"
+    },
+    {
+      "name": "SmallIN100/Slice_57.ang",
+      "zip_crc32": "d18edb81",
+      "sha256": "705addc24ea2c4aec22142baed408cdab581535e970ffc11753b428d82c29700"
+    },
+    {
+      "name": "SmallIN100/Slice_58.ang",
+      "zip_crc32": "40d0f73b",
+      "sha256": "0993486072c8dea8472cb0c55ff02a558fc93b9de1d2bff98ffc58a433410a3a"
+    },
+    {
+      "name": "SmallIN100/Slice_59.ang",
+      "zip_crc32": "707c3a71",
+      "sha256": "9727e391ee7d63d31d6665e299467b5a1605280c49d6c387b58429027490d9c8"
+    },
+    {
+      "name": "SmallIN100/Slice_60.ang",
+      "zip_crc32": "061ad0f2",
+      "sha256": "2ffcb0fbbf9039560506dcf5b7d334a2ae33491247fd944da88a522b4d979aa3"
+    },
+    {
+      "name": "SmallIN100/Slice_61.ang",
+      "zip_crc32": "ec0bfbb3",
+      "sha256": "f579ddea12cf2a163c9b10c9167c8362aa70d6e7d854d09a5dba0922d2bb102c"
+    },
+    {
+      "name": "SmallIN100/Slice_62.ang",
+      "zip_crc32": "3fbdfb06",
+      "sha256": "19181353c07d6ea325e04c09a25c2fa16399308f2d07fa1e17e205ec7e01ab3d"
+    },
+    {
+      "name": "SmallIN100/Slice_63.ang",
+      "zip_crc32": "517f0532",
+      "sha256": "ac948d0bd3b2f48d5afbc70ddeee5f6796561c44c22f3c7830789b07a0c9391d"
+    },
+    {
+      "name": "SmallIN100/Slice_64.ang",
+      "zip_crc32": "f225989d",
+      "sha256": "269bbadc2d5a45cbb97ecbb55b667f4b8aaacfe2920369a43934562072f19aa8"
+    },
+    {
+      "name": "SmallIN100/Slice_65.ang",
+      "zip_crc32": "ea3e6dc7",
+      "sha256": "0263ca64a5cfb266d6f7600dd737e12cd8abddbc38664e18995049bc85ed7b67"
+    },
+    {
+      "name": "SmallIN100/Slice_66.ang",
+      "zip_crc32": "88d8408e",
+      "sha256": "e40e6347ec0ed5ffdbaea58180d7f7a255577a4f292a6d903365a1ba2d155157"
+    },
+    {
+      "name": "SmallIN100/Slice_67.ang",
+      "zip_crc32": "1680a4c4",
+      "sha256": "b9ad27b62c23cfddd90318c5b03b65b26692bc14f0476a7b5da3fd5f2a218f85"
+    },
+    {
+      "name": "SmallIN100/Slice_68.ang",
+      "zip_crc32": "008aeecf",
+      "sha256": "27270f966bb4de9e8ba7ed5ab29e730115f5a2c33b8098bf74921d55ec7b3254"
+    },
+    {
+      "name": "SmallIN100/Slice_69.ang",
+      "zip_crc32": "2dc6d939",
+      "sha256": "17ea6a304d0fa62554cdd717385864cb557ffdfb5ace4b6b2c4555ca9fdf8797"
+    },
+    {
+      "name": "SmallIN100/Slice_70.ang",
+      "zip_crc32": "f3837382",
+      "sha256": "19c096b3d975e2aa042ab4a3be72bd831fbeb4d5e81fc5ad7779b4715f28041a"
+    },
+    {
+      "name": "SmallIN100/Slice_71.ang",
+      "zip_crc32": "6bbfb67f",
+      "sha256": "341e3eebba1a68b9fc304d94198a34de98d68b149122635a278e90f698a37660"
+    },
+    {
+      "name": "SmallIN100/Slice_72.ang",
+      "zip_crc32": "4dc19676",
+      "sha256": "747f23a94c801203b014656d339e94d9d92307442eda50fe26be3c5c7d07e919"
+    },
+    {
+      "name": "SmallIN100/Slice_73.ang",
+      "zip_crc32": "e492fac3",
+      "sha256": "54f4f1669ae94069e8fb03eacd1d5caaa3da7b78afd2c16a8444dd7d475eaa55"
+    },
+    {
+      "name": "SmallIN100/Slice_74.ang",
+      "zip_crc32": "611329ba",
+      "sha256": "15bc1f48a0433eb40102041b608fc40712d900a1bcd44c5cd1c27cd105c4de6c"
+    },
+    {
+      "name": "SmallIN100/Slice_75.ang",
+      "zip_crc32": "bcd846bd",
+      "sha256": "f3cbbb1a7ab31c922cafa683a1abde0ff98574d0b49d6f8c7bd90202fd25b864"
+    },
+    {
+      "name": "SmallIN100/Slice_76.ang",
+      "zip_crc32": "185b7175",
+      "sha256": "c6484a7e869c459840979af59b67e252e6242848ec653e18ee681f8ca3cab3a2"
+    },
+    {
+      "name": "SmallIN100/Slice_77.ang",
+      "zip_crc32": "12e06d78",
+      "sha256": "62811716d7312ae8c03e3ef01a2f5bb56655ae8d1126c88ca03596d6da779ed6"
+    },
+    {
+      "name": "SmallIN100/Slice_78.ang",
+      "zip_crc32": "16f0ebc6",
+      "sha256": "7d34f18e352098f71f1d50facd69bad63aa609aba77df50c9e6906cc107cc84c"
+    },
+    {
+      "name": "SmallIN100/Slice_79.ang",
+      "zip_crc32": "48af0b79",
+      "sha256": "df05c2e384f09a7c19213b97ccbfed0bd581805a606c7df5519832238d44eec6"
+    },
+    {
+      "name": "SmallIN100/Slice_80.ang",
+      "zip_crc32": "b3f763c2",
+      "sha256": "c7cfd7cb3ec81168f7f2c73098120324c48e465060d920911807196f91d85ec1"
+    },
+    {
+      "name": "SmallIN100/Slice_81.ang",
+      "zip_crc32": "e9e20ea7",
+      "sha256": "9423d1c1a742ab1000b5bc8d568a0a6db7cce1a13941cabe81df30ae4e504b1c"
+    },
+    {
+      "name": "SmallIN100/Slice_82.ang",
+      "zip_crc32": "19851019",
+      "sha256": "610b47801a79d137825b84168b4c9bc8694afd57b5f165ff6f2d85be2c1a94b7"
+    },
+    {
+      "name": "SmallIN100/Slice_83.ang",
+      "zip_crc32": "99324c2b",
+      "sha256": "4ff1811d7256e7a07a3d913beea072093e557865677b9ee370e6bc4b02bb680d"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "material": "AZ80 Mg-Al-Zn, matrix with discontinuous precipitation of Mg17Al12",
+  "paper_doi": "10.1016/j.scriptamat.2022.115265",
+  "publisher_segmentation_doi": "10.5281/zenodo.7112791",
+  "publisher_raw_data_doi": "10.5281/zenodo.7108545",
+  "license": "CC BY 4.0",
+  "published_segmentation_url": "https://zenodo.org/records/7112791/files/3D_dataset.dream3d?download=1",
+  "local_path": "data/raw/az80_7112791_dataset.dream3d",
+  "bytes": 16663958,
+  "archive_md5": "8fc89970c89aa4eb5b975bdeee2199b8",
+  "sha256": "233a5f7240b63d21eb853edef65396ec5b97d0ca0f92781f491e5a166fa66535",
+  "source_data_nature": "Measured PFIB-SEM stack, binarized and registered by the source authors. Foreground thresholding is a source of bias.",
+  "dataset_path": "DataContainers/ImageDataContainer/CellData/ImageData",
+  "native_shape_zyx": [66, 492, 513],
+  "spacing_xyz_nm": [26.68, 26.68, 200.0],
+  "label_counts": {"0": 13696167, "255": 2961969},
+  "source_mask": "No separate valid-material or crystal-orientation mask is provided in the visualisation volume.",
+  "source_crystal_orientations": "The separate raw EBSD archive has 166 CTF members. Headers 1, 42, 84, 126 and 166 list Mg as the only indexed phase, with 0.6 micrometre xy sampling. Those files were not used as precipitate or grain ground truth.",
+  "role": "Independent phase-geometry validation, from one physical specimen. The source paper identifies the region of interest as lying within one grain. No three-dimensional grain labels or voxel orientations are taken from the visualisation file."
+}

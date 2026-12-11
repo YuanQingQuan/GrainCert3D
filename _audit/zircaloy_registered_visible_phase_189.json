@@ -1,0 +1,80 @@
+{
+  "source_doi": "10.5281/zenodo.3785085",
+  "survey_sha256": "eb53fe4f371be2a7e4b2b5cc0b05daa4bc57ac065048d0ec86b824e302d40deb",
+  "keep": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    48,
+    52,
+    56,
+    60,
+    63
+  ],
+  "raw_exposed_ctf_layers": [
+    189,
+    193,
+    197,
+    201,
+    205,
+    209,
+    213,
+    217,
+    221,
+    225,
+    229,
+    233,
+    237,
+    241,
+    245,
+    249,
+    252
+  ],
+  "phase_ids": {
+    "unknown": 0,
+    "alpha": 1,
+    "beta": 2
+  },
+  "visible_range_bytes_in_this_run": 37258147,
+  "windows": [
+    {
+      "origin_yx": [
+        8,
+        200
+      ],
+      "phase_volume": "data\\processed\\Zircaloy4Nb_phase_visible_189_8_200.npz",
+      "phase_volume_sha256": "465f5943efd177b3c626da39b7b27f742ef5ffe2eb9fe9b2414ff3e4039c811b",
+      "orientation_volume": "data\\processed\\Zircaloy4Nb_beta_visible_189_8_200.npz",
+      "orientation_volume_sha256": "d8ebc58cd8a94a4534f54b674df26418dc155289ca78da6745625f54828dec21",
+      "visible_counts_0_1_2": [
+        3571,
+        9617,
+        56444
+      ]
+    },
+    {
+      "origin_yx": [
+        200,
+        200
+      ],
+      "phase_volume": "data\\processed\\Zircaloy4Nb_phase_visible_189_200_200.npz",
+      "phase_volume_sha256": "a9d8b922828052d6f1a204889c60695c28f25608ae99f40f82ee26a69c41e1a5",
+      "orientation_volume": "data\\processed\\Zircaloy4Nb_beta_visible_189_200_200.npz",
+      "orientation_volume_sha256": "5001dd12385cd69bc1f4cf527e4317749e7b3a84f2e7351899f881a2478498ea",
+      "visible_counts_0_1_2": [
+        2981,
+        9892,
+        56759
+      ]
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "BeladiFerrite": {
+    "pooled": {
+      "coverage": 0.9152096146387412,
+      "singleton_frac": 0.9075031686336437,
+      "mean_set_size": 1.1387452470495345,
+      "certified_precision": 0.9065673947024107,
+      "shell_error_rate": 0.5057211450713914,
+      "auroc": 0.8700005584711812,
+      "brier": 0.08833473674196501,
+      "logloss": 0.2814071142631782,
+      "base_rate": 0.8684319853782654,
+      "precision_at_10pct": 0.9988139271736145,
+      "error_capture_bottom10pct": 0.4980087876319885,
+      "n_windows": 12,
+      "n_rows": 2310144
+    },
+    "per_window": {
+      "BeladiFerrite_w0_0_0": {
+        "coverage": 0.9152468417553191,
+        "singleton_frac": 0.9521484375,
+        "mean_set_size": 1.07177734375,
+        "certified_precision": 0.910987452264048,
+        "shell_error_rate": 0.4946808510638298,
+        "auroc": 0.8572489506032287,
+        "brier": 0.08012865738395632,
+        "logloss": 0.28465797734884635,
+        "base_rate": 0.8915755748748779,
+        "precision_at_10pct": 0.9961560368537903,
+        "error_capture_bottom10pct": 0.446678102016449,
+        "n_rows": 192512
+      },
+      "BeladiFerrite_w0_0_64": {
+        "coverage": 0.9422997007978723,
+        "singleton_frac": 0.9456709192154256,
+        "mean_set_size": 1.0814936211768615,
+        "certified_precision": 0.9389848011293415,
+        "shell_error_rate": 0.5094177263600727,
+        "auroc": 0.9129778322399787,
+        "brier": 0.05829385578492325,
+        "logloss": 0.1883334296820021,
+        "base_rate": 0.914623498916626,
+        "precision_at_10pct": 1.0,
+        "error_capture_bottom10pct": 0.44730144739151,
+        "n_rows": 192512
+      },
+      "BeladiFerrite_w0_0_128": {
+        "coverage": 0.9411828873005319,
+        "singleton_frac": 0.9493122506648937,
+        "mean_set_size": 1.0760316240026595,
+        "certified_precision": 0.9380423957888747,
+        "shell_error_rate": 0.4661815945890551,
+        "auroc": 0.9054294730637217,
+        "brier": 0.05911556412354523,
+        "logloss": 0.19451687077735522,
+        "base_rate": 0.917553186416626,
+        "precision_at_10pct": 1.0,
+        "error_capture_bottom10pct": 0.4271466135978699,
+        "n_rows": 192512
+      },
+      "BeladiFerrite_w0_64_0": {
+        "coverage": 0.905044880319149,
+        "singleton_frac": 0.9205452127659575,
+        "mean_set_size": 1.1191821808510638,
+        "certified_precision": 0.8968490429758036,
+        "shell_error_rate": 0.5187630753138075,
+        "auroc": 0.8615849764810776,
+        "brier": 0.09313966691159915,
+        "logloss": 0.29983449709010934,
+        "base_rate": 0.8638266921043396,
+        "precision_at_10pct": 0.999376654624939,
+        "error_capture_bottom10pct": 0.5009090304374695,
+        "n_rows": 192512
+      },
+      "BeladiFerrite_w0_64_64": {
+        "coverage": 0.9263941988031915,
+        "singleton_frac": 0.9220464178856383,
+        "mean_set_size": 1.1169303731715425,
+        "certified_precision": 0.9201712627813301,
+        "shell_error_rate": 0.5075631372026388,
+        "auroc": 0.8912268469586158,
+        "brier": 0.07526509586811261,
+        "logloss": 0.2396475623925354,
+        "base_rate": 0.886827826499939,
+        "precision_at_10pct": 1.0,
+        "error_capture_bottom10pct": 0.4844423532485962,
+        "n_rows": 192512
+      },
+      "BeladiFerrite_w0_64_128": {
+        "coverage": 0.9075953706781915,
+        "singleton_frac": 0.9013412150930851,
+        "mean_set_size": 1.1479881773603724,
+        "certified_precision": 0.8974809675021179,
+        "shell_error_rate": 0.49981572158163534,
+        "auroc": 0.8549980644015721,
+        "brier": 0.09626517713770617,
+        "logloss": 0.3108791375597115,
+        "base_rate": 0.8582841753959656,
+        "precision_at_10pct": 0.9974027276039124,
+        "error_capture_bottom10pct": 0.4984676241874695,
+        "n_rows": 192512
+      },
+      "BeladiFerrite_w0_128_0": {
+        "coverage": 0.9074083693484043,
+        "singleton_frac": 0.8879186751994681,
+        "mean_set_size": 1.1681219872007977,
+        "certified_precision": 0.8957205955480153,
+        "shell_error_rate": 0.5202762200491264,
+        "auroc": 0.8594000658803962,
+        "brier": 0.09848203618661507,
+        "logloss": 0.3085453958645928,
+        "base_rate": 0.8490951061248779,
+        "precision_at_10pct": 1.0,
+        "error_capture_bottom10pct": 0.5301023721694946,
+        "n_rows": 192512
+      },
+      "BeladiFerrite_w0_128_64": {
+        "coverage": 0.906753864694149,
+        "singleton_frac": 0.8920534823803191,
+        "mean_set_size": 1.1619197764295213,
+        "certified_precision": 0.8954702412493959,
+        "shell_error_rate": 0.516240796881767,
+        "auroc": 0.8599681634778196,
+        "brier": 0.09807369026921262,
+        "logloss": 0.3076570912650437,
+        "base_rate": 0.8510274887084961,
+        "precision_at_10pct": 0.9996364116668701,
+        "error_capture_bottom10pct": 0.5239208340644836,
+        "n_rows": 192512
+      },
+      "BeladiFerrite_w0_128_128": {
+        "coverage": 0.916732463430851,
+        "singleton_frac": 0.9039072888962766,
+        "mean_set_size": 1.144139066655585,
+        "certified_precision": 0.907880445713826,
+        "shell_error_rate": 0.5047299854046164,
+        "auroc": 0.875882015399027,
+        "brier": 0.08764782509393937,
+        "logloss": 0.2730440644524122,
+        "base_rate": 0.8682315945625305,
+        "precision_at_10pct": 1.0,
+        "error_capture_bottom10pct": 0.5019998550415039,
+        "n_rows": 192512
+      },
+      "BeladiFerrite_w0_192_0": {
+        "coverage": 0.9066811419547872,
+        "singleton_frac": 0.8844331781914894,
+        "mean_set_size": 1.173350232712766,
+        "certified_precision": 0.8944873842973265,
+        "shell_error_rate": 0.5045397339086659,
+        "auroc": 0.8607554487735308,
+        "brier": 0.09952527575086365,
+        "logloss": 0.3078889868165224,
+        "base_rate": 0.8483731150627136,
+        "precision_at_10pct": 1.0,
+        "error_capture_bottom10pct": 0.5155576467514038,
+        "n_rows": 192512
+      },
+      "BeladiFerrite_w0_192_64": {
+        "coverage": 0.9029463098404256,
+        "singleton_frac": 0.8656291555851063,
+        "mean_set_size": 1.2015562666223405,
+        "certified_precision": 0.8878807517822424,
+        "shell_error_rate": 0.5086206896551724,
+        "auroc": 0.8485821373634201,
+        "brier": 0.10726687896780714,
+        "logloss": 0.33238460194916025,
+        "base_rate": 0.8346025347709656,
+        "precision_at_10pct": 0.999584436416626,
+        "error_capture_bottom10pct": 0.5314528942108154,
+        "n_rows": 192512
+      },
+      "BeladiFerrite_w0_192_128": {
+        "coverage": 0.9042293467420213,
+        "singleton_frac": 0.8650317902260638,
+        "mean_set_size": 1.2024523146609043,
+        "certified_precision": 0.8892865506908707,
+        "shell_error_rate": 0.4969018204210445,
+        "auroc": 0.8481018203145361,
+        "brier": 0.10681311742529967,
+        "logloss": 0.32949575595984765,
+        "base_rate": 0.8371633887290955,
+        "precision_at_10pct": 1.0,
+        "error_capture_bottom10pct": 0.5198171138763428,
+        "n_rows": 192512
+      }
+    }
+  },
+  "SmallIN100": {
+    "pooled": {
+      "coverage": 0.8703540144847722,
+      "singleton_frac": 0.8732790240962603,
+      "mean_set_size": 1.1900814638556094,
+      "certified_precision": 0.8515411661817988,
+      "shell_error_rate": 0.5247427329752777,
+      "auroc": 0.8191875054784693,
+      "brier": 0.1298849005721172,
+      "logloss": 0.4147209885679614,
+      "base_rate": 0.8038581013679504,
+      "precision_at_10pct": 0.9983373880386353,
+      "error_capture_bottom10pct": 0.5385774374008179,
+      "n_windows": 1,
+      "n_rows": 192478
+    },
+    "per_window": {
+      "SmallIN100_w0_0_0": {
+        "coverage": 0.8703540144847722,
+        "singleton_frac": 0.8732790240962603,
+        "mean_set_size": 1.1900814638556094,
+        "certified_precision": 0.8515411661817988,
+        "shell_error_rate": 0.5247427329752777,
+        "auroc": 0.8191875054784693,
+        "brier": 0.1298849005721172,
+        "logloss": 0.4147209885679614,
+        "base_rate": 0.8038581013679504,
+        "precision_at_10pct": 0.9983373880386353,
+        "error_capture_bottom10pct": 0.5385774374008179,
+        "n_rows": 192478
+      }
+    }
+  },
+  "AA6014_IA_interior": {
+    "pooled": {
+      "coverage": 0.9833870374586274,
+      "singleton_frac": 0.9729716477242877,
+      "mean_set_size": 1.0405425284135685,
+      "certified_precision": 0.9829255430204681,
+      "shell_error_rate": 0.4671180510561099,
+      "auroc": 0.9628931337186591,
+      "brier": 0.021622329828759553,
+      "logloss": 0.07501949155563399,
+      "base_rate": 0.9707615971565247,
+      "precision_at_10pct": 1.0,
+      "error_capture_bottom10pct": 0.2558972239494324,
+      "n_windows": 6,
+      "n_rows": 1142060
+    },
+    "per_window": {
+      "AA6014_IA_interior_w0_0_0": {
+        "coverage": 0.9837225166605447,
+        "singleton_frac": 0.9724563152647321,
+        "mean_set_size": 1.0413155271029018,
+        "certified_precision": 0.983261476033477,
+        "shell_error_rate": 0.4757096589826634,
+        "auroc": 0.9666751538753637,
+        "brier": 0.021275275902167386,
+        "logloss": 0.07294058323900854,
+        "base_rate": 0.9706197381019592,
+        "precision_at_10pct": 1.0,
+        "error_capture_bottom10pct": 0.2600094676017761,
+        "n_rows": 190570
+      },
+      "AA6014_IA_interior_w0_0_64": {
+        "coverage": 0.9817817501120515,
+        "singleton_frac": 0.9675498958580505,
+        "mean_set_size": 1.0486751562129242,
+        "certified_precision": 0.9811707386193328,
+        "shell_error_rate": 0.48326291842703933,
+        "auroc": 0.9637762037809828,
+        "brier": 0.02445630281558089,
+        "logloss": 0.08392281861361056,
+        "base_rate": 0.9660997986793518,
+        "precision_at_10pct": 1.0,
+        "error_capture_bottom10pct": 0.2845918536186218,
+        "n_rows": 189645
+      },
+      "AA6014_IA_interior_w0_0_128": {
+        "coverage": 0.9842653021514254,
+        "singleton_frac": 0.9714756012263809,
+        "mean_set_size": 1.0427865981604287,
+        "certified_precision": 0.983803301051811,
+        "shell_error_rate": 0.45483038348082594,
+        "auroc": 0.9692543538936238,
+        "brier": 0.021204560705919764,
+        "logloss": 0.07250278068098717,
+        "base_rate": 0.9712915420532227,
+        "precision_at_10pct": 1.0,
+        "error_capture_bottom10pct": 0.26042598485946655,
+        "n_rows": 190153
+      },
+      "AA6014_IA_interior_w0_0_192": {
+        "coverage": 0.9826243479538609,
+        "singleton_frac": 0.9691950838082644,
+        "mean_set_size": 1.0462073742876035,
+        "certified_precision": 0.9820720798769791,
+        "shell_error_rate": 0.4626916524701874,
+        "auroc": 0.9659846133140345,
+        "brier": 0.023276891885880762,
+        "logloss": 0.07951572932259891,
+        "base_rate": 0.9683711528778076,
+        "precision_at_10pct": 1.0,
+        "error_capture_bottom10pct": 0.27683025598526,
+        "n_rows": 190554
+      },
+      "AA6014_IA_interior_w0_0_256": {
+        "coverage": 0.9869132200614984,
+        "singleton_frac": 0.9777566719489542,
+        "mean_set_size": 1.0333649920765686,
+        "certified_precision": 0.9866155043335927,
+        "shell_error_rate": 0.4668553904222694,
+        "auroc": 0.9735166157974506,
+        "brier": 0.01762907712441093,
+        "logloss": 0.062428160350453954,
+        "base_rate": 0.9765288233757019,
+        "precision_at_10pct": 1.0,
+        "error_capture_bottom10pct": 0.21991920471191406,
+        "n_rows": 190574
+      },
+      "AA6014_IA_interior_w0_0_320": {
+        "coverage": 0.9810090048487647,
+        "singleton_frac": 0.9793665120379506,
+        "mean_set_size": 1.0309502319430741,
+        "certified_precision": 0.9806088987954906,
+        "shell_error_rate": 0.45422177009155645,
+        "auroc": 0.9428000143827182,
+        "brier": 0.02190494372417607,
+        "logloss": 0.07884534786944877,
+        "base_rate": 0.9716368317604065,
+        "precision_at_10pct": 1.0,
+        "error_capture_bottom10pct": 0.22307932376861572,
+        "n_rows": 190564
+      }
+    }
+  },
+  "AA6014_NoIA": {
+    "pooled": {
+      "coverage": 0.9757291997702406,
+      "singleton_frac": 0.9752120438121895,
+      "mean_set_size": 1.0371819342817157,
+      "certified_precision": 0.9751122841603937,
+      "shell_error_rate": 0.44648829431438125,
+      "auroc": 0.9392840077018896,
+      "brier": 0.02713986524095987,
+      "logloss": 0.09446184864678918,
+      "base_rate": 0.9646616578102112,
+      "precision_at_10pct": 1.0,
+      "error_capture_bottom10pct": 0.26262807846069336,
+      "n_windows": 3,
+      "n_rows": 506617
+    },
+    "per_window": {
+      "AA6014_NoIA_w0_0_0": {
+        "coverage": 0.9767510463977201,
+        "singleton_frac": 0.9737510018701576,
+        "mean_set_size": 1.0393734971947635,
+        "certified_precision": 0.9761243340878433,
+        "shell_error_rate": 0.44804919423240036,
+        "auroc": 0.9328996772794573,
+        "brier": 0.027167025085859837,
+        "logloss": 0.09659647626955666,
+        "base_rate": 0.9649901986122131,
+        "precision_at_10pct": 0.9999443292617798,
+        "error_capture_bottom10pct": 0.2550373077392578,
+        "n_rows": 179664
+      },
+      "AA6014_NoIA_w0_0_64": {
+        "coverage": 0.9773304475843583,
+        "singleton_frac": 0.9737232613655693,
+        "mean_set_size": 1.039415107951646,
+        "certified_precision": 0.9767186907049448,
+        "shell_error_rate": 0.43348214285714287,
+        "auroc": 0.9388887124740233,
+        "brier": 0.026849812760240115,
+        "logloss": 0.0940946931005492,
+        "base_rate": 0.9659399390220642,
+        "precision_at_10pct": 1.0,
+        "error_capture_bottom10pct": 0.2545017600059509,
+        "n_rows": 170493
+      },
+      "AA6014_NoIA_w0_0_128": {
+        "coverage": 0.9728109420938259,
+        "singleton_frac": 0.9785120797647961,
+        "mean_set_size": 1.0322318803528057,
+        "certified_precision": 0.972213876079374,
+        "shell_error_rate": 0.46162998215348006,
+        "auroc": 0.9472692852937746,
+        "brier": 0.02742474489851608,
+        "logloss": 0.0924107283178118,
+        "base_rate": 0.9628914594650269,
+        "precision_at_10pct": 1.0,
+        "error_capture_bottom10pct": 0.2803911566734314,
+        "n_rows": 156460
+      }
+    }
+  },
+  "Zircaloy4Nb_beta": {
+    "pooled": {
+      "error": "no valid windows"
+    },
+    "per_window": {}
+  },
+  "Ti64BisQue": {
+    "pooled": {
+      "coverage": 0.934809258643617,
+      "singleton_frac": 0.5905138380984043,
+      "mean_set_size": 1.6142292428523934,
+      "certified_precision": 0.8896033637986999,
+      "shell_error_rate": 0.2848371833415788,
+      "auroc": 0.6905349263709541,
+      "brier": 0.1810172074208408,
+      "logloss": 0.532760488718775,
+      "base_rate": 0.8181723952293396,
+      "precision_at_10pct": 0.9550153017044067,
+      "error_capture_bottom10pct": 0.3939015865325928,
+      "n_windows": 1,
+      "n_rows": 192512
+    },
+    "per_window": {
+      "Ti64BisQue_w0_0_0": {
+        "coverage": 0.934809258643617,
+        "singleton_frac": 0.5905138380984043,
+        "mean_set_size": 1.6142292428523934,
+        "certified_precision": 0.8896033637986999,
+        "shell_error_rate": 0.2848371833415788,
+        "auroc": 0.6905349263709541,
+        "brier": 0.1810172074208408,
+        "logloss": 0.532760488718775,
+        "base_rate": 0.8181723952293396,
+        "precision_at_10pct": 0.9550153017044067,
+        "error_capture_bottom10pct": 0.3939015865325928,
+        "n_rows": 192512
+      }
+    }
+  },
+  "Al6016-T4": {
+    "error": "evaluation failed: Volume (250, 60, 110) cannot hold a disjoint 64^3 window"
+  },
+  "Al1050": {
+    "pooled": {
+      "coverage": 0.9685545373314216,
+      "singleton_frac": 0.9643673503314424,
+      "mean_set_size": 1.0534489745028364,
+      "certified_precision": 0.9673926510911314,
+      "shell_error_rate": 0.48957573990377606,
+      "auroc": 0.9252977084626108,
+      "brier": 0.03473030650781175,
+      "logloss": 0.12229053534969153,
+      "base_rate": 0.9511096477508545,
+      "precision_at_10pct": 0.9998961091041565,
+      "error_capture_bottom10pct": 0.3492129445075989,
+      "n_windows": 1,
+      "n_rows": 192492
+    },
+    "per_window": {
+      "Al1050_w0_0_0": {
+        "coverage": 0.9685545373314216,
+        "singleton_frac": 0.9643673503314424,
+        "mean_set_size": 1.0534489745028364,
+        "certified_precision": 0.9673926510911314,
+        "shell_error_rate": 0.48957573990377606,
+        "auroc": 0.9252977084626108,
+        "brier": 0.03473030650781175,
+        "logloss": 0.12229053534969153,
+        "base_rate": 0.9511096477508545,
+        "precision_at_10pct": 0.9998961091041565,
+        "error_capture_bottom10pct": 0.3492129445075989,
+        "n_rows": 192492
+      }
+    }
+  }
+}

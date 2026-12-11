@@ -1,0 +1,1250 @@
+[
+ {
+  "material": "PureIron",
+  "rate": 2,
+  "origin": [
+   0,
+   64,
+   0
+  ],
+  "unseen_frac": 0.0,
+  "mean_caliper_vox": 38.27942841507369,
+  "flow_deg": 2.5904970169067383,
+  "nearest_deg": 4.086935043334961,
+  "flow_seen": 2.5904970169067383,
+  "flow_unseen": null,
+  "contrib_unseen": 0.0
+ },
+ {
+  "material": "PureIron",
+  "rate": 2,
+  "origin": [
+   0,
+   64,
+   64
+  ],
+  "unseen_frac": 0.0,
+  "mean_caliper_vox": 40.98374091881805,
+  "flow_deg": 3.3376221656799316,
+  "nearest_deg": 4.557705402374268,
+  "flow_seen": 3.3376221656799316,
+  "flow_unseen": null,
+  "contrib_unseen": 0.0
+ },
+ {
+  "material": "PureIron",
+  "rate": 2,
+  "origin": [
+   0,
+   128,
+   64
+  ],
+  "unseen_frac": 0.0,
+  "mean_caliper_vox": 50.69176162812349,
+  "flow_deg": 1.5912951231002808,
+  "nearest_deg": 2.6501243114471436,
+  "flow_seen": 1.5912951231002808,
+  "flow_unseen": null,
+  "contrib_unseen": 0.0
+ },
+ {
+  "material": "PureIron",
+  "rate": 4,
+  "origin": [
+   0,
+   64,
+   0
+  ],
+  "unseen_frac": 0.0,
+  "mean_caliper_vox": 38.27942841507369,
+  "flow_deg": 3.7940499782562256,
+  "nearest_deg": 5.554105281829834,
+  "flow_seen": 3.7940499782562256,
+  "flow_unseen": null,
+  "contrib_unseen": 0.0
+ },
+ {
+  "material": "PureIron",
+  "rate": 4,
+  "origin": [
+   0,
+   64,
+   64
+  ],
+  "unseen_frac": 0.0005429661923697093,
+  "mean_caliper_vox": 40.98374091881805,
+  "flow_deg": 4.601309299468994,
+  "nearest_deg": 6.078275680541992,
+  "flow_seen": 4.594736576080322,
+  "flow_unseen": 16.70066261291504,
+  "contrib_unseen": 0.001970720710232854
+ },
+ {
+  "material": "PureIron",
+  "rate": 4,
+  "origin": [
+   0,
+   128,
+   64
+  ],
+  "unseen_frac": 0.0003175207976122696,
+  "mean_caliper_vox": 50.69176162812349,
+  "flow_deg": 1.8980931043624878,
+  "nearest_deg": 3.14507794380188,
+  "flow_seen": 1.8889737129211426,
+  "flow_unseen": 30.60943031311035,
+  "contrib_unseen": 0.005120471119880676
+ },
+ {
+  "material": "PureIron",
+  "rate": 8,
+  "origin": [
+   0,
+   64,
+   0
+  ],
+  "unseen_frac": 0.0002806268433331871,
+  "mean_caliper_vox": 38.27942841507369,
+  "flow_deg": 3.772219657897949,
+  "nearest_deg": 5.248467445373535,
+  "flow_seen": 3.7657899856567383,
+  "flow_unseen": 26.67975616455078,
+  "contrib_unseen": 0.0019847878720611334
+ },
+ {
+  "material": "PureIron",
+  "rate": 8,
+  "origin": [
+   0,
+   64,
+   64
+  ],
+  "unseen_frac": 0.0008989440829401119,
+  "mean_caliper_vox": 40.98374091881805,
+  "flow_deg": 4.394270420074463,
+  "nearest_deg": 5.668795108795166,
+  "flow_seen": 4.3846659660339355,
+  "flow_unseen": 15.068929672241211,
+  "contrib_unseen": 0.003082678886130452
+ },
+ {
+  "material": "PureIron",
+  "rate": 8,
+  "origin": [
+   0,
+   128,
+   64
+  ],
+  "unseen_frac": 0.0002704003547652212,
+  "mean_caliper_vox": 50.69176162812349,
+  "flow_deg": 1.9171780347824097,
+  "nearest_deg": 3.5511813163757324,
+  "flow_seen": 1.906287670135498,
+  "flow_unseen": 42.18156433105469,
+  "contrib_unseen": 0.005949322134256363
+ },
+ {
+  "material": "E309L",
+  "rate": 2,
+  "origin": [
+   0,
+   0,
+   0
+  ],
+  "unseen_frac": 0.0,
+  "mean_caliper_vox": 43.03950774164112,
+  "flow_deg": 1.0079991817474365,
+  "nearest_deg": 1.6327545642852783,
+  "flow_seen": 1.0079991817474365,
+  "flow_unseen": null,
+  "contrib_unseen": 0.0
+ },
+ {
+  "material": "E309L",
+  "rate": 2,
+  "origin": [
+   0,
+   0,
+   64
+  ],
+  "unseen_frac": 0.0,
+  "mean_caliper_vox": 48.90155230741838,
+  "flow_deg": 0.9057731628417969,
+  "nearest_deg": 1.482559084892273,
+  "flow_seen": 0.9057731628417969,
+  "flow_unseen": null,
+  "contrib_unseen": 0.0
+ },
+ {
+  "material": "E309L",
+  "rate": 4,
+  "origin": [
+   0,
+   0,
+   0
+  ],
+  "unseen_frac": 0.00011649377049560705,
+  "mean_caliper_vox": 43.03950774164112,
+  "flow_deg": 1.350640058517456,
+  "nearest_deg": 2.0715413093566895,
+  "flow_seen": 1.3494800329208374,
+  "flow_unseen": 11.307435989379883,
+  "contrib_unseen": 0.0009752752375788987
+ },
+ {
+  "material": "E309L",
+  "rate": 4,
+  "origin": [
+   0,
+   0,
+   64
+  ],
+  "unseen_frac": 0.0,
+  "mean_caliper_vox": 48.90155230741838,
+  "flow_deg": 1.1183773279190063,
+  "nearest_deg": 1.8146554231643677,
+  "flow_seen": 1.1183773279190063,
+  "flow_unseen": null,
+  "contrib_unseen": 0.0
+ },
+ {
+  "material": "E309L",
+  "rate": 8,
+  "origin": [
+   0,
+   0,
+   0
+  ],
+  "unseen_frac": 0.0007065098413835402,
+  "mean_caliper_vox": 43.03950774164112,
+  "flow_deg": 1.9737664461135864,
+  "nearest_deg": 3.0215237140655518,
+  "flow_seen": 1.9699409008026123,
+  "flow_unseen": 7.384493827819824,
+  "contrib_unseen": 0.0026432801969349384
+ },
+ {
+  "material": "E309L",
+  "rate": 8,
+  "origin": [
+   0,
+   0,
+   64
+  ],
+  "unseen_frac": 0.00047545297487627813,
+  "mean_caliper_vox": 48.90155230741838,
+  "flow_deg": 1.7829781770706177,
+  "nearest_deg": 2.8116424083709717,
+  "flow_seen": 1.7778781652450562,
+  "flow_unseen": 12.504284858703613,
+  "contrib_unseen": 0.0033344205003231764
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 2,
+  "origin": [
+   0,
+   0,
+   0
+  ],
+  "unseen_frac": 0.0,
+  "mean_caliper_vox": 46.7203369140625,
+  "flow_deg": 4.110405445098877,
+  "nearest_deg": 5.510822772979736,
+  "flow_seen": 4.110405445098877,
+  "flow_unseen": null,
+  "contrib_unseen": 0.0
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 2,
+  "origin": [
+   0,
+   0,
+   64
+  ],
+  "unseen_frac": 0.0,
+  "mean_caliper_vox": 49.40786361694336,
+  "flow_deg": 3.3261454105377197,
+  "nearest_deg": 4.317984580993652,
+  "flow_seen": 3.3261454105377197,
+  "flow_unseen": null,
+  "contrib_unseen": 0.0
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 2,
+  "origin": [
+   0,
+   0,
+   128
+  ],
+  "unseen_frac": 0.0,
+  "mean_caliper_vox": 42.828834533691406,
+  "flow_deg": 3.2166574001312256,
+  "nearest_deg": 4.479726314544678,
+  "flow_seen": 3.2166574001312256,
+  "flow_unseen": null,
+  "contrib_unseen": 0.0
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 2,
+  "origin": [
+   0,
+   64,
+   0
+  ],
+  "unseen_frac": 0.0,
+  "mean_caliper_vox": 36.8613395690918,
+  "flow_deg": 4.580637454986572,
+  "nearest_deg": 5.909841060638428,
+  "flow_seen": 4.580637454986572,
+  "flow_unseen": null,
+  "contrib_unseen": 0.0
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 2,
+  "origin": [
+   0,
+   64,
+   64
+  ],
+  "unseen_frac": 0.0,
+  "mean_caliper_vox": 34.46170425415039,
+  "flow_deg": 4.511600971221924,
+  "nearest_deg": 6.022403717041016,
+  "flow_seen": 4.511600971221924,
+  "flow_unseen": null,
+  "contrib_unseen": 0.0
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 2,
+  "origin": [
+   0,
+   64,
+   128
+  ],
+  "unseen_frac": 2.3626512096752705e-05,
+  "mean_caliper_vox": 32.084678649902344,
+  "flow_deg": 4.858310699462891,
+  "nearest_deg": 6.621257305145264,
+  "flow_seen": 4.857222080230713,
+  "flow_unseen": 50.92878723144531,
+  "contrib_unseen": 0.00024767243303358555
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 2,
+  "origin": [
+   0,
+   128,
+   0
+  ],
+  "unseen_frac": 0.0,
+  "mean_caliper_vox": 28.186328887939453,
+  "flow_deg": 5.318571090698242,
+  "nearest_deg": 7.429093837738037,
+  "flow_seen": 5.318571090698242,
+  "flow_unseen": null,
+  "contrib_unseen": 0.0
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 2,
+  "origin": [
+   0,
+   128,
+   64
+  ],
+  "unseen_frac": 0.0,
+  "mean_caliper_vox": 25.824951171875,
+  "flow_deg": 5.7183613777160645,
+  "nearest_deg": 7.80905294418335,
+  "flow_seen": 5.7183613777160645,
+  "flow_unseen": null,
+  "contrib_unseen": 0.0
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 2,
+  "origin": [
+   0,
+   128,
+   128
+  ],
+  "unseen_frac": 7.875504032250902e-06,
+  "mean_caliper_vox": 27.406932830810547,
+  "flow_deg": 5.112637519836426,
+  "nearest_deg": 6.884403228759766,
+  "flow_seen": 5.112350940704346,
+  "flow_unseen": 41.595794677734375,
+  "contrib_unseen": 6.407414184650406e-05
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 2,
+  "origin": [
+   0,
+   192,
+   0
+  ],
+  "unseen_frac": 1.5751008064501804e-05,
+  "mean_caliper_vox": 25.782291412353516,
+  "flow_deg": 6.128249168395996,
+  "nearest_deg": 8.276097297668457,
+  "flow_seen": 6.127529144287109,
+  "flow_unseen": 51.827823638916016,
+  "contrib_unseen": 0.00013320941070560366
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 2,
+  "origin": [
+   0,
+   192,
+   64
+  ],
+  "unseen_frac": 0.0,
+  "mean_caliper_vox": 21.546791076660156,
+  "flow_deg": 6.324680328369141,
+  "nearest_deg": 8.627763748168945,
+  "flow_seen": 6.324680328369141,
+  "flow_unseen": null,
+  "contrib_unseen": 0.0
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 2,
+  "origin": [
+   0,
+   192,
+   128
+  ],
+  "unseen_frac": 1.5751008064501804e-05,
+  "mean_caliper_vox": 22.42731475830078,
+  "flow_deg": 6.034639358520508,
+  "nearest_deg": 8.324742317199707,
+  "flow_seen": 6.034152507781982,
+  "flow_unseen": 36.9664421081543,
+  "contrib_unseen": 9.648608101997524e-05
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 4,
+  "origin": [
+   0,
+   0,
+   0
+  ],
+  "unseen_frac": 0.0004051695478722861,
+  "mean_caliper_vox": 46.7203369140625,
+  "flow_deg": 4.832695960998535,
+  "nearest_deg": 6.153777599334717,
+  "flow_seen": 4.812307834625244,
+  "flow_unseen": 55.13125991821289,
+  "contrib_unseen": 0.004622162785381079
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 4,
+  "origin": [
+   0,
+   0,
+   64
+  ],
+  "unseen_frac": 0.00011427859042556499,
+  "mean_caliper_vox": 49.40786361694336,
+  "flow_deg": 4.104501247406006,
+  "nearest_deg": 5.185979843139648,
+  "flow_seen": 4.099339485168457,
+  "flow_unseen": 49.267642974853516,
+  "contrib_unseen": 0.0013717225519940257
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 4,
+  "origin": [
+   0,
+   0,
+   128
+  ],
+  "unseen_frac": 0.0003480302526596146,
+  "mean_caliper_vox": 42.828834533691406,
+  "flow_deg": 4.254940509796143,
+  "nearest_deg": 5.337960243225098,
+  "flow_seen": 4.249630928039551,
+  "flow_unseen": 19.50523567199707,
+  "contrib_unseen": 0.0015954189002513885
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 4,
+  "origin": [
+   0,
+   64,
+   0
+  ],
+  "unseen_frac": 0.0011479803856383475,
+  "mean_caliper_vox": 36.8613395690918,
+  "flow_deg": 5.721287727355957,
+  "nearest_deg": 7.035130977630615,
+  "flow_seen": 5.699211597442627,
+  "flow_unseen": 24.92976951599121,
+  "contrib_unseen": 0.00500217592343688
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 4,
+  "origin": [
+   0,
+   64,
+   64
+  ],
+  "unseen_frac": 0.0007895611702127825,
+  "mean_caliper_vox": 34.46170425415039,
+  "flow_deg": 5.695355415344238,
+  "nearest_deg": 7.182814598083496,
+  "flow_seen": 5.678954124450684,
+  "flow_unseen": 26.451068878173828,
+  "contrib_unseen": 0.003666976932436228
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 4,
+  "origin": [
+   0,
+   64,
+   128
+  ],
+  "unseen_frac": 0.0007272273936169693,
+  "mean_caliper_vox": 32.084678649902344,
+  "flow_deg": 6.251768589019775,
+  "nearest_deg": 7.8067731857299805,
+  "flow_seen": 6.235379695892334,
+  "flow_unseen": 28.771503448486328,
+  "contrib_unseen": 0.0033468010369688272
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 4,
+  "origin": [
+   0,
+   128,
+   0
+  ],
+  "unseen_frac": 0.0010648686835106336,
+  "mean_caliper_vox": 28.186328887939453,
+  "flow_deg": 6.893638610839844,
+  "nearest_deg": 8.809487342834473,
+  "flow_seen": 6.855011940002441,
+  "flow_unseen": 43.128726959228516,
+  "contrib_unseen": 0.006662146653980017
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 4,
+  "origin": [
+   0,
+   128,
+   64
+  ],
+  "unseen_frac": 0.000960979055851019,
+  "mean_caliper_vox": 25.824951171875,
+  "flow_deg": 7.242822647094727,
+  "nearest_deg": 9.102912902832031,
+  "flow_seen": 7.217897891998291,
+  "flow_unseen": 33.1544189453125,
+  "contrib_unseen": 0.004398934543132782
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 4,
+  "origin": [
+   0,
+   128,
+   128
+  ],
+  "unseen_frac": 0.0005713929521277139,
+  "mean_caliper_vox": 27.406932830810547,
+  "flow_deg": 6.489351749420166,
+  "nearest_deg": 8.193598747253418,
+  "flow_seen": 6.478036403656006,
+  "flow_unseen": 26.282209396362305,
+  "contrib_unseen": 0.0023141708225011826
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 4,
+  "origin": [
+   0,
+   192,
+   0
+  ],
+  "unseen_frac": 0.0007843666888297518,
+  "mean_caliper_vox": 25.782291412353516,
+  "flow_deg": 7.728933811187744,
+  "nearest_deg": 9.663923263549805,
+  "flow_seen": 7.710583209991455,
+  "flow_unseen": 31.106830596923828,
+  "contrib_unseen": 0.0031568598933517933
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 4,
+  "origin": [
+   0,
+   192,
+   64
+  ],
+  "unseen_frac": 0.0017765126329787329,
+  "mean_caliper_vox": 21.546791076660156,
+  "flow_deg": 7.938663482666016,
+  "nearest_deg": 10.026707649230957,
+  "flow_seen": 7.898892879486084,
+  "flow_unseen": 30.285924911499023,
+  "contrib_unseen": 0.006777378264814615
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 4,
+  "origin": [
+   0,
+   192,
+   128
+  ],
+  "unseen_frac": 0.001547955452127714,
+  "mean_caliper_vox": 22.42731475830078,
+  "flow_deg": 8.03243350982666,
+  "nearest_deg": 10.01606273651123,
+  "flow_seen": 7.989259243011475,
+  "flow_unseen": 35.88078689575195,
+  "contrib_unseen": 0.006914698984473944
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 8,
+  "origin": [
+   0,
+   0,
+   0
+  ],
+  "unseen_frac": 0.0031250000000000444,
+  "mean_caliper_vox": 46.7203369140625,
+  "flow_deg": 6.526413917541504,
+  "nearest_deg": 8.199962615966797,
+  "flow_seen": 6.427504062652588,
+  "flow_unseen": 38.07860565185547,
+  "contrib_unseen": 0.018232928588986397
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 8,
+  "origin": [
+   0,
+   0,
+   64
+  ],
+  "unseen_frac": 0.004345703125000044,
+  "mean_caliper_vox": 49.40786361694336,
+  "flow_deg": 5.40330696105957,
+  "nearest_deg": 6.811300754547119,
+  "flow_seen": 5.375677108764648,
+  "flow_unseen": 11.733469009399414,
+  "contrib_unseen": 0.009436845779418945
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 8,
+  "origin": [
+   0,
+   0,
+   128
+  ],
+  "unseen_frac": 0.012193714488636376,
+  "mean_caliper_vox": 42.828834533691406,
+  "flow_deg": 6.041807651519775,
+  "nearest_deg": 7.4630045890808105,
+  "flow_seen": 5.946053504943848,
+  "flow_unseen": 13.798824310302734,
+  "contrib_unseen": 0.02784910425543785
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 8,
+  "origin": [
+   0,
+   64,
+   0
+  ],
+  "unseen_frac": 0.006822620738636376,
+  "mean_caliper_vox": 36.8613395690918,
+  "flow_deg": 7.904689788818359,
+  "nearest_deg": 9.70754623413086,
+  "flow_seen": 7.767754554748535,
+  "flow_unseen": 27.83840560913086,
+  "contrib_unseen": 0.024027619510889053
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 8,
+  "origin": [
+   0,
+   64,
+   64
+  ],
+  "unseen_frac": 0.006414240056818232,
+  "mean_caliper_vox": 34.46170425415039,
+  "flow_deg": 7.87558126449585,
+  "nearest_deg": 10.115227699279785,
+  "flow_seen": 7.721354961395264,
+  "flow_unseen": 31.765785217285156,
+  "contrib_unseen": 0.025871533900499344
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 8,
+  "origin": [
+   0,
+   64,
+   128
+  ],
+  "unseen_frac": 0.0074573863636363535,
+  "mean_caliper_vox": 32.084678649902344,
+  "flow_deg": 8.918434143066406,
+  "nearest_deg": 10.648153305053711,
+  "flow_seen": 8.729819297790527,
+  "flow_unseen": 34.022281646728516,
+  "contrib_unseen": 0.028448637574911118
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 8,
+  "origin": [
+   0,
+   128,
+   0
+  ],
+  "unseen_frac": 0.01486150568181821,
+  "mean_caliper_vox": 28.186328887939453,
+  "flow_deg": 9.970647811889648,
+  "nearest_deg": 11.942289352416992,
+  "flow_seen": 9.545679092407227,
+  "flow_unseen": 38.14093017578125,
+  "contrib_unseen": 0.05685003474354744
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 8,
+  "origin": [
+   0,
+   128,
+   64
+  ],
+  "unseen_frac": 0.005109197443181834,
+  "mean_caliper_vox": 25.824951171875,
+  "flow_deg": 10.409632682800293,
+  "nearest_deg": 12.33005142211914,
+  "flow_seen": 10.312155723571777,
+  "flow_unseen": 29.390798568725586,
+  "contrib_unseen": 0.014425426721572876
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 8,
+  "origin": [
+   0,
+   128,
+   128
+  ],
+  "unseen_frac": 0.004168146306818166,
+  "mean_caliper_vox": 27.406932830810547,
+  "flow_deg": 9.324673652648926,
+  "nearest_deg": 10.946372985839844,
+  "flow_seen": 9.197834014892578,
+  "flow_unseen": 39.62844467163086,
+  "contrib_unseen": 0.017713988199830055
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 8,
+  "origin": [
+   0,
+   192,
+   0
+  ],
+  "unseen_frac": 0.013010475852272774,
+  "mean_caliper_vox": 25.782291412353516,
+  "flow_deg": 11.485564231872559,
+  "nearest_deg": 13.480446815490723,
+  "flow_seen": 11.132678985595703,
+  "flow_unseen": 38.255889892578125,
+  "contrib_unseen": 0.04333503544330597
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 8,
+  "origin": [
+   0,
+   192,
+   64
+  ],
+  "unseen_frac": 0.014382102272727293,
+  "mean_caliper_vox": 21.546791076660156,
+  "flow_deg": 11.715067863464355,
+  "nearest_deg": 13.810138702392578,
+  "flow_seen": 11.359405517578125,
+  "flow_unseen": 36.08893585205078,
+  "contrib_unseen": 0.04430488869547844
+ },
+ {
+  "material": "BeladiFerrite",
+  "rate": 8,
+  "origin": [
+   0,
+   192,
+   128
+  ],
+  "unseen_frac": 0.011736505681818166,
+  "mean_caliper_vox": 22.42731475830078,
+  "flow_deg": 12.431042671203613,
+  "nearest_deg": 14.096609115600586,
+  "flow_seen": 12.1656494140625,
+  "flow_unseen": 34.778221130371094,
+  "contrib_unseen": 0.03283512219786644
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 2,
+  "origin": [
+   0,
+   0,
+   0
+  ],
+  "unseen_frac": 0.003087197580645129,
+  "mean_caliper_vox": 36.75166320800781,
+  "flow_deg": 4.644716262817383,
+  "nearest_deg": 6.486907005310059,
+  "flow_seen": 4.580816745758057,
+  "flow_unseen": 25.278968811035156,
+  "contrib_unseen": 0.016802139580249786
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 2,
+  "origin": [
+   0,
+   0,
+   64
+  ],
+  "unseen_frac": 0.0022996471774193727,
+  "mean_caliper_vox": 42.269981384277344,
+  "flow_deg": 4.30816650390625,
+  "nearest_deg": 5.998290061950684,
+  "flow_seen": 4.265683650970459,
+  "flow_unseen": 22.739177703857422,
+  "contrib_unseen": 0.012137898243963718
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 2,
+  "origin": [
+   0,
+   64,
+   0
+  ],
+  "unseen_frac": 0.0016066028225806273,
+  "mean_caliper_vox": 44.95040512084961,
+  "flow_deg": 4.391397953033447,
+  "nearest_deg": 5.702056407928467,
+  "flow_seen": 4.359935760498047,
+  "flow_unseen": 23.943143844604492,
+  "contrib_unseen": 0.008759653195738792
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 2,
+  "origin": [
+   0,
+   64,
+   64
+  ],
+  "unseen_frac": 0.002835181451612878,
+  "mean_caliper_vox": 48.9844970703125,
+  "flow_deg": 4.147364616394043,
+  "nearest_deg": 5.6003289222717285,
+  "flow_seen": 4.093299865722656,
+  "flow_unseen": 23.162403106689453,
+  "contrib_unseen": 0.015834059566259384
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 2,
+  "origin": [
+   64,
+   0,
+   0
+  ],
+  "unseen_frac": 0.004284274193548376,
+  "mean_caliper_vox": 41.80248260498047,
+  "flow_deg": 4.278924942016602,
+  "nearest_deg": 6.039556503295898,
+  "flow_seen": 4.192086219787598,
+  "flow_unseen": 24.461166381835938,
+  "contrib_unseen": 0.024491747841238976
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 2,
+  "origin": [
+   64,
+   0,
+   64
+  ],
+  "unseen_frac": 0.004087386592741882,
+  "mean_caliper_vox": 34.97650146484375,
+  "flow_deg": 4.723806858062744,
+  "nearest_deg": 7.110556125640869,
+  "flow_seen": 4.632281303405762,
+  "flow_unseen": 27.02459716796875,
+  "contrib_unseen": 0.023383675143122673
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 2,
+  "origin": [
+   64,
+   64,
+   0
+  ],
+  "unseen_frac": 0.004953692036290369,
+  "mean_caliper_vox": 34.6161994934082,
+  "flow_deg": 5.179016590118408,
+  "nearest_deg": 7.53444766998291,
+  "flow_seen": 5.075954914093018,
+  "flow_unseen": 25.880939483642578,
+  "contrib_unseen": 0.024754932150244713
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 2,
+  "origin": [
+   64,
+   64,
+   64
+  ],
+  "unseen_frac": 0.0025674143145161255,
+  "mean_caliper_vox": 41.27880859375,
+  "flow_deg": 3.9723474979400635,
+  "nearest_deg": 6.173187255859375,
+  "flow_seen": 3.9154016971588135,
+  "flow_unseen": 26.095571517944336,
+  "contrib_unseen": 0.016866134479641914
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 4,
+  "origin": [
+   0,
+   0,
+   0
+  ],
+  "unseen_frac": 0.0054282330452127825,
+  "mean_caliper_vox": 36.75166320800781,
+  "flow_deg": 6.327428817749023,
+  "nearest_deg": 7.781137466430664,
+  "flow_seen": 6.2171149253845215,
+  "flow_unseen": 26.53927230834961,
+  "contrib_unseen": 0.022767754271626472
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 4,
+  "origin": [
+   0,
+   0,
+   64
+  ],
+  "unseen_frac": 0.004732172539893664,
+  "mean_caliper_vox": 42.269981384277344,
+  "flow_deg": 5.905761241912842,
+  "nearest_deg": 7.214197158813477,
+  "flow_seen": 5.816294193267822,
+  "flow_unseen": 24.722469329833984,
+  "contrib_unseen": 0.01980963908135891
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 4,
+  "origin": [
+   0,
+   64,
+   0
+  ],
+  "unseen_frac": 0.0034906914893616525,
+  "mean_caliper_vox": 44.95040512084961,
+  "flow_deg": 5.639824390411377,
+  "nearest_deg": 6.861448287963867,
+  "flow_seen": 5.568819046020508,
+  "flow_unseen": 25.910324096679688,
+  "contrib_unseen": 0.01603683829307556
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 4,
+  "origin": [
+   0,
+   64,
+   64
+  ],
+  "unseen_frac": 0.005038646941489366,
+  "mean_caliper_vox": 48.9844970703125,
+  "flow_deg": 5.554182529449463,
+  "nearest_deg": 6.748034954071045,
+  "flow_seen": 5.467696189880371,
+  "flow_unseen": 22.63225555419922,
+  "contrib_unseen": 0.02053154446184635
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 4,
+  "origin": [
+   64,
+   0,
+   0
+  ],
+  "unseen_frac": 0.0078332779255319,
+  "mean_caliper_vox": 41.80248260498047,
+  "flow_deg": 5.913896083831787,
+  "nearest_deg": 7.2923383712768555,
+  "flow_seen": 5.772022247314453,
+  "flow_unseen": 23.883790969848633,
+  "contrib_unseen": 0.031635385006666183
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 4,
+  "origin": [
+   64,
+   0,
+   64
+  ],
+  "unseen_frac": 0.008113779920212782,
+  "mean_caliper_vox": 34.97650146484375,
+  "flow_deg": 6.589873790740967,
+  "nearest_deg": 8.475399017333984,
+  "flow_seen": 6.416409492492676,
+  "flow_unseen": 27.79530906677246,
+  "contrib_unseen": 0.03422296792268753
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 4,
+  "origin": [
+   64,
+   64,
+   0
+  ],
+  "unseen_frac": 0.008264419880319118,
+  "mean_caliper_vox": 34.6161994934082,
+  "flow_deg": 7.2277960777282715,
+  "nearest_deg": 8.855382919311523,
+  "flow_seen": 7.075170040130615,
+  "flow_unseen": 25.54313850402832,
+  "contrib_unseen": 0.02920658141374588
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 4,
+  "origin": [
+   64,
+   64,
+   64
+  ],
+  "unseen_frac": 0.005126953125,
+  "mean_caliper_vox": 41.27880859375,
+  "flow_deg": 5.579191207885742,
+  "nearest_deg": 7.350231647491455,
+  "flow_seen": 5.464112758636475,
+  "flow_unseen": 27.909929275512695,
+  "contrib_unseen": 0.025647606700658798
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 8,
+  "origin": [
+   0,
+   0,
+   0
+  ],
+  "unseen_frac": 0.01382723721590906,
+  "mean_caliper_vox": 36.75166320800781,
+  "flow_deg": 9.652830123901367,
+  "nearest_deg": 10.985801696777344,
+  "flow_seen": 9.433965682983398,
+  "flow_unseen": 25.2624454498291,
+  "contrib_unseen": 0.036187298595905304
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 8,
+  "origin": [
+   0,
+   0,
+   64
+  ],
+  "unseen_frac": 0.009650213068181812,
+  "mean_caliper_vox": 42.269981384277344,
+  "flow_deg": 9.020429611206055,
+  "nearest_deg": 10.076848983764648,
+  "flow_seen": 8.863698959350586,
+  "flow_unseen": 25.104856491088867,
+  "contrib_unseen": 0.026857612654566765
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 8,
+  "origin": [
+   0,
+   64,
+   0
+  ],
+  "unseen_frac": 0.00732421875,
+  "mean_caliper_vox": 44.95040512084961,
+  "flow_deg": 8.3738374710083,
+  "nearest_deg": 9.478682518005371,
+  "flow_seen": 8.218660354614258,
+  "flow_unseen": 29.40544891357422,
+  "contrib_unseen": 0.025719624012708664
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 8,
+  "origin": [
+   0,
+   64,
+   64
+  ],
+  "unseen_frac": 0.010418146306818143,
+  "mean_caliper_vox": 48.9844970703125,
+  "flow_deg": 8.426258087158203,
+  "nearest_deg": 9.318282127380371,
+  "flow_seen": 8.250901222229004,
+  "flow_unseen": 25.082796096801758,
+  "contrib_unseen": 0.03101213276386261
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 8,
+  "origin": [
+   64,
+   0,
+   0
+  ],
+  "unseen_frac": 0.014643998579545459,
+  "mean_caliper_vox": 41.80248260498047,
+  "flow_deg": 8.91316032409668,
+  "nearest_deg": 10.127869606018066,
+  "flow_seen": 8.634760856628418,
+  "flow_unseen": 27.645957946777344,
+  "contrib_unseen": 0.045421306043863297
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 8,
+  "origin": [
+   64,
+   0,
+   64
+  ],
+  "unseen_frac": 0.014564098011363602,
+  "mean_caliper_vox": 34.97650146484375,
+  "flow_deg": 10.08775520324707,
+  "nearest_deg": 11.619344711303711,
+  "flow_seen": 9.787555694580078,
+  "flow_unseen": 30.39990234375,
+  "contrib_unseen": 0.04388955980539322
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 8,
+  "origin": [
+   64,
+   64,
+   0
+  ],
+  "unseen_frac": 0.01763583096590904,
+  "mean_caliper_vox": 34.6161994934082,
+  "flow_deg": 11.142484664916992,
+  "nearest_deg": 12.546127319335938,
+  "flow_seen": 10.82026195526123,
+  "flow_unseen": 29.091157913208008,
+  "contrib_unseen": 0.04604419693350792
+ },
+ {
+  "material": "NIST_IN718",
+  "rate": 8,
+  "origin": [
+   64,
+   64,
+   64
+  ],
+  "unseen_frac": 0.009406072443181812,
+  "mean_caliper_vox": 41.27880859375,
+  "flow_deg": 8.541444778442383,
+  "nearest_deg": 10.493617057800293,
+  "flow_seen": 8.347576141357422,
+  "flow_unseen": 28.958641052246094,
+  "contrib_unseen": 0.03189004585146904
+ },
+ {
+  "material": "SmallIN100",
+  "rate": 2,
+  "origin": [
+   0,
+   0,
+   0
+  ],
+  "unseen_frac": 0.0,
+  "mean_caliper_vox": 20.981163749852158,
+  "flow_deg": 10.233306884765625,
+  "nearest_deg": 12.851813316345215,
+  "flow_seen": 10.233306884765625,
+  "flow_unseen": null,
+  "contrib_unseen": 0.0
+ },
+ {
+  "material": "SmallIN100",
+  "rate": 4,
+  "origin": [
+   0,
+   0,
+   0
+  ],
+  "unseen_frac": 0.0011637693658496095,
+  "mean_caliper_vox": 20.981163749852158,
+  "flow_deg": 12.073299407958984,
+  "nearest_deg": 14.367392539978027,
+  "flow_seen": 12.040425300598145,
+  "flow_unseen": 40.28912353515625,
+  "contrib_unseen": 0.003883548779413104
+ },
+ {
+  "material": "SmallIN100",
+  "rate": 8,
+  "origin": [
+   0,
+   0,
+   0
+  ],
+  "unseen_frac": 0.008573039544310324,
+  "mean_caliper_vox": 20.981163749852158,
+  "flow_deg": 14.686233520507812,
+  "nearest_deg": 16.922094345092773,
+  "flow_seen": 14.509572982788086,
+  "flow_unseen": 35.1162223815918,
+  "contrib_unseen": 0.02049897611141205
+ }
+]

@@ -1,0 +1,663 @@
+{
+  "complete": true,
+  "scope": "representation diagnostic using exact hidden ROGSH, no diffusion inference",
+  "commit": "9fb97e16d01565f99c08491fa9c2efdd40872993",
+  "inputs": {
+    "data\\external\\polymicros\\9fb97e16d01565f99c08491fa9c2efdd40872993\\ROGSHUtils.py": "aa5f305d8f7254881afe3d0d2f7bfff7f956b8811e52913857fe189b5792623f",
+    "data\\external\\polymicros\\9fb97e16d01565f99c08491fa9c2efdd40872993\\GSHTrees\\euler_432.npy": "96b36f1a16a91f243646ede9712f955927e207cc6cac2147f5c220bc625c713f",
+    "data\\external\\polymicros\\9fb97e16d01565f99c08491fa9c2efdd40872993\\GSHTrees\\rogsh_432.npy": "b62a45e49d3a36e2f2b9fcd1f049e0f77dfcf1222ba204e55159debcce2a8752",
+    "data\\processed\\BeladiFerrite_full.npz": "c988e5dabe28a26a30f06fde7ec409532c9bbe298b8b79fedf7026ed32148a1b",
+    "results\\exp4\\beladi_ferrite_axis_replay.json": "fe04c85888828ac3d8c819343917cc8d01bf4fbfe8472b8a268aa71f50ca4ea6",
+    "E:\\01-\u5b66\u672f\u7814\u7a76\\AI\u6750\u6599\\scripts\\exp7_polymicros_orientation_audit.py": "437656154bb292e25a8e7da0b8c2af38f71b6202a6a78d965618b56350965a42"
+  },
+  "table_rows": 65097,
+  "max_abs_reencoded_table_delta": 2.123301534595612e-13,
+  "witness": {
+    "euler_rad": [
+      0.345,
+      0.83,
+      0.52
+    ],
+    "sample_z_rotation_deg": 90,
+    "max_abs_code_delta": 1.3877787807814457e-16,
+    "cubic_angle_deg": 37.04262924194336
+  },
+  "rows": [
+    {
+      "origin_zyx": [
+        2,
+        5,
+        21
+      ],
+      "keep": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        63
+      ],
+      "hidden_count": 192512,
+      "max_abs_rotated_code_delta": 1.0286216323152075e-13,
+      "z90_disorientation": {
+        "mean_deg": 42.363399505615234,
+        "median_deg": 42.213104248046875,
+        "p90_deg": 51.01315689086914,
+        "within_5deg": 0.00022855718085106383
+      },
+      "nearest_section": {
+        "mean_deg": 5.3530731201171875,
+        "median_deg": 0.3483652174472809,
+        "p90_deg": 13.523627281188965,
+        "within_5deg": 0.8722677027925532
+      },
+      "lookup_on_exact_hidden_codes": {
+        "mean_deg": 38.27753448486328,
+        "median_deg": 42.743377685546875,
+        "p90_deg": 56.86591339111328,
+        "within_5deg": 0.08943858045212766
+      },
+      "anchored_lookup_on_exact_hidden_codes": {
+        "mean_deg": 7.520340442657471,
+        "median_deg": 1.8294583559036255,
+        "p90_deg": 20.451292037963867,
+        "within_5deg": 0.7050054022606383
+      },
+      "lookup_code_residual_median": 0.0145486999086095
+    },
+    {
+      "origin_zyx": [
+        2,
+        5,
+        85
+      ],
+      "keep": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        63
+      ],
+      "hidden_count": 192512,
+      "max_abs_rotated_code_delta": 1.0288991880713638e-13,
+      "z90_disorientation": {
+        "mean_deg": 43.71122360229492,
+        "median_deg": 40.85894775390625,
+        "p90_deg": 55.829612731933594,
+        "within_5deg": 0.0
+      },
+      "nearest_section": {
+        "mean_deg": 5.16460657119751,
+        "median_deg": 0.4131675064563751,
+        "p90_deg": 18.107864379882812,
+        "within_5deg": 0.8581283244680851
+      },
+      "lookup_on_exact_hidden_codes": {
+        "mean_deg": 37.466548919677734,
+        "median_deg": 40.62504577636719,
+        "p90_deg": 58.142147064208984,
+        "within_5deg": 0.07726271609042554
+      },
+      "anchored_lookup_on_exact_hidden_codes": {
+        "mean_deg": 8.360055923461914,
+        "median_deg": 2.8178558349609375,
+        "p90_deg": 20.9803524017334,
+        "within_5deg": 0.637201836768617
+      },
+      "lookup_code_residual_median": 0.01578362979868715
+    },
+    {
+      "origin_zyx": [
+        2,
+        5,
+        149
+      ],
+      "keep": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        63
+      ],
+      "hidden_count": 192512,
+      "max_abs_rotated_code_delta": 1.0288991880713638e-13,
+      "z90_disorientation": {
+        "mean_deg": 39.03119659423828,
+        "median_deg": 39.7977409362793,
+        "p90_deg": 45.07624435424805,
+        "within_5deg": 0.0007428108377659574
+      },
+      "nearest_section": {
+        "mean_deg": 4.051289081573486,
+        "median_deg": 0.3074953258037567,
+        "p90_deg": 6.0212883949279785,
+        "within_5deg": 0.886713555518617
+      },
+      "lookup_on_exact_hidden_codes": {
+        "mean_deg": 39.05082702636719,
+        "median_deg": 38.87309646606445,
+        "p90_deg": 60.143253326416016,
+        "within_5deg": 0.021707737699468085
+      },
+      "anchored_lookup_on_exact_hidden_codes": {
+        "mean_deg": 9.309693336486816,
+        "median_deg": 3.7191572189331055,
+        "p90_deg": 19.944368362426758,
+        "within_5deg": 0.5308656083776596
+      },
+      "lookup_code_residual_median": 0.020802663389999525
+    },
+    {
+      "origin_zyx": [
+        2,
+        69,
+        21
+      ],
+      "keep": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        63
+      ],
+      "hidden_count": 192512,
+      "max_abs_rotated_code_delta": 1.0777490011548707e-13,
+      "z90_disorientation": {
+        "mean_deg": 37.403221130371094,
+        "median_deg": 38.9389762878418,
+        "p90_deg": 47.75181579589844,
+        "within_5deg": 0.0
+      },
+      "nearest_section": {
+        "mean_deg": 7.12567138671875,
+        "median_deg": 0.2170967310667038,
+        "p90_deg": 35.14952850341797,
+        "within_5deg": 0.8164581948138298
+      },
+      "lookup_on_exact_hidden_codes": {
+        "mean_deg": 34.9088249206543,
+        "median_deg": 39.1609992980957,
+        "p90_deg": 51.956565856933594,
+        "within_5deg": 0.08080015791223404
+      },
+      "anchored_lookup_on_exact_hidden_codes": {
+        "mean_deg": 9.958415985107422,
+        "median_deg": 3.5072386264801025,
+        "p90_deg": 28.695951461791992,
+        "within_5deg": 0.5798755402260638
+      },
+      "lookup_code_residual_median": 0.016319715075493412
+    },
+    {
+      "origin_zyx": [
+        2,
+        69,
+        85
+      ],
+      "keep": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        63
+      ],
+      "hidden_count": 192512,
+      "max_abs_rotated_code_delta": 1.0122458427019865e-13,
+      "z90_disorientation": {
+        "mean_deg": 39.3538703918457,
+        "median_deg": 41.018333435058594,
+        "p90_deg": 54.79351806640625,
+        "within_5deg": 0.00034283577127659575
+      },
+      "nearest_section": {
+        "mean_deg": 6.550205230712891,
+        "median_deg": 0.2167644053697586,
+        "p90_deg": 39.21928405761719,
+        "within_5deg": 0.8416462350398937
+      },
+      "lookup_on_exact_hidden_codes": {
+        "mean_deg": 35.19589614868164,
+        "median_deg": 38.5112190246582,
+        "p90_deg": 52.630306243896484,
+        "within_5deg": 0.05790288397606383
+      },
+      "anchored_lookup_on_exact_hidden_codes": {
+        "mean_deg": 8.613201141357422,
+        "median_deg": 2.816805839538574,
+        "p90_deg": 25.703474044799805,
+        "within_5deg": 0.6399393284574468
+      },
+      "lookup_code_residual_median": 0.013023790171934923
+    },
+    {
+      "origin_zyx": [
+        2,
+        69,
+        149
+      ],
+      "keep": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        63
+      ],
+      "hidden_count": 192512,
+      "max_abs_rotated_code_delta": 3.118755254050143e-13,
+      "z90_disorientation": {
+        "mean_deg": 39.66317367553711,
+        "median_deg": 39.74259567260742,
+        "p90_deg": 52.679168701171875,
+        "within_5deg": 0.015817195811170214
+      },
+      "nearest_section": {
+        "mean_deg": 7.647406578063965,
+        "median_deg": 0.27523499727249146,
+        "p90_deg": 40.25849914550781,
+        "within_5deg": 0.7920804936835106
+      },
+      "lookup_on_exact_hidden_codes": {
+        "mean_deg": 37.48810577392578,
+        "median_deg": 40.62873077392578,
+        "p90_deg": 55.63108444213867,
+        "within_5deg": 0.04943068484042553
+      },
+      "anchored_lookup_on_exact_hidden_codes": {
+        "mean_deg": 10.559355735778809,
+        "median_deg": 4.304562568664551,
+        "p90_deg": 34.05619812011719,
+        "within_5deg": 0.5155522772606383
+      },
+      "lookup_code_residual_median": 0.01645863836503017
+    },
+    {
+      "origin_zyx": [
+        2,
+        133,
+        21
+      ],
+      "keep": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        63
+      ],
+      "hidden_count": 192512,
+      "max_abs_rotated_code_delta": 2.1063706334700782e-13,
+      "z90_disorientation": {
+        "mean_deg": 35.83530807495117,
+        "median_deg": 35.870426177978516,
+        "p90_deg": 49.19607925415039,
+        "within_5deg": 0.0015427609707446808
+      },
+      "nearest_section": {
+        "mean_deg": 8.81099796295166,
+        "median_deg": 0.19227688014507294,
+        "p90_deg": 44.36651611328125,
+        "within_5deg": 0.7779982546542553
+      },
+      "lookup_on_exact_hidden_codes": {
+        "mean_deg": 31.893268585205078,
+        "median_deg": 33.113525390625,
+        "p90_deg": 52.62874221801758,
+        "within_5deg": 0.057409408244680854
+      },
+      "anchored_lookup_on_exact_hidden_codes": {
+        "mean_deg": 12.324361801147461,
+        "median_deg": 6.09284782409668,
+        "p90_deg": 36.743186950683594,
+        "within_5deg": 0.43773375166223405
+      },
+      "lookup_code_residual_median": 0.014334696259515892
+    },
+    {
+      "origin_zyx": [
+        2,
+        133,
+        85
+      ],
+      "keep": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        63
+      ],
+      "hidden_count": 192512,
+      "max_abs_rotated_code_delta": 2.0741741657559487e-13,
+      "z90_disorientation": {
+        "mean_deg": 36.20456314086914,
+        "median_deg": 39.024410247802734,
+        "p90_deg": 45.81129837036133,
+        "within_5deg": 0.0
+      },
+      "nearest_section": {
+        "mean_deg": 8.258421897888184,
+        "median_deg": 0.22514890134334564,
+        "p90_deg": 42.61819076538086,
+        "within_5deg": 0.7961685505319149
+      },
+      "lookup_on_exact_hidden_codes": {
+        "mean_deg": 29.855037689208984,
+        "median_deg": 30.409103393554688,
+        "p90_deg": 51.5606803894043,
+        "within_5deg": 0.12520258477393617
+      },
+      "anchored_lookup_on_exact_hidden_codes": {
+        "mean_deg": 9.409886360168457,
+        "median_deg": 2.7037386894226074,
+        "p90_deg": 35.60111618041992,
+        "within_5deg": 0.6117177111037234
+      },
+      "lookup_code_residual_median": 0.013233613226834804
+    },
+    {
+      "origin_zyx": [
+        2,
+        133,
+        149
+      ],
+      "keep": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        63
+      ],
+      "hidden_count": 192512,
+      "max_abs_rotated_code_delta": 3.118755254050143e-13,
+      "z90_disorientation": {
+        "mean_deg": 36.4382438659668,
+        "median_deg": 36.73501968383789,
+        "p90_deg": 46.42438507080078,
+        "within_5deg": 0.01338617852393617
+      },
+      "nearest_section": {
+        "mean_deg": 8.151069641113281,
+        "median_deg": 0.2560589611530304,
+        "p90_deg": 41.773033142089844,
+        "within_5deg": 0.7973113364361702
+      },
+      "lookup_on_exact_hidden_codes": {
+        "mean_deg": 31.299882888793945,
+        "median_deg": 34.083675384521484,
+        "p90_deg": 51.013587951660156,
+        "within_5deg": 0.0604481798537234
+      },
+      "anchored_lookup_on_exact_hidden_codes": {
+        "mean_deg": 10.347249984741211,
+        "median_deg": 3.1468570232391357,
+        "p90_deg": 35.44718551635742,
+        "within_5deg": 0.5512383643617021
+      },
+      "lookup_code_residual_median": 0.015598593483113276
+    },
+    {
+      "origin_zyx": [
+        2,
+        197,
+        21
+      ],
+      "keep": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        63
+      ],
+      "hidden_count": 192512,
+      "max_abs_rotated_code_delta": 2.0738966099997924e-13,
+      "z90_disorientation": {
+        "mean_deg": 40.181400299072266,
+        "median_deg": 40.84246063232422,
+        "p90_deg": 51.26423263549805,
+        "within_5deg": 0.004140001662234043
+      },
+      "nearest_section": {
+        "mean_deg": 9.186182975769043,
+        "median_deg": 0.27860403060913086,
+        "p90_deg": 46.74760437011719,
+        "within_5deg": 0.7734167220744681
+      },
+      "lookup_on_exact_hidden_codes": {
+        "mean_deg": 32.72331619262695,
+        "median_deg": 36.74546432495117,
+        "p90_deg": 54.0580940246582,
+        "within_5deg": 0.08081574135638298
+      },
+      "anchored_lookup_on_exact_hidden_codes": {
+        "mean_deg": 12.485381126403809,
+        "median_deg": 5.882279872894287,
+        "p90_deg": 38.739479064941406,
+        "within_5deg": 0.4751132396941489
+      },
+      "lookup_code_residual_median": 0.013061109035152006
+    },
+    {
+      "origin_zyx": [
+        2,
+        197,
+        85
+      ],
+      "keep": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        63
+      ],
+      "hidden_count": 192512,
+      "max_abs_rotated_code_delta": 2.1064226751743576e-13,
+      "z90_disorientation": {
+        "mean_deg": 36.82649230957031,
+        "median_deg": 37.527015686035156,
+        "p90_deg": 48.48410415649414,
+        "within_5deg": 0.0009090342420212766
+      },
+      "nearest_section": {
+        "mean_deg": 9.759491920471191,
+        "median_deg": 0.29689839482307434,
+        "p90_deg": 45.86339569091797,
+        "within_5deg": 0.7474027593085106
+      },
+      "lookup_on_exact_hidden_codes": {
+        "mean_deg": 31.105073928833008,
+        "median_deg": 34.37872314453125,
+        "p90_deg": 51.237823486328125,
+        "within_5deg": 0.13496820977393617
+      },
+      "anchored_lookup_on_exact_hidden_codes": {
+        "mean_deg": 11.470562934875488,
+        "median_deg": 4.907884120941162,
+        "p90_deg": 38.29497146606445,
+        "within_5deg": 0.5148302443484043
+      },
+      "lookup_code_residual_median": 0.01578587619090984
+    },
+    {
+      "origin_zyx": [
+        2,
+        197,
+        149
+      ],
+      "keep": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        63
+      ],
+      "hidden_count": 192512,
+      "max_abs_rotated_code_delta": 4.1955328100584666e-13,
+      "z90_disorientation": {
+        "mean_deg": 33.76216506958008,
+        "median_deg": 35.54279327392578,
+        "p90_deg": 45.86912155151367,
+        "within_5deg": 0.008394281914893617
+      },
+      "nearest_section": {
+        "mean_deg": 8.878318786621094,
+        "median_deg": 0.34064656496047974,
+        "p90_deg": 43.864479064941406,
+        "within_5deg": 0.7747205369015957
+      },
+      "lookup_on_exact_hidden_codes": {
+        "mean_deg": 33.03049087524414,
+        "median_deg": 36.75286865234375,
+        "p90_deg": 50.74895095825195,
+        "within_5deg": 0.06215196974734043
+      },
+      "anchored_lookup_on_exact_hidden_codes": {
+        "mean_deg": 9.788969039916992,
+        "median_deg": 3.1537106037139893,
+        "p90_deg": 36.34209442138672,
+        "within_5deg": 0.6465986535904256
+      },
+      "lookup_code_residual_median": 0.018928469862839612
+    }
+  ]
+}

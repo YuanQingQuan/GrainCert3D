@@ -1,0 +1,27 @@
+[extract] PureIron_w0_64_0
+  rows=156228 base_correct1=0.9071 (3s)
+[extract] PureIron_w0_64_64
+  rows=188988 base_correct1=0.9082 (5s)
+[extract] PureIron_w0_128_64
+  rows=158246 base_correct1=0.9563 (4s)
+[extract] E309L_w0_0_0
+  rows=172058 base_correct1=0.9524 (2s)
+[extract] E309L_w0_0_64
+  rows=181988 base_correct1=0.9586 (2s)
+[extract] NIST_IN718_w0_0_0
+  rows=192512 base_correct1=0.8178 (13s)
+[extract] NIST_IN718_w0_0_64
+  rows=192512 base_correct1=0.8418 (13s)
+[extract] NIST_IN718_w0_64_0
+  rows=192512 base_correct1=0.8584 (14s)
+[extract] NIST_IN718_w0_64_64
+  rows=192512 base_correct1=0.8555 (15s)
+[extract] NIST_IN718_w64_0_0
+  rows=192512 base_correct1=0.8371 (14s)
+[extract] NIST_IN718_w64_0_64
+  rows=192512 base_correct1=0.8188 (14s)
+[extract] NIST_IN718_w64_64_0
+  rows=192512 base_correct1=0.8018 (15s)
+[extract] NIST_IN718_w64_64_64
+  rows=192512 base_correct1=0.8611 (12s)
+dataset complete

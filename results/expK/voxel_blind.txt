@@ -1,0 +1,25 @@
+consistency: strict-endpoint V0 / W reproduce the stored pre-registered / amendment-1b' rows (max abs diff singleton 0.00e+00 / 0.00e+00, coverage 0.00e+00)
+=== BLIND, 24 expF windows, frozen configuration: voxel certificate under the three endpoints ===
+  mean voxel error over all hidden voxels: strict AA6014_IA 0.0285 AA6014_No 0.0353 Al1050 0.0484 BeladiFer 0.1296 SmallIN10 0.1956 Ti64BisQu 0.2398 | tol AA6014_IA 0.0081 AA6014_No 0.0138 Al1050 0.0142 BeladiFer 0.0537 SmallIN10 0.1018 Ti64BisQu 0.1717 | tol3 AA6014_IA 0.0023 AA6014_No 0.0064 Al1050 0.0064 BeladiFer 0.0235 SmallIN10 0.0646 Ti64BisQu 0.1255
+  all 24 windows  alpha = 0.10   (viol = windows with realized risk > alpha; cov = tolerance-aware coverage; strict cov = strict coverage of the SAME certified set)
+    V0 calibrated on strict viol  1/24 worst 0.1009 | cov 0.9630 strict cov 0.9630 singleton 0.8565 | AA6014_IA sing 0.936 AA6014_No sing 0.942 Al1050 sing 0.922 BeladiFer sing 0.837 SmallIN10 sing 0.801 Ti64BisQu sing 0.348
+    V0 calibrated on tol    viol  1/24 worst 0.1018 | cov 0.9631 strict cov 0.9119 singleton 0.9746 | AA6014_IA sing 1.000 AA6014_No sing 1.000 Al1050 sing 1.000 BeladiFer sing 1.000 SmallIN10 sing 1.000 Ti64BisQu sing 0.390
+    V0 calibrated on tol3   viol  0/24 worst 0.0646 | cov 0.9825 strict cov 0.9116 singleton 0.9768 | AA6014_IA sing 1.000 AA6014_No sing 1.000 Al1050 sing 1.000 BeladiFer sing 1.000 SmallIN10 sing 1.000 Ti64BisQu sing 0.443
+    W calibrated on strict viol  0/24 worst 0.0824 | cov 0.9726 strict cov 0.9726 singleton 0.8175 | AA6014_IA sing 0.907 AA6014_No sing 0.914 Al1050 sing 0.888 BeladiFer sing 0.788 SmallIN10 sing 0.751 Ti64BisQu sing 0.348
+    W calibrated on tol    viol  0/24 worst 0.0832 | cov 0.9730 strict cov 0.9336 singleton 0.9353 | AA6014_IA sing 0.976 AA6014_No sing 0.978 Al1050 sing 0.971 BeladiFer sing 0.946 SmallIN10 sing 0.934 Ti64BisQu sing 0.390
+    W calibrated on tol3   viol  0/24 worst 0.0646 | cov 0.9825 strict cov 0.9116 singleton 0.9768 | AA6014_IA sing 1.000 AA6014_No sing 1.000 Al1050 sing 1.000 BeladiFer sing 1.000 SmallIN10 sing 1.000 Ti64BisQu sing 0.443
+  all 24 windows  alpha = 0.05   (viol = windows with realized risk > alpha; cov = tolerance-aware coverage; strict cov = strict coverage of the SAME certified set)
+    V0 calibrated on strict viol  1/24 worst 0.0546 | cov 0.9848 strict cov 0.9848 singleton 0.7483 | AA6014_IA sing 0.864 AA6014_No sing 0.871 Al1050 sing 0.836 BeladiFer sing 0.708 SmallIN10 sing 0.663 Ti64BisQu sing 0.166
+    V0 calibrated on tol    viol  1/24 worst 0.0549 | cov 0.9854 strict cov 0.9625 singleton 0.8519 | AA6014_IA sing 0.931 AA6014_No sing 0.936 Al1050 sing 0.918 BeladiFer sing 0.846 SmallIN10 sing 0.815 Ti64BisQu sing 0.166
+    V0 calibrated on tol3   viol  1/24 worst 0.0646 | cov 0.9835 strict cov 0.9129 singleton 0.9671 | AA6014_IA sing 1.000 AA6014_No sing 1.000 Al1050 sing 1.000 BeladiFer sing 1.000 SmallIN10 sing 1.000 Ti64BisQu sing 0.211
+    W calibrated on strict viol  0/24 worst 0.0307 | cov 0.9939 strict cov 0.9939 singleton 0.6243 | AA6014_IA sing 0.722 AA6014_No sing 0.717 Al1050 sing 0.689 BeladiFer sing 0.591 SmallIN10 sing 0.555 Ti64BisQu sing 0.166
+    W calibrated on tol    viol  0/24 worst 0.0313 | cov 0.9930 strict cov 0.9821 singleton 0.7675 | AA6014_IA sing 0.883 AA6014_No sing 0.891 Al1050 sing 0.858 BeladiFer sing 0.728 SmallIN10 sing 0.682 Ti64BisQu sing 0.166
+    W calibrated on tol3   viol  0/24 worst 0.0491 | cov 0.9887 strict cov 0.9426 singleton 0.9101 | AA6014_IA sing 0.969 AA6014_No sing 0.972 Al1050 sing 0.962 BeladiFer sing 0.920 SmallIN10 sing 0.899 Ti64BisQu sing 0.211
+
+  per specimen, alpha = 0.10: tolerance-aware V0 (window-level W in brackets) vs stored strict SA-CRC vs frozen expF vs LightGBM v1
+    AA6014_IA_interior   tolerant V0 cov 0.9977 singleton 1.000 (strict cov of the same set 0.9715) | W 0.9977/1.000 | strict SA-CRC 0.9936/0.936 | frozen expF 0.9805/0.984 | LightGBM v1 0.9780/0.985
+    AA6014_NoIA          tolerant V0 cov 0.9938 singleton 1.000 (strict cov of the same set 0.9647) | W 0.9938/1.000 | strict SA-CRC 0.9853/0.941 | frozen expF 0.9723/0.986 | LightGBM v1 0.9710/0.987
+    Al1050               tolerant V0 cov 0.9936 singleton 1.000 (strict cov of the same set 0.9516) | W 0.9936/1.000 | strict SA-CRC 0.9831/0.922 | frozen expF 0.9637/0.980 | LightGBM v1 0.9610/0.981
+    BeladiFerrite        tolerant V0 cov 0.9765 singleton 1.000 (strict cov of the same set 0.8704) | W 0.9765/1.000 | strict SA-CRC 0.9453/0.837 | frozen expF 0.9029/0.943 | LightGBM v1 0.9015/0.938
+    SmallIN100           tolerant V0 cov 0.9354 singleton 1.000 (strict cov of the same set 0.8044) | W 0.9354/1.000 | strict SA-CRC 0.8991/0.801 | frozen expF 0.8474/0.917 | LightGBM v1 0.8520/0.912
+    Ti64BisQue           tolerant V0 cov 0.9663 singleton 0.443 (strict cov of the same set 0.9542) | W 0.9663/0.443 | strict SA-CRC 0.9685/0.348 | frozen expF 0.7959/0.936 | LightGBM v1 0.9160/0.671
