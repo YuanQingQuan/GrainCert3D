@@ -1,4 +1,4 @@
-> **Public FAIR repository.** Code is MIT-licensed; author-generated derived data are CC BY 4.0. The complete data archive is attached to the **v1.0.0 Release** (ten split volumes): https://github.com/YuanQingQuan/GrainCert3D/releases/tag/v1.0.0. Raw publisher archives and third-party vendored code are not redistributed. See `ACCESS.md`, `DATA_ARCHIVE.md`, `THIRD_PARTY.md`, and `EXTERNAL_REPRO.md`.
+> **Public FAIR repository.** Code is MIT-licensed; author-generated derived data are CC BY 4.0. The complete data archive is attached to the **v1.0.0 Release** (ten split volumes): https://github.com/YuanQingQuan/GrainCert3D/releases/tag/v1.0.0. Code and documentation are archived at DOI `10.5281/zenodo.25096643`. Raw publisher archives and third-party vendored code are not redistributed. See `ACCESS.md`, `DATA_ARCHIVE.md`, `THIRD_PARTY.md`, and `EXTERNAL_REPRO.md`.
 
 # GrainCert3D reproducibility package
 

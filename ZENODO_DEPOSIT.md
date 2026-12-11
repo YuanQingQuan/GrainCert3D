@@ -1,5 +1,9 @@
 # Zenodo deposit
 
+The code/documentation snapshot is published at https://doi.org/10.5281/zenodo.25096643 (record 25096643).
+
+# Zenodo deposit
+
 The public GitHub Release is the current data archive. To mint a citable DOI,
 deposit the reconstructed single zip in Zenodo.
 

@@ -1,5 +1,7 @@
 # Public data archive
 
+Code/documentation DOI: https://doi.org/10.5281/zenodo.25096643
+
 The full package is attached to the `v1.0.0` Release as ten split volumes:
 
 ```text
