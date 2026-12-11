@@ -9,6 +9,12 @@ GrainCert3D_repro_v1.0.0_2026-12-12.parts.sha256
 RECONSTRUCT_README.txt
 ```
 
+Expected full-zip SHA-256:
+
+```text
+852e2e4d788b32b9364c9d4fc90901b75ba13622750de814309b046c317cfe61
+```
+
 Reconstruct:
 
 ```bash
