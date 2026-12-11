@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this package, cite the Zenodo DOI and the data Release."
+title: "GrainCert3D reproducibility package"
+version: "1.0.1"
+doi: "10.5281/zenodo.25096643"
+date-released: 2026-12-11
+license: MIT
+authors:
+  - family-names: Yuan
+    given-names: Qingquan
+  - family-names: Zhang
+    given-names: Haonan
+  - family-names: Yang
+    given-names: Xuhao
+  - family-names: Ran
+    given-names: Yujing
+keywords:
+  - 3D polycrystalline microstructure
+  - electron backscatter diffraction
+  - grain boundaries
+  - crystal symmetry
+  - conformal risk control
+  - reproducibility
